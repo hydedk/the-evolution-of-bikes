@@ -1,0 +1,62 @@
+---
+import { englishStorySlugs } from '../data/availableRoutes';
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import RelatedDiscovery from './RelatedDiscovery.astro';
+import translations from '../data/germanStoryPageTranslations.json';
+import { germanStoryPage } from '../data/germanStoryPage.mjs';
+import { germanPageLink } from '../data/germanStoryLinks';
+const slug = Astro.url.pathname.split('/').filter(Boolean).at(-1);
+const translation = translations[slug];
+if (!translation) return new Response('Not found', { status: 404 });
+// Production shells are completed from the Danish output before SEO and sitemap.
+let page = { main: `<main data-german-story><template data-german-story-source="${slug}"></template></main>`, styles: '', image: '/og.png', imageAlt: translation.title, unpublished: false, bodyClass: undefined };
+if (import.meta.env.DEV) {
+  const source = await fetch(new URL(`/historier/${slug}/`, Astro.url));
+  if (!source.ok) throw Error(`Source article unavailable: ${source.status}`);
+  page = germanStoryPage(await source.text(), translation, germanPageLink);
+}
+const canonical = `https://teob.dk/de/geschichten/${slug}/`;
+const periodSlugs = ['1800-1899','1900-1920','1920-1930','1930-1939','1940-1949','1950-1959','1960-1969','1970-1979','1980-1989','1990-1999','2000-2009','2010-2019'];
+const periodTitles = ['Die wilden Pionierjahre des Radsports','Pioniere und Ausdauer','Die harten goldenen Jahre des Radsports','Als das Rennrad modern wurde','Als der Krieg die Straßen sperrte','Als das Radrennen ins Wohnzimmer kam','Als das Rennrad seine moderne Form fand','Zwischen dem Kannibalen und dem Dachs','Als das Fahrrad zum Labor wurde','Als die Schalthebel an den Lenker wanderten','Als der Radsport zum Kontrollraum wurde','Als der Computer das Fahrrad übernahm'];
+const hash = [...slug].reduce((value, character) => ((value * 31) + character.charCodeAt(0)) >>> 0, 7);
+const periodIndex = (hash + 5) % periodSlugs.length;
+const relatedPeriod = { slug: periodSlugs[periodIndex], years: periodIndex === 0 ? 'Bis 1899' : periodIndex === 1 ? '1900–1919' : periodIndex === 2 ? '1920–1929' : periodSlugs[periodIndex].replace('-', '–'), title: periodTitles[periodIndex] };
+---
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
+  {import.meta.env.DEV && <meta name="robots" content="noindex,nofollow" />}
+  <title>{translation.title} | The Evolution of Bikes</title>
+  <meta name="description" content={translation.description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="alternate" hreflang="da" href={`https://teob.dk/historier/${slug}/`} />
+  {englishStorySlugs.has(slug) && <link rel="alternate" hreflang="en" href={`https://teob.dk/en/stories/${slug}/`} />}
+  <link rel="alternate" hreflang="de" href={canonical} />
+  <link rel="alternate" hreflang="x-default" href={`https://teob.dk/historier/${slug}/`} />
+  <meta property="og:type" content="article" /><meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="The Evolution of Bikes" />
+  <meta property="og:title" content={translation.title} /><meta property="og:description" content={translation.description} />
+  <meta property="og:url" content={canonical} /><meta property="og:image" content={new URL(page.image, Astro.url).href.replace(Astro.url.origin, 'https://teob.dk')} /><meta property="og:image:alt" content={page.imageAlt} />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={translation.title} /><meta name="twitter:description" content={translation.description} />
+  <meta name="twitter:image" content={new URL(page.image, Astro.url).href.replace(Astro.url.origin, 'https://teob.dk')} /><meta name="twitter:image:alt" content={page.imageAlt} />
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context':'https://schema.org', '@type':'Article', headline:translation.title, description:translation.description, inLanguage:'de', mainEntityOfPage:canonical })} />
+  <Fragment set:html={page.styles} />
+</head>
+<body class={page.bodyClass} data-unpublished-story={page.unpublished || undefined}>
+  <SiteHeader lang="de" current="stories" translations={{ da:`/historier/${slug}/`, en:englishStorySlugs.has(slug) ? `/en/stories/${slug}/` : undefined, de:`/de/geschichten/${slug}/` }} />
+  <Fragment set:html={page.main.replace('</main>', '')} />
+  <RelatedDiscovery currentSlug={slug} language="de" germanPeriod={relatedPeriod} />
+  <Fragment set:html="</main>" />
+  <SiteFooter lang="de" />
+</body>
+</html>
+<style is:global>
+  [data-german-story] .story-comments-copy{min-width:0}
+  [data-german-story] h1,[data-german-story] h2,[data-german-story] h3{overflow-wrap:anywhere;hyphens:auto}
+  [data-german-story] p,[data-german-story] figcaption,[data-german-story] li{overflow-wrap:break-word;hyphens:auto}
+  [data-german-story] .anecdote-pullquote{max-width:100%;box-sizing:border-box;overflow-wrap:break-word;hyphens:auto}
+  @media(max-width:1000px){[data-german-story] .story-comments{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:850px){[data-german-story] .portrait-text.reverse{grid-template-columns:minmax(0,1fr)}}
+</style>

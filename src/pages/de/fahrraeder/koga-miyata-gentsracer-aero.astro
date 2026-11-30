@@ -1,0 +1,91 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const imageRoot = `${base}/images/bikes/koga-miyata-gentsracer-aero`;
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Koga-Miyata Gentsracer-Aero GR-A von 1983: silbergrünes japanisch-niederländisches Stahlrennrad mit Shimano 600 AX und Dyna-Drive." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Koga-Miyata Gentsracer-Aero – Rennrad · The Evolution of Bikes" />
+    <meta property="og:description" content="Ein Stahlrennrad aus Shimanos kurzem Versuch, nahezu jede Komponente aerodynamischer zu gestalten." />
+    <meta property="og:image" content={`https://teob.dk/images/bikes/koga-miyata-gentsracer-aero/hero-right-side.jpg`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Koga-Miyata Gentsracer-Aero – Rennrad · The Evolution of Bikes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="alternate" hreflang="da" href="https://teob.dk/cykler/koga-miyata-gentsracer-aero/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/bikes/koga-miyata-gentsracer-aero/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/fahrraeder/koga-miyata-gentsracer-aero/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/cykler/koga-miyata-gentsracer-aero/" /><link rel="stylesheet" href={`${base}/styles/german-collection.css`} /></head>
+  <body>
+    <SiteHeader lang="de" current="bikes" translations={{ da: "/cykler/koga-miyata-gentsracer-aero/", en: "/en/bikes/koga-miyata-gentsracer-aero/" }} />
+
+    <main data-german-collection class="koga-page">
+      <header class="koga-hero">
+        <div><p class="section-label">Früher in der Sammlung · Modell 1983</p><h1>Koga-Miyata<br /><em>Gentsracer-Aero</em></h1></div>
+        <p>Ein niederländisch-japanisches Stahlrennrad aus Shimanos kurzem Versuch, nahezu jede einzelne Komponente aerodynamischer zu gestalten.</p>
+      </header>
+
+      <figure class="koga-hero-image"><img src={`${imageRoot}/hero-right-side.jpg`} alt="Silbergrünes Koga-Miyata Gentsracer-Aero von rechts" /><figcaption>Koga-Miyata Gentsracer-Aero von der Antriebsseite. Das Fahrrad gehört nicht mehr zur Sammlung.</figcaption></figure>
+
+      <section class="atala-facts" aria-label="Die wichtigsten Angaben">
+        <div><strong>1983</strong><span>Wahrscheinliches Modelljahr</span></div>
+        <div><strong>54 cm</strong><span>Größe CT</span></div>
+        <div><strong>G-61</strong><span>Silbergrün metallic</span></div>
+        <div><strong>ca. 10 kg</strong><span>Kataloggewicht</span></div>
+      </section>
+
+      <section class="atala-opening koga-opening"><p class="section-label">Alles musste durch die Luft</p><p>Die Schalthebel sitzen dicht nebeneinander oben auf dem Unterrohr. Bremsen, Naben, Pedale und Kurbelsatz folgen derselben Idee. Ob das auf einer gewöhnlichen Sonntagsrunde einen großen Unterschied machte, lässt sich diskutieren. Gründlich war Shimano jedenfalls gewesen.</p></section>
+
+      <section class="atala-story koga-dating">
+        <div><p class="section-label">Der Katalog korrigiert das Baujahr</p><h2>1983 – möglicherweise 1984 gekauft</h2></div>
+        <div><p>Das Fahrrad wurde früher als Modell von 1984 angegeben. Koga-Miyatas eigene Kataloge legen eine etwas andere Erklärung nahe.</p><p>Im Katalog von 1983 steht das <strong>Gentsracer-Aero GR-A</strong> in genau dieser Farbe G-61, Silbergrün metallic. Abbildung, Zierlinien, Rahmenmaterialien und Shimano 600 AX-Ausstattung entsprechen diesem Fahrrad. Im Katalog von 1984 ist der Name Aero verschwunden. Das Modell heißt dort Gentsracer GR, hat eine andere Lackierung und Shimano New 600 EX.</p><p>Am sichersten ist daher die Bezeichnung als Modell von 1983. Verkauft oder in Gebrauch genommen worden sein kann es durchaus 1984. Ohne Rahmennummer lässt sich die Datierung nicht weiter eingrenzen, und das ist auch nicht unbedingt nötig.</p></div>
+      </section>
+
+      <section class="koga-detail-grid">
+        <figure><img src={`${imageRoot}/model-shifters.jpg`} alt="Gentsracer-Aero-Schriftzug, Tange-Aufkleber und Schalthebel oben auf dem Unterrohr" loading="lazy" /><figcaption>Der Modellname und die beiden zusammenliegenden Schalthebel auf dem Unterrohr. Diese Position gehörte zur Aero-Idee.</figcaption></figure>
+        <figure><img src={`${imageRoot}/left-side.jpg`} alt="Koga-Miyata Gentsracer-Aero von links" loading="lazy" /><figcaption>Das vollständige Fahrrad von links. Der Lack ist mit kleineren Abplatzern und Gebrauchsspuren gut erhalten.</figcaption></figure>
+      </section>
+
+      <section class="atala-components koga-frame">
+        <div><p class="section-label">Niederländischer Name, japanischer Rahmen</p><h2>Tange und Miyata unter dem Lack</h2></div>
+        <div><p>Andries Gaastra, zuvor Verkaufsleiter bei Batavus, gründete Koga 1974. Der Name entstand aus den Anfangsbuchstaben des Nachnamens seiner Frau Marion Kowallik und seines eigenen.</p><p>Koga übernahm Entwicklung, Spezifikation und Montage in den Niederlanden, Miyata fertigte die Rahmen in Japan. Die Hauptrohre des Gentsracer-Aero bestehen aus doppelt konifiziertem Tange Champion No. 2-Chrommolybdänstahl. Hinterbau und Gabel bestehen laut Katalog aus Miyata Hi-Manga-Spezialstahl.</p><p>Doppelt konifiziert bedeutet, dass die Rohre an den Verbindungen dickere und in der Mitte dünnere Wände haben. Das spart Gewicht, wo der Stahl nicht dieselbe Wandstärke benötigt.</p></div>
+      </section>
+
+      <figure class="koga-wide-mechanics"><img src={`${imageRoot}/drivetrain.jpg`} alt="Shimano 600 AX-Antrieb mit Schaltwerk, Umwerfer und Kurbelsatz" loading="lazy" /><figcaption>600 AX vom Schaltwerk bis zum Kurbelsatz. Die Formen wurden glatter, mehrere bewegliche Teile verkleidet.</figcaption></figure>
+
+      <section class="atala-story koga-ax">
+        <div><p class="section-label">Shimano 600 AX</p><h2>Aerodynamik bis ins Pedal</h2></div>
+        <div><p>Shimano brachte 600 AX um 1980–81 als zweithöchste Stufe seines Programms Aerodynamic System Components auf den Markt. Die Gruppe lag unter Dura-Ace AX und sollte Vorsprünge und Luftverwirbelungen an den Fahrradteilen verringern.</p><p>Die Feder des Schaltwerks liegt hinter einer großen runden Abdeckung. Die Bremsen haben ein flaches, abgerundetes Profil. Die besonderen Dyna-Drive-Pedale nutzen ein großes Pedalgewinde. So konnte die Trittfläche um die Achse statt über ihr liegen. Der Fuß kam etwas tiefer, die Stirnfläche wurde kleiner.</p><p>Die Lösung erforderte eigene Kurbeln und eigene Pedale. Ein dauerhafter Standard wurde daraus nicht. Gerade deshalb ist sie heute interessant: AX zeigt einen Zeitpunkt, an dem Shimano bereit war, vertraute Teile einer gemeinsamen Idee zuliebe zu verändern.</p></div>
+      </section>
+
+      <section class="atala-details koga-details">
+        <figure><img src={`${imageRoot}/dyna-drive.jpg`} alt="Shimano 600 AX Dyna-Drive-Kurbelsatz und Pedal mit Fußhaken" loading="lazy" /><figcaption>Dyna-Drive platzierte die Trittfläche tief um die ungewöhnlich große Pedalachse.</figcaption></figure>
+        <figure><img src={`${imageRoot}/rear-derailleur.jpg`} alt="Nahaufnahme des Shimano 600 AX-Schaltwerks" loading="lazy" /><figcaption>Das runde Federgehäuse gibt dem 600 AX-Schaltwerk sein charakteristisches Profil.</figcaption></figure>
+        <figure><img src={`${imageRoot}/front-brake.jpg`} alt="Shimano 600 AX-Vorderradbremse an der silbergrünen Gabel" loading="lazy" /><figcaption>Die Vorderradbremse liegt eng um das Laufrad. Die Speichen zeigen deutlichen Oberflächenrost.</figcaption></figure>
+      </section>
+
+      <section class="koga-specs">
+        <div><p class="section-label">Was Bilder und Katalog zeigen</p><h2>Kurze Spezifikation</h2></div>
+        <dl>
+          <div><dt>Modell</dt><dd>Gentsracer-Aero GR-A</dd></div><div><dt>Rahmen</dt><dd>Tange Champion No. 2 / Miyata Hi-Manga</dd></div>
+          <div><dt>Gruppe</dt><dd>Überwiegend Shimano 600 AX</dd></div><div><dt>Kurbel</dt><dd>600 AX Dyna-Drive, laut Katalog 42/52</dd></div>
+          <div><dt>Naben</dt><dd>Shimano 600 AX</dd></div><div><dt>Felgen</dt><dd>Mavic, genaues Modell nicht bestätigt</dd></div>
+          <div><dt>Reifen auf den Bildern</dt><dd>Michelin Hi-Lite Road 700 × 20C</dd></div><div><dt>Status</dt><dd>Früher in der Sammlung</dd></div>
+        </dl>
+      </section>
+
+      <section class="atala-era koga-era"><p class="section-label">Nah am Katalog – aber nicht unberührt</p><blockquote>Ein stimmiges AX-Fahrrad mit <em>späteren Verschleißteilen.</em></blockquote><div><p>Der Katalog von 1983 nennt Mavic-Felgen und 32 Speichen. Das genaue Felgenmodell ist auf den Bildern nicht lesbar und wird deshalb nur als Mavic erfasst. Der Katalogkurbelsatz hatte 42/52 Zähne und hinten sechs eng abgestufte Gänge. Die tatsächlichen Zähnezahlen sollten gezählt werden, bevor sie als sicher ursprünglich beschrieben werden.</p><p>Die Michelin Hi-Lite Road 700 × 20C-Reifen sind vermutlich spätere Ersatzteile. Auch der Sattel wirkt neuer als der Koga-Miyata 80-S-DX-Sattel im Katalog. Das Fahrrad ist sehr zeittypisch und besitzt eine bemerkenswert vollständige 600 AX-Ausstattung. Als vollständig katalogoriginal sollte es nicht bezeichnet werden.</p></div></section>
+
+      <section class="period-sources koga-sources"><p class="section-label">Quellen</p><h2>Der Katalog als Gegenprüfung</h2><ul><li>Koga-Miyata, niederländischer Produktkatalog 1983, Gentsracer-Aero GR-A und Spezifikationsübersicht.</li><li>Koga-Miyata, niederländischer Produktkatalog 1984, Gentsracer GR.</li><li>Koga, offizielle Unternehmensgeschichte zu Gründung und Zusammenarbeit mit Miyata.</li><li>Shimano, 100 Products History: Shimano 600 und 600 AX.</li></ul></section>
+
+      <section class="atala-closing koga-closing"><p>Das Gentsracer-Aero zeigt eine kurze Zeit, in der Aerodynamik mehr als eine neue Rahmenform bedeutete. Selbst das Pedalgewinde musste weichen.</p><a href={`${base}/de/fahrraeder/`}>← Zurück zu den Fahrrädern</a></section>
+    </main>
+
+    <SiteFooter lang="de" />
+  </body>
+</html>

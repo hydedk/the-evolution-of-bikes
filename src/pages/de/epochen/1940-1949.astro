@@ -1,0 +1,64 @@
+---
+import { germanPageLink } from '../../../data/germanStoryLinks';
+const germanComponentDestination = germanPageLink('/komponenter/campagnolo-cambio-corsa/');
+import GermanStoryLink from '../../../components/GermanStoryLink.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+import PeriodStructure from '../../../components/PeriodStructure.astro';
+const facts = [
+  ['1940', 'Coppi gewinnt den Giro mit 20 Jahren'],
+  ['1946', 'Der Giro d’Italia kehrt zurück'],
+  ['1947', 'Die Tour de France kehrt zurück'],
+  ['1949', 'Coppi gewinnt als Erster Giro und Tour im selben Jahr'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Radsport in den 1940er-Jahren: die Unterbrechung durch den Krieg, die Rückkehr von Giro und Tour, Bartali gegen Coppi und Campagnolos mechanische Zwischenlösungen." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Als der Krieg die Straßen sperrte · 1940–1949" />
+    <meta property="og:description" content="Ein Jahrzehnt, in dem die großen Rennen verschwanden und in ein verändertes Europa zurückkehrten." />
+    <meta property="og:image" content="https://teob.dk/images/periods/1940-1949/efterkrigsfelt-illustration.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Als der Krieg die Straßen sperrte · 1940–1949</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" /><link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-periods.css`} /><link rel="alternate" hreflang="da" href="https://teob.dk/perioder/1940-1949/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/1940-1949/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/1940-1949/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/1940-1949/" /><link rel="canonical" href="https://teob.dk/de/epochen/1940-1949/" /></head>
+  <body>
+    <SiteHeader lang="de" current="periods" translations={{ da: "/perioder/1940-1949/", en: "/en/periods/1940-1949/" }} />
+    <main data-german-periods><article class="wildwest-page decade1940-page">
+      <header class="wildwest-hero decade1940-hero"><div><p class="section-label">Die Epoche 1940–1949</p><h1>Als der Krieg<br /><em>die Straßen sperrte</em></h1></div><p>Die großen Rundfahrten verschwanden. Als sie zurückkehrten, stand der Radsport sowohl für Kontinuität als auch für Wiederaufbau.</p></header>
+
+      <figure class="decade1970-hero-image"><img src={`${base}/images/periods/1940-1949/efterkrigsfelt-illustration.jpg`} alt="Illustration eines Fahrerfeldes auf einer beschädigten italienischen Landstraße kurz nach dem Zweiten Weltkrieg" /><figcaption>Ein allgemeines Nachkriegsmotiv mit zeittypischen Fahrrädern und Trikots. KI-generierte Illustration — kein Bild eines bestimmten Rennens oder namentlich bekannter Fahrer.</figcaption></figure>
+
+      <PeriodStructure period="1940-1949" language="de" />
+
+      <section class="wildwest-lead decade1940-lead"><p class="section-label">Ein Bruch mitten im Rennkalender</p><p>Ein Jahrzehnt bedeutet normalerweise Fortsetzung. Die 1940er-Jahre brachten zunächst eine Unterbrechung. Rennen, Fabriken, Zeitungen und das Leben der Fahrer wurden in den Krieg hineingezogen. Später musste der Sport seinen Rhythmus neu aufbauen.</p></section>
+
+      <section class="era-facts decade1970-facts" aria-label="Schlaglichter auf den Radsport der 1940er-Jahre">{facts.map(([number, label]) => <div><strong>{number}</strong><span>{label}</span></div>)}</section>
+
+      <section class="wildwest-copy"><div><p class="section-label">1940–1945</p><h2>Die großen Rundfahrten verschwinden</h2></div><div><p>Fausto Coppi gewann den Giro d’Italia 1940 mit nur 20 Jahren. Danach wurde das Rennen bis 1946 eingestellt. Die Tour de France hatte zuletzt 1939 stattgefunden und kehrte erst 1947 zurück.</p><p>Der Radsport kam nicht vollständig zum Erliegen. Lokale und nationale Rennen wurden veranstaltet, soweit die Verhältnisse es zuließen. Der internationale Kalender war jedoch zerrissen. Grenzen, Transport, Treibstoff, Material und Sicherheit setzten völlig andere Bedingungen als vor dem Krieg.</p><p>Für viele Fahrer waren die verlorenen Saisons mehr als eine Lücke in der Ergebnisliste. Sie fielen mitten in jene wenigen Jahre, in denen ein Profi normalerweise körperlich am leistungsfähigsten war.</p></div></section>
+
+      <section class="wildwest-copy dark"><div><p class="section-label">1946</p><h2>Der Giro kehrt zurück</h2></div><div><p>Als der Giro d’Italia 1946 wieder stattfand, führte die Strecke durch ein Land mit sichtbaren Kriegsschäden und tiefen politischen Spannungen. Die Gazzetta dello Sport erschien seit 1945 wieder und kündigte im Januar 1946 die Rückkehr des Rennens an.</p><p>Gino Bartali gewann vor Fausto Coppi. Ihre Rivalität hatte Wurzeln in der Vorkriegszeit, erhielt nun aber eine Bedeutung über die beiden Fahrer hinaus. Bartali wurde oft als traditionsverbundener, gläubiger Held dargestellt, Coppi als schlanker, moderner und methodischer Herausforderer. Die Wirklichkeit war vielschichtiger, doch der Gegensatz lieferte guten Zeitungsstoff.</p><p>Im folgenden Jahr gewann Coppi den Giro. 1949 siegte er sowohl beim Giro d’Italia als auch bei der Tour de France. Als Erster gewann er die beiden großen Rundfahrten im selben Jahr.</p></div></section>
+
+      <section class="decade1940-return"><div><span>1947</span><h2>Die Tour findet einen neuen Sieger</h2><p>Jean Robic ging in die letzte Etappe, ohne das Gelbe Trikot je getragen zu haben. Ein Angriff auf dem Weg nach Paris drehte das Klassement. Er gewann die erste Tour nach dem Krieg.</p></div><div><span>1948</span><h2>Bartali zehn Jahre später</h2><p>Gino Bartali gewann die Tour de France zum zweiten Mal — zehn Jahre nach seinem Sieg 1938. Seine Angriffe in den Alpen entschieden das Rennen nach Regen, Kälte und Schnee in den Bergen.</p></div></section>
+
+      <section class="decade1970-mechanics"><div><p class="section-label">Die Mechanik zwischen zwei Zeiten</p><h2>Das Rad musste noch immer gelöst werden</h2><p>1946 gab Campagnolo seinem Zweistangensystem den Namen Cambio Corsa. Der Fahrer konnte zwischen den Ritzeln wechseln, ohne abzusteigen. Er musste jedoch nach hinten greifen, die Hinterachse lösen, die Kette umlegen und das Rad wieder festspannen, während das Fahrrad rollte.</p><p>Heute wird die Konstruktion oft als »Selbstmordschaltung« bezeichnet. Das war damals nicht ihr üblicher Name. Für die Profis jener Zeit war sie ein anspruchsvoller, aber brauchbarer Schritt zwischen dem Wendehinterrad und dem federbelasteten Schaltwerk.</p><p>1949 folgte das Einstangensystem, das später unter dem Namen Paris–Roubaix bekannt wurde. Die Bedienung war einfacher. Das Hinterrad musste sich aber weiterhin verschieben, um die Kette gespannt zu halten.</p></div><aside aria-label="Typische Details eines Rennrads der 1940er-Jahre"><span>Stahlrahmen</span><span>Schlauchreifen</span><span>Wenige Ritzel</span><span>Stangenbetätigte Schaltung</span><span>Wolltrikot</span></aside></section>
+
+      <section class="wildwest-copy rust"><div><p class="section-label">Der letzte Platz wird sichtbar</p><h2>Das Schwarze Trikot</h2></div><div><p>Bei der Rückkehr des Giro 1946 wurde das Schwarze Trikot mit dem Fahrer am Ende des Klassements verbunden. Luigi Malabrocca wurde 1946 und 1947 Letzter und zur ersten großen Figur in der eigenartigen Nachgeschichte dieses Trikots.</p><p>Prämien und Aufmerksamkeit machten den letzten Platz so attraktiv, dass manche Fahrer versuchten, Zeit zu verlieren, ohne das Zeitlimit zu überschreiten. Es gibt viele Geschichten über Verstecke, Reifenpannen und absichtlich langsames Fahren. Die einzelnen Episoden sollten jedoch als eigenständige Geschichten untersucht werden.</p><p>1948 wurde Aldo Bini Letzter, nachdem er das Rennen mit einer gebrochenen Hand beendet hatte. Seine Platzierung war deshalb etwas ganz anderes als ein komischer Wettstreit darum, am langsamsten anzukommen.</p></div></section>
+
+      <section class="wildwest-copy"><div><p class="section-label">Essen, Medizin und Erfahrung</p><h2>Bevor die Sportwissenschaft zum System wurde</h2></div><div><p>Die Ernährung der Fahrer richtete sich eher nach Tradition, Mannschaftsgewohnheiten und Verfügbarkeit als nach genauen Plänen für Kohlenhydrate und Flüssigkeit. Brot, Reis, Nudeln, Eier und Fleisch gehörten zu großen Mahlzeiten. Kaffee, Wein und andere Getränke konnten die Fahrer ebenfalls durch lange Tage begleiten.</p><p>Es liegt nahe, die Zeit auf Steaks und Rotwein zu reduzieren. Die Rationierung während und nach dem Krieg machte die Wirklichkeit jedoch viel uneinheitlicher. Schon der Zugang zu Lebensmitteln gehörte zu den Bedingungen.</p><p>Aufputschmittel wurden im Ausdauersport schon lange verwendet. Im Krieg kam Amphetamin beim Militär zum Einsatz. Nach 1945 verbreitete es sich in der Zivilgesellschaft und im Sport. Ein wirksames Antidopingsystem gab es noch nicht. Das bedeutet aber nicht, dass sich jedes genaue Cocktailrezept oder jede spätere Fahreraussage als sicherer Beleg für die 1940er-Jahre verwenden lässt.</p></div></section>
+
+      <section class="period-feature decade1940-related"><div><p class="section-label">Die Epoche im Metall sehen</p><h2>Vom Überblick zum Gegenstand</h2><p>Die Epoche wird als eigene Geschichte erzählt. Die verknüpften Seiten betrachten konkrete Fahrräder, Komponenten und Menschen genauer, ohne in das Epochenkapitel kopiert zu werden.</p></div><div class="period-feature-links"><a href={germanComponentDestination.href} hreflang={germanComponentDestination.language}><span>Komponente · 1946</span><strong>Campagnolo Cambio Corsa</strong><b>Mechanik ansehen →</b> {germanComponentDestination.language === 'da' && <span class="destination-language">(auf Dänisch)</span>}</a><GermanStoryLink slug="aldo-bini-maglia-nera-1948"><span>Geschichte · Giro 1948</span><strong>Aldo Bini und das Schwarze Trikot</strong><b>Geschichte lesen →</b></GermanStoryLink></div></section>
+
+      <section class="period-sources"><p class="section-label">Quellen</p><h2>Die Grundlage dieser Epoche</h2><ul><li><a href="https://archivio.giroditalia.it/eng/editions/1933-1947/">Giro d’Italia: offizielles historisches Archiv, 1933–1947</a></li><li><a href="https://archivio.giroditalia.it/it/edizioni/1948-1957/">Giro d’Italia: offizielles historisches Archiv, 1948–1957</a></li><li><a href="https://www.letour.fr/fr/actus/2024/arrivee-finale-arrivee-capitale-parc-des-princes-le-temple-du-velo-ii-iv/1316958">Tour de France: die Rückkehr und Robics Sieg 1947</a></li><li><a href="https://www.disraeligears.co.uk/site/documents_-_campagnolo.html">Disraeli Gears: Campagnolo-Dokumente und Schaltungsgeschichte</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/22073434/">Journal of the History of Medicine: militärischer Einsatz von Amphetamin im Zweiten Weltkrieg</a></li></ul></section>
+
+      <nav class="wildwest-next" aria-label="Weitere Navigation"><a href={`${base}/de/epochen/`}>← Alle Epochen</a><a href={germanComponentDestination.href} hreflang={germanComponentDestination.language}>Weiter zu Cambio Corsa → {germanComponentDestination.language === 'da' && <span class="destination-language">(auf Dänisch)</span>}</a></nav>
+    </article></main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

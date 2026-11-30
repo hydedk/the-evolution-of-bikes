@@ -1,0 +1,7 @@
+---
+import GermanThemePage from '../../../components/GermanThemePage.astro';
+import { germanThemes } from '../../../data/germanThemes.mjs';
+export function getStaticPaths() { return Object.keys(germanThemes).map(theme => ({ params: { theme }, props: { theme } })); }
+const { theme } = Astro.props;
+---
+<GermanThemePage {theme} />

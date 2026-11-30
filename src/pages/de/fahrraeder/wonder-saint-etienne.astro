@@ -1,0 +1,137 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const images = `${base}/images/bikes/wonder-saint-etienne`;
+const facts = [
+  ['Jahr', '1937'],
+  ['Marke', 'Wonder'],
+  ['Herkunft', 'Saint-Étienne, Frankreich'],
+  ['Erster Besitzer', 'Monsieur Paubert, Vannes'],
+  ['Schaltung', 'Super Champion Course'],
+  ['Einsatz', 'Straße und Bahn'],
+  ['Restaurierung', 'Originallack und erhaltene Patina'],
+  ['Dokumentation', 'Originaler Kaufbeleg'],
+];
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Die Geschichte von Monsieur Pauberts gut dokumentiertem Wonder-Rennrad aus Saint-Étienne, 1937 in Vannes gekauft." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Wonder Saint-Étienne – Rennrad von 1937" />
+    <meta property="og:description" content="Ein französisches Rennrad für Straße und Bahn, restauriert mit Originallack und zeitgemäßen Komponenten." />
+    <meta property="og:image" content="https://teob.dk/images/bikes/wonder-saint-etienne/hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Wonder Saint-Étienne – Rennrad von 1937 · The Evolution of Bikes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="alternate" hreflang="da" href="https://teob.dk/cykler/wonder-saint-etienne/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/bikes/wonder-saint-etienne/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/fahrraeder/wonder-saint-etienne/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/cykler/wonder-saint-etienne/" /><link rel="stylesheet" href={`${base}/styles/german-collection.css`} /></head>
+  <body>
+    <SiteHeader lang="de" current="bikes" translations={{ da: "/cykler/wonder-saint-etienne/", en: "/en/bikes/wonder-saint-etienne/" }} />
+
+    <main data-german-collection>
+      <article class="wonder-page">
+        <header class="wonder-hero">
+          <div class="bike-kicker"><a href={`${base}/de/fahrraeder/`}>← Fahrräder der Sammlung</a><span>Frankreich · 1937</span></div>
+          <h1>Wonder<br /><em>Saint-Étienne</em></h1>
+          <p>Ein französisches Rennrad für Straße und Bahn, mit einer Familiengeschichte, dem originalen Kaufbeleg und fast neun Jahrzehnten Gebrauchsspuren im Lack.</p>
+        </header>
+
+        <figure class="wonder-main-image">
+          <img src={`${images}/hero.webp`} alt="Das restaurierte Wonder Saint-Étienne-Rennrad von 1937 von der Seite" />
+          <figcaption>Das Wonder von 1937 nach der behutsamen Restaurierung. Originallack und Patina sind erhalten geblieben.</figcaption>
+        </figure>
+
+        <section class="wonder-opening">
+          <p class="section-label">Ein bekannter Anfang</p>
+          <div>
+            <p>Monsieur Paubert kaufte das Fahrrad 1937 in Vannes im Westen Frankreichs. Vor dem Krieg bestritt er damit einige Straßen- und Bahnrennen.</p>
+            <p>Bei vielen alten Rennrädern sind die Namen ihrer Fahrer verloren gegangen. Bei diesem Fahrrad sind der Name des Besitzers und die Kaufunterlagen noch vorhanden.</p>
+          </div>
+        </section>
+
+        <dl class="bike-facts wonder-facts" aria-label="Angaben zum Wonder-Rennrad">
+          {facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+        </dl>
+
+        <section class="wonder-provenance">
+          <div class="wonder-copy">
+            <p class="section-label">Herkunftsgeschichte</p>
+            <h2>Ein Name auf dem Kaufbeleg</h2>
+            <p>Das Fahrrad wurde von Monsieur Pauberts Enkel zusammen mit dem originalen Kaufbeleg von 1937 erworben. Ausgestellt hat ihn der Fahrradhändler M. Rio in La Madeleine in Vannes, der unter anderem Wonder führte.</p>
+            <p>Das Dokument verbindet Fahrrad, Ort und Besitzer und gibt ihm eine ungewöhnlich gut belegte Geschichte.</p>
+          </div>
+          <figure>
+            <img src={`${images}/receipt.webp`} alt="Originaler französischer Kaufbeleg von 1937 mit dem Namen Monsieur Paubert" loading="lazy" />
+            <figcaption>Der originale Kaufbeleg aus Vannes, datiert auf 1937.</figcaption>
+          </figure>
+        </section>
+
+        <section class="wonder-before">
+          <figure>
+            <img src={`${images}/before.webp`} alt="Das Wonder beim Kauf mit einer neueren Schaltung" loading="lazy" />
+            <figcaption>So sah das Fahrrad beim Kauf aus. Die Schaltung war inzwischen durch eine neuere Lösung aus der Zeit um 1947 ersetzt worden.</figcaption>
+          </figure>
+          <div class="wonder-copy">
+            <p class="section-label">Der Fundzustand</p>
+            <h2>Zehn Jahre zu modern</h2>
+            <p>Als das Fahrrad in die Sammlung kam, trug es eine neuere Schaltung von 1947. Sie zeigte ein Kapitel seiner Nutzungsgeschichte, entsprach aber nicht der ursprünglichen Ausstattung von 1937.</p>
+            <p>Es dauerte mehrere Jahre, die zum Alter und zum ursprünglichen Aufbau passenden Komponenten zu finden. Die Restaurierung erfolgte behutsam: Die Technik wurde wieder dem Stand von 1937 angenähert, während Lack, Schriftzüge und Gebrauchsspuren erhalten blieben.</p>
+          </div>
+        </section>
+
+        <section class="wonder-component">
+          <div class="wonder-copy">
+            <p class="section-label">Super Champion Course</p>
+            <h2>Schalten vor dem modernen Schaltwerk</h2>
+            <p>Oscar Egg brachte Anfang der 1930er Jahre das Champion-System auf den Markt, gefolgt vom Super Champion. An diesem Fahrrad arbeitet das Super Champion Course mit einer Kettenführung am Hinterrad und einem separaten Kettenspanner nahe der Kurbel.</p>
+            <p>Mit einem Hebel am Rahmen bewegte der Fahrer die Kette zwischen den Ritzeln. Das Schalten erforderte Geschick und ein kurzes Rückwärtstreten. Vom heutigen Klicken war das weit entfernt, doch es war ein entscheidender Schritt zum vertrauten Schaltwerk.</p>
+          </div>
+          <div class="wonder-detail-grid">
+            <figure><img src={`${images}/drivetrain.webp`} alt="Super Champion Course-Schaltung und Kettenführung am Hinterrad" loading="lazy" /><figcaption>Das Super Champion Course-System und die besondere Konstruktion am Hinterbau.</figcaption></figure>
+            <figure><img src={`${images}/shifter.webp`} alt="Schalthebel und Kettenspanner am Wonder" loading="lazy" /><figcaption>Die getrennte Betätigung und der Kettenspanner nahe der Kurbel.</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="wonder-era">
+          <p class="section-label">1937</p>
+          <blockquote>Das Jahr, in dem die Schaltung bei der Tour de France mitfahren durfte.</blockquote>
+          <div>
+            <p>1937 erlaubte die Tour de France erstmals Gangschaltungen. Für das Rennen wurde Super Champion ausgewählt, und Roger Lapébie gewann die Tour mit diesem System. Monsieur Pauberts Wonder stammt damit genau aus dem Jahr, in dem sich die Schaltung auf der größten Bühne des Radsports durchsetzte.</p>
+            <p>Der besondere Oscar Egg/Super Champion-Hinterbau erlaubte es, das Fahrrad für die Straße mit einer Schaltung oder für die Bahn mit starrem Gang auszustatten. Ein Rahmen konnte den Fahrer so durch zwei unterschiedliche Disziplinen begleiten.</p>
+          </div>
+        </section>
+
+        <section class="wonder-details">
+          <figure><img src={`${images}/cockpit.webp`} alt="Lenker, Trinkflasche und Bremshebel des Wonder" loading="lazy" /><figcaption>Lenker, Bremshebel und Trinkflasche in zeittypischer Ausführung.</figcaption></figure>
+          <figure><img src={`${images}/bottle.webp`} alt="Nahaufnahme von Trinkflasche und Lenkerbereich am Wonder" loading="lazy" /><figcaption>Die Einzelheiten wurden als Teil des Ganzen erhalten.</figcaption></figure>
+        </section>
+
+        <section class="wonder-brand-history">
+          <div><p class="section-label">Die Marke</p><h2>Aus der Fahrradstadt Saint-Étienne</h2></div>
+          <div><p>Wonder wurde von Jules Ravat in Saint-Étienne hergestellt, einem der wichtigsten Zentren der französischen Fahrradindustrie. Der Name Wonder wurde dort 1910 eingetragen.</p><p>Historische Sammlerarchive geben an, dass die Fabrik um 1926 etwa 40.000 Fahrräder jährlich produzierte und rund 1.200 Menschen beschäftigte. Monsieur Pauberts Rennrad kam also von einem großen Hersteller, hat aber als sehr persönliches Einzelstück überlebt.</p></div>
+        </section>
+
+        <section class="wonder-sources">
+          <p class="section-label">Quellen und Anmerkungen</p>
+          <ul>
+            <li>Die Angaben zu Herkunft, Restaurierung und Nutzung beruhen auf dem originalen Kaufbeleg und der überlieferten Besitzergeschichte der Sammlung.</li>
+            <li><a href="https://archives.saint-etienne.fr/histoires-stephanoises-1/tranches-dhistoire/sport/a-bicyclette-1">Archives municipales de Saint-Étienne</a> zur Fahrradindustrie der Stadt.</li>
+            <li><a href="https://httpcyclomotosloire.e-monsite.com/pages/marque-en-a/wonder.html">Historisches Markenverzeichnis für Wonder/Jules Ravat</a>.</li>
+            <li><a href="https://velo.outsideonline.com/road/road-racing/how-tour-de-france-embraced-derailleurs/">Velo: Die Tour de France und die Zulassung von Schaltungen 1937</a>.</li>
+          </ul>
+        </section>
+
+        <nav class="bike-bottom-nav" aria-label="Navigation zwischen den Fahrrädern"><a href={`${base}/de/fahrraeder/cycles-france-sport/`}>← Cycles France-Sport</a><a href={`${base}/de/fahrraeder/`}>Alle Fahrräder →</a></nav>
+      </article>
+    </main>
+
+    <SiteFooter lang="de" />
+  </body>
+</html>

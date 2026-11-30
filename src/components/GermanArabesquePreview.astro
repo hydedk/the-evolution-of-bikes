@@ -1,0 +1,57 @@
+---
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import GermanComponentHead from './GermanComponentHead.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const images = `${base}/images/components/shimano-600-ex-arabesque`;
+const facts = [
+  ['Vorgestellt', '1978'],
+  ['Hersteller', 'Shimano'],
+  ['Land', 'Japan'],
+  ['Serie', '600 EX · 6200'],
+  ['Schaltung', 'Friktion'],
+  ['Typische Kombination', '2 × 5 oder 2 × 6'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head><GermanComponentHead slug="shimano-600-ex-arabesque" title="Shimano 600 EX Arabesque – japanische Schaltgruppe" description="Shimano 600 EX Arabesque: japanische Präzision, mechanische Neuerungen und dekorative Muster in einer Komponentengruppe." image="/images/components/shimano-600-ex-arabesque/group-illustration.webp" imageAlt="Historische Abbildung der Komponenten der Shimano-600-EX-Arabesque-Gruppe" /></head>
+  <body>
+    <SiteHeader lang="de" translations={{ da: '/komponenter/shimano-600-ex-arabesque/', en: '/en/components/shimano-600-ex-arabesque/' }} />
+    <main data-german-component><article class="component-page">
+      <header class="component-hero"><div><p class="section-label">Komponentenarchiv · 1978</p><h1>Shimano 600 EX<br /><em>Arabesque</em></h1></div><p>Als Shimano Mechanik zum Schmuck machte.</p></header>
+
+      <figure class="component-hero-image"><img src={`${images}/group-illustration.webp`} alt="Historische Abbildung der Komponenten der Shimano-600-EX-Arabesque-Gruppe" /><figcaption>Die Shimano-600-EX-Serie im Überblick: Kurbelgarnitur, Schalthebel, Schaltwerk, Umwerfer, Bremsen, Naben, Pedale und Kette. Historische Katalogabbildung.</figcaption></figure>
+
+      <section class="component-opening"><p class="section-label">Form und Funktion</p><div><p>Ein Blick auf die Details lohnt sich. Die kleinen geschwungenen Muster auf Schaltwerk, Kurbelarm und Schalthebeln wirken fast so, als gehörten sie an einen italienischen Rahmen aus Handarbeit — und genau darum ging es.</p></div></section>
+
+      <section class="component-facts" aria-label="Angaben zu Shimano 600 EX Arabesque">{facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</section>
+
+      <section class="component-narrative">
+        <aside><span>Japan</span><strong>1978</strong><i></i><span>Europa</span></aside>
+        <div class="component-copy">
+          <p class="dropcap">1978 brachte Shimano die 600 EX Arabesque auf den Markt. Der japanische Hersteller war noch dabei, sich auf dem europäischen Markt einen Namen zu machen, auf dem besonders Campagnolo an den feineren Rennrädern stark vertreten war. Shimano wählte deshalb einen interessanten Weg: Die Gruppe sollte nicht nur gut funktionieren. Sie sollte auch schön sein.</p>
+          <p>Die charakteristischen Arabesken wurden so gestaltet, dass sie zu den handgebauten europäischen Stahlrahmen der Zeit passten. Shimanos eigene Produktgeschichte beschreibt genau diesen Wunsch: eine zusammengehörige Gruppe zu schaffen, die mit der eleganten Handwerksarbeit der Chrom-Molybdän-Rahmen harmonierte.</p>
+
+          <blockquote>Japanische Präzision, gekleidet für das europäische Rennrad.</blockquote>
+
+          <h2>Ein kleiner mechanischer Kniff</h2>
+          <p>Unter den Verzierungen steckte zugleich moderne Technik. Der sogenannte <em>Hatch-Plate Mechanism</em> des Schaltwerks ermöglichte es, die Kette freizugeben und das Schaltwerk abzunehmen, ohne zuvor die Kette zu öffnen oder eine Schaltröllchenschraube zu entfernen. Das erleichterte dem Mechaniker die Arbeit.</p>
+          <p>Shimano bot außerdem ein kassettenbasiertes Freehub-System an, das mehr Ritzelkombinationen und eine größere Auswahl an Übersetzungen ermöglichte. Die historischen Katalogseiten zeigen Versionen für fünf und sechs Ritzel.</p>
+        </div>
+      </section>
+
+      <section class="catalog-spread">
+        <figure><img src={`${images}/catalog-drivetrain.webp`} alt="Shimano-Katalogseite mit Schaltwerk, Schalthebeln, Umwerfer, Kurbelgarnitur und Kette" loading="lazy" /><figcaption>Der Antrieb: RD-6200-Schaltwerk, SL-6200/6210-Schalthebel, FD-6200-Umwerfer und FC-6200/6210-Kurbelgarnitur.</figcaption></figure>
+        <figure><img src={`${images}/catalog-brakes-freehub.webp`} alt="Shimano-Katalogseite mit Freehub, Bremsen und Steuersatz" loading="lazy" /><figcaption>Freehub, Bremsen und Steuersatz aus derselben 600-EX-Serie.</figcaption></figure>
+      </section>
+
+      <section class="friction-section"><div><p class="section-label">Gefühl in den Fingerspitzen</p><h2>Der Fahrer musste den Gang selbst finden</h2></div><div><p>Geschaltet wurde weiterhin mit Friktion. Es gab keine festen Klicks und keine automatische Indexierung: Mit dem Hebel am Unterrohr bewegte der Fahrer das Schaltwerk so lange, bis die Kette sauber auf dem gewünschten Ritzel lief.</p><p>Das erforderte Übung und Fingerspitzengefühl, schuf aber auch eine direkte Verbindung zwischen Hand, Schaltzug, Schaltwerk und Kette. Die SIS-Indexierung mit festen Rastpunkten kam erst später in der Entwicklung der 600er-Serie.</p></div></section>
+
+      <section class="component-closing"><p class="section-label">Was bleibt</p><blockquote>Moderne Komponenten sind leichter, schneller und präziser — aber sind sie eigentlich schöner?</blockquote><p>600 EX Arabesque wurde zu etwas Besonderem: eine Gruppe, deren Verzierung die Technik nicht verbarg, sondern den Blick auf sie lenkte. Deshalb hebt sie sich bis heute unter den klassischen Rennradkomponenten ab.</p></section>
+
+      <nav class="era-bottom-nav" aria-label="Weiterführende Navigation"><a href={`${base}/de/`} hreflang="de">← Zurück zur Startseite</a><a href={`${base}/de/epochen/1900-1920/`} hreflang="de">Über die Epoche 1900–1919 lesen →</a></nav>
+    </article></main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

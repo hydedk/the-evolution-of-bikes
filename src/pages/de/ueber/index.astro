@@ -1,0 +1,125 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const facts = [
+  ['Zeitraum', 'ca. 1919–2013'],
+  ['Ausgestellte Fahrräder', '12'],
+  ['Länder', 'Frankreich, Italien und Dänemark'],
+  ['Materialien', 'Stahl, Aluminium und Carbon'],
+  ['Thema', 'Technik, Handwerk und Radsport'],
+  ['Entwicklung', 'Vom Wende\u00ADhinterrad zur modernen Rennrad\u00ADtechnik'],
+];
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Die persönliche Fahrradsammlung hinter The Evolution of Bikes: wie sie entstand und wie sie Radsportgeschichte, Technik und Handwerk verbindet." />
+    <meta property="og:image" content="https://teob.dk/images/about/vaerksted.webp" />
+    <title>Über die Sammlung · The Evolution of Bikes</title>
+    <link rel="alternate" hreflang="da" href="https://teob.dk/om/" />
+    <link rel="alternate" hreflang="en" href="https://teob.dk/en/about/" />
+    <link rel="alternate" hreflang="de" href="https://teob.dk/de/ueber/" />
+    <link rel="alternate" hreflang="x-default" href="https://teob.dk/om/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  </head>
+  <body>
+    <SiteHeader lang="de" current="about" translations={{ da: '/om/', en: '/en/about/' }} />
+
+    <main data-german-about>
+      <article class="about-page">
+        <header class="about-hero">
+          <p class="section-label">Wie die Sammlung entstand</p>
+          <h1>Eine Leidenschaft für<br /><em>Radfahren, Geschichte</em><br />und Technik</h1>
+          <p class="about-subtitle">The Evolution of Bikes · Jahrzehnte auf zwei Rädern</p>
+        </header>
+
+        <figure class="about-image">
+          <img src={`${base}/images/about/vaerksted.webp`} alt="Illustration eines Fahrradmechanikers und eines Jungen in einer traditionellen Fahrradwerkstatt" />
+          <figcaption>Eine Illustration des Handwerks und des Wissens, das von Generation zu Generation weitergegeben wird. Das Bild ist kein historisches Dokument.</figcaption>
+        </figure>
+
+        <section class="about-opening">
+          <p class="section-label">Die Sammlung</p>
+          <div>
+            <p class="about-intro">The Evolution of Bikes — Jahrzehnte auf zwei Rädern — ist aus meiner großen Leidenschaft für das Radfahren, die Geschichte des Radsports und die Technik des Rennrads entstanden.</p>
+          </div>
+        </section>
+
+        <section class="about-collection-core">
+          <p class="section-label">Der Ausgangspunkt dieser Website</p>
+          <div>
+            <h2>Die Sammlung steht im Mittelpunkt</h2>
+            <p>Diese Website ist rund um die tatsächlich vorhandene Sammlung aufgebaut. Die Fahrräder bilden ihren festen Mittelpunkt. Jedes einzelne eröffnet Geschichten über die Fahrer, Rennen, Marken, Komponenten und technischen Lösungen seiner Zeit.</p>
+            <p>Die Geschichten, Epochen und technischen Erklärungen stehen deshalb nicht für sich allein. Sie gehen von der Sammlung aus und ermöglichen einen genaueren Blick auf die Fahrräder — als handgefertigte Gegenstände und als Zeugen der Entwicklung des Radsports.</p>
+          </div>
+        </section>
+
+        <div class="about-body">
+          <aside>
+            <span>Vom Einfachen</span>
+            <strong>1919</strong>
+            <i></i>
+            <strong>2013</strong>
+            <span>zum Modernen</span>
+          </aside>
+          <div class="about-copy">
+            <p>Seit vielen Jahren fasziniert mich, wie sich das Rennrad entwickelt hat: von den frühen, einfachen Stahlrädern mit Wendehinterrad bis zu den modernen, leichten und aerodynamischen Rennmaschinen. Jede Epoche hat ihre eigenen Lösungen, Materialien und Ideen. Und jedes Fahrrad erzählt etwas über die Zeit, in der es entstand.</p>
+
+            <p>Die Fahrräder der Sammlung habe ich über viele Jahre hinweg gefunden und zusammengetragen. Mehrere habe ich von Reisen nach Frankreich und Italien mitgebracht. Dort lebt die Fahrradgeschichte noch immer in kleinen Werkstätten, alten Scheunen, Kellern und bei Familien, die ihre Fahrräder über Generationen aufbewahrt haben.</p>
+
+            <blockquote>Jedes Fahrrad erzählt etwas über die Zeit, in der es entstand.</blockquote>
+
+            <p>Manche Fahrräder waren beim Fund fast vollständig. Andere wurden nach und nach aufgebaut. Rahmen, Schaltungen, Laufräder, Lenker, Sättel, Bremsen und weitere Komponenten stammen aus vielen verschiedenen Ländern.</p>
+
+            <p>Es konnte mehrere Jahre dauern, alle passenden Teile für ein einziges Fahrrad zu finden — besonders dann, wenn es möglichst korrekt und zeittypisch aufgebaut werden sollte.</p>
+
+            <h2>Mehr als eine Sammlung</h2>
+            <p>Bei der Arbeit ging es deshalb um mehr als das Sammeln von Fahrrädern. Sie war auch eine Reise durch die Geschichte der Fahrradindustrie und durch die Geschichten der Erfinder, Rahmenbauer, Mechaniker und Fahrer, die das Fahrrad immer wieder leichter, schneller und zuverlässiger machen wollten.</p>
+
+            <p>Die Sammlung zeigt die Entwicklung von schweren Stahlrahmen und einfachen Schaltungen hin zu Aluminium, Carbon, aerodynamischen Laufrädern und modernen Komponentengruppen. Genau diesen Zusammenhang zwischen Technik, Handwerk und Radsport möchte die Ausstellung zeigen.</p>
+
+            <p>Ich hoffe, dass viele Menschen Freude daran haben und dass sie Vertrautes wiedererkennen, neugierig werden und sich für die Geschichte des Radfahrens interessieren. Deshalb verbindet jedes Ausstellungsschild das gezeigte Fahrrad mit einer zentralen Geschichte aus seiner Zeit.</p>
+          </div>
+        </div>
+
+        <section class="about-facts">
+          <p class="section-label">Fakten</p>
+          <dl>
+            {facts.map(([label, value]) => (
+              <div><dt>{label}</dt><dd>{value}</dd></div>
+            ))}
+          </dl>
+        </section>
+
+        <section class="exhibition-contact">
+          <div>
+            <p class="section-label">Ausstellung</p>
+            <h2>Möchten Sie die<br />Sammlung ausstellen?</h2>
+          </div>
+          <div class="contact-copy">
+            <p>Die Sammlung kann in Geschäften, Kulturhäusern, Museen und Unternehmen, bei Radrennen oder anderen Veranstaltungen ausgestellt werden.</p>
+            <address>
+              <strong>Henning Renita Yde</strong>
+              <a href="mailto:hyde@hyde.dk">hyde@hyde.dk</a>
+              <a href="tel:+4520192695">+45 20 19 26 95</a>
+            </address>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <SiteFooter lang="de" />
+  </body>
+</html>
+
+<style>
+  .about-facts dl > div { min-width: 0; }
+  .about-facts dt, .about-facts dd { hyphens: auto; overflow-wrap: break-word; }
+</style>

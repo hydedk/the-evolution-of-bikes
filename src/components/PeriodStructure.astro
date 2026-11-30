@@ -4,12 +4,20 @@ import { promotionIsDue } from '../data/storyPromotion.mjs';
 const willardEntry = promotionPlan.entries.find(entry => entry.id === 'hist-000540');
 const willardReady = import.meta.env.DEV || (willardEntry && promotionIsDue(willardEntry, promotionPlan));
 import { themes, themeIds, contentForPeriod, localizeContent } from '../data/taxonomy';
-const { period = '1990-1999' } = Astro.props as { language?: 'da' | 'en'; lang?: 'da' | 'en'; period?: string };
-const language = (Astro.props.language ?? Astro.props.lang ?? 'da') as 'da' | 'en';
+import { germanPeriodContent, germanThemeNames } from '../data/germanPeriodContent';
+import { localizeGermanContent } from '../data/germanContent';
+import { germanStoryLink, germanPageLink } from '../data/germanStoryLinks';
+const { period = '1990-1999' } = Astro.props as { language?: 'da' | 'en' | 'de'; lang?: 'da' | 'en' | 'de'; period?: string };
+const language = (Astro.props.language ?? Astro.props.lang ?? 'da') as 'da' | 'en' | 'de';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const en = language === 'en';
-const items = localizeContent(contentForPeriod(period), language);
-const itemType = (type: string) => en ? ({ historie: 'Story', cykel: 'Bicycle', komponent: 'Component' }[type] ?? type) : ({ historie: 'Historie', cykel: 'Cykel', komponent: 'Komponent' }[type] ?? type);
+const de = language === 'de';
+const items = de ? localizeGermanContent(contentForPeriod(period)) : localizeContent(contentForPeriod(period), en ? 'en' : 'da');
+const itemType = (type: string) => de ? ({ historie: 'Geschichte', cykel: 'Fahrrad', komponent: 'Komponente' }[type] ?? type) : en ? ({ historie: 'Story', cykel: 'Bicycle', komponent: 'Component' }[type] ?? type) : ({ historie: 'Historie', cykel: 'Cykel', komponent: 'Komponent' }[type] ?? type);
+const itemLink = (item: typeof items[number]) => de && item.type === 'historie'
+  ? germanStoryLink(item.id)
+  : de && item.type === 'komponent' ? germanPageLink(item.canonicalUrl)
+  : { href: `${base}${en ? item.englishUrl : de && item.type === 'cykel' ? item.canonicalUrl.replace('/cykler/', '/de/fahrraeder/') : item.canonicalUrl}`, language: de && item.type === 'cykel' ? 'de' : en ? 'en' : 'da' };
 let boxes = en ? [
   ['The decade’s main development', 'Training, equipment and nutrition became more professional and more closely measured.'],
   ['What defined the period', 'Larger budgets, new materials, international television coverage and a growing doping shadow.'],
@@ -338,12 +346,12 @@ if (period === '1960-1969') {
     ['Tre ting, der ændrede cyklingen', 'Parallelogram-gearet blev normen. Aluminium bredte sig i komponenterne. Træning og fysiologi fik større betydning.'],
   ];
   timeline = en ? [
-    ['1960', 'Jacques Anquetil wins his second Tour de France.'], ['1962', 'The Tour returns to trade teams.'],
+    ['1961', 'Jacques Anquetil wins his second Tour de France.'], ['1962', 'The Tour returns to trade teams.'],
     ['1964', 'Anquetil and Poulidor ride shoulder to shoulder on Puy de Dôme.'], ['1966', 'The Tour’s doping controls prompt a rider protest.'],
     ['1967', 'Niels Fredborg becomes world champion; Tom Simpson dies on Mont Ventoux.'], ['1968', 'Fredborg takes Olympic silver in Mexico City.'],
     ['1969', 'Eddy Merckx wins his first Tour de France.'],
   ] : [
-    ['1960', 'Jacques Anquetil vinder sin anden Tour de France.'], ['1962', 'Touren vender tilbage til firmahold.'],
+    ['1961', 'Jacques Anquetil vinder sin anden Tour de France.'], ['1962', 'Touren vender tilbage til firmahold.'],
     ['1964', 'Anquetil og Poulidor kører skulder ved skulder på Puy de Dôme.'], ['1966', 'Tourens dopingkontroller udløser en rytterprotest.'],
     ['1967', 'Niels Fredborg bliver verdensmester; Tom Simpson dør på Mont Ventoux.'], ['1968', 'Fredborg tager OL-sølv i Mexico City.'],
     ['1969', 'Eddy Merckx vinder sin første Tour de France.'],
@@ -512,25 +520,32 @@ if (period === '2010-2019') {
     'menneskene-bag':'Trænere, ernæringseksperter, aerodynamikere, dataanalytikere, mekanikere og soigneurer blev en stadig mere specialiseret organisation omkring rytteren.',
   };
 }
+if (de) {
+  const translated = germanPeriodContent[period];
+  if (!translated) throw new Error(`Missing German period content: ${period}`);
+  boxes = translated.boxes;
+  timeline = translated.timeline;
+  periodThemeCopy = translated.periodThemeCopy;
+}
 const decadeName = en
   ? (period === '1800-1899' ? 'From the first races to 1899' : period === '1900-1920' ? '1900–1920' : period === '1920-1930' ? 'The 1920s' : period === '1930-1939' ? 'The 1930s' : period === '1940-1949' ? 'The 1940s' : period === '1950-1959' ? 'The 1950s' : period === '1960-1969' ? 'The 1960s' : period === '1970-1979' ? 'The 1970s' : period === '1980-1989' ? 'The 1980s' : period === '2000-2009' ? 'The 2000s' : period === '2010-2019' ? 'The 2010s' : 'The 1990s')
   : (period === '1800-1899' ? 'Fra de første løb – 1899' : period === '1900-1920' ? '1900–1920' : period === '1920-1930' ? '1920’erne' : period === '1930-1939' ? '1930’erne' : period === '1940-1949' ? '1940’erne' : period === '1950-1959' ? '1950’erne' : period === '1960-1969' ? '1960’erne' : period === '1970-1979' ? '1970’erne' : period === '1980-1989' ? '1980’erne' : period === '2000-2009' ? '2000’erne' : period === '2010-2019' ? '2010’erne' : '1990’erne');
 ---
 <section class="period-model" aria-labelledby="period-model-title">
-  <header><p class="section-label">{en ? 'The common period model' : 'Periodens faste overblik'}</p><h2 id="period-model-title">{en ? `${decadeName} in three views` : `${decadeName} i tre bokse`}</h2></header>
+  <header><p class="section-label">{de ? 'Der feste Epochenüberblick' : en ? 'The common period model' : 'Periodens faste overblik'}</p><h2 id="period-model-title">{de ? `${germanPeriodContent[period].decadeName} in drei Feldern` : en ? `${decadeName} in three views` : `${decadeName} i tre bokse`}</h2></header>
   <div class="period-summary-boxes">{boxes.map(([title, text], index) => <article><span>0{index + 1}</span><h3>{title}</h3>{index === 2 ? <ul>{text.split('. ').map((line) => <li>{line.replace(/\.$/, '')}</li>)}</ul> : <p>{text}</p>}</article>)}</div>
-  <div class="period-model-timeline"><header><p class="section-label">{en ? 'Selected events' : 'Udvalgte begivenheder'}</p><h2>{en ? 'A short timeline' : 'En kort tidslinje'}</h2></header><ol>{timeline.map(([year, text]) => <li><time>{year}</time><span>{text}</span></li>)}</ol></div>
-  <div class="period-theme-sections"><header><p class="section-label">{en ? 'Seven fixed themes' : 'Syv faste temaer'}</p><h2>{en ? 'The decade, seen across the site' : 'Årtiet på tværs af hjemmesiden'}</h2></header>
+  <div class="period-model-timeline"><header><p class="section-label">{de ? 'Ausgewählte Ereignisse' : en ? 'Selected events' : 'Udvalgte begivenheder'}</p><h2>{de ? 'Eine kurze Zeitleiste' : en ? 'A short timeline' : 'En kort tidslinje'}</h2></header><ol>{timeline.map(([year, text]) => <li><time>{year}</time><span>{text}</span></li>)}</ol></div>
+  <div class="period-theme-sections"><header><p class="section-label">{de ? 'Sieben feste Themen' : en ? 'Seven fixed themes' : 'Syv faste temaer'}</p><h2>{de ? 'Die Epoche auf der Website' : en ? 'The decade, seen across the site' : 'Årtiet på tværs af hjemmesiden'}</h2></header>
     {themeIds.map((id, index) => {
       const theme = themes[id];
       const related = items.filter((item) => item.themes.includes(id)).slice(0, 4);
       return <section id={id} class="period-theme-row">
-        <div><span>0{index + 1}</span><h3>{en ? theme.en : theme.da}</h3><p>{periodThemeCopy[id]}</p><a href={`${base}/${en ? 'en/themes' : 'tema'}/${id}/`}>{en ? 'Follow this theme through cycling history →' : 'Følg temaet gennem cykelhistorien →'}</a></div>
+        <div><span>0{index + 1}</span><h3>{de ? germanThemeNames[id] : en ? theme.en : theme.da}</h3><p>{periodThemeCopy[id]}</p><a href={`${base}/${de ? 'de/themen' : en ? 'en/themes' : 'tema'}/${id}/`} hreflang={de ? 'de' : undefined}>{de ? 'Dieses Thema durch die Fahrradgeschichte verfolgen →' : en ? 'Follow this theme through cycling history →' : 'Følg temaet gennem cykelhistorien →'}</a></div>
         <div class="period-theme-items">
           {related.length ? <>
-            {related.map((item) => <a class:list={{ 'has-card-image': Boolean(item.image) }} style={item.image ? `--card-image: url('${base}${item.image}')` : undefined} href={`${base}${en ? item.englishUrl : item.canonicalUrl}`}><small>{itemType(item.type)} · {item.year}</small><strong>{item.title}</strong></a>)}
-            {related.length % 2 === 1 && <div class="period-theme-placeholder" aria-hidden="true"><div class="brand period-card-brand"><span class="brand-mark">E<span>B</span></span><span>The Evolution<br/>of Bikes</span></div></div>}
-          </> : <p>{en ? 'No published content has this as a primary or secondary theme yet.' : 'Der er endnu ikke udgivet indhold med temaet som primær eller sekundær mærkning.'}</p>}
+            {related.map((item) => <a class:list={{ 'has-card-image': Boolean(item.image) }} style={item.image ? `--card-image: url('${base}${item.image}')` : undefined} href={itemLink(item).href} hreflang={de ? itemLink(item).language : undefined}><small>{itemType(item.type)} · {item.year}{de && itemLink(item).language === 'da' ? ' · auf Dänisch' : ''}</small><strong lang={de ? 'de' : undefined}>{item.title}</strong></a>)}
+            {related.length % 2 === 1 && <div class="period-theme-placeholder" aria-hidden="true"><div class="brand period-card-brand">{!de && <span class="brand-mark">E<span>B</span></span>}<span>The Evolution<br/>of Bikes</span></div></div>}
+          </> : <p>{de ? 'Zu diesem Thema sind noch keine Inhalte mit primärer oder sekundärer Zuordnung veröffentlicht.' : en ? 'No published content has this as a primary or secondary theme yet.' : 'Der er endnu ikke udgivet indhold med temaet som primær eller sekundær mærkning.'}</p>}
         </div>
       </section>;
     })}

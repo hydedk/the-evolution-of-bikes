@@ -1613,7 +1613,8 @@ export const approvedStories20261102 = {
       }
     ]
   }
-},
+}
+,
 "danguillaume-fredsloeb-1969": {
     "id": "hist-000220",
     "slug": "danguillaume-fredsloeb-1969",

@@ -1,26 +1,31 @@
 ---
 import { periods, themes, type ContentItem, type ThemeId } from '../data/taxonomy';
-const { items, language = 'da', initialTheme = '', initialPeriod = '', showTheme = true } = Astro.props as { items: ContentItem[]; language?: 'da' | 'en'; initialTheme?: ThemeId | ''; initialPeriod?: string; showTheme?: boolean };
+import { germanThemes, germanExplorerCopy } from '../data/germanThemes.mjs';
+import { germanPageLink } from '../data/germanStoryLinks';
+const { items, language = 'da', initialTheme = '', initialPeriod = '', showTheme = true } = Astro.props as { items: ContentItem[]; language?: 'da' | 'en' | 'de'; initialTheme?: ThemeId | ''; initialPeriod?: string; showTheme?: boolean };
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const en = language === 'en';
-const copy = en ? {
+const de = language === 'de';
+const copy = de ? germanExplorerCopy : en ? {
   search: 'Search', placeholder: 'Person, race, bicycle or component…', theme: 'Theme', allThemes: 'All themes', period: 'Period', allPeriods: 'All periods', type: 'Content type', allTypes: 'Stories, bicycles and components', story: 'Story', bike: 'Bicycle', component: 'Component', reset: 'Clear filters', none: 'No content matches these filters.', result: 'items shown', read: 'Open →'
 } : {
   search: 'Søg', placeholder: 'Person, løb, cykel eller komponent…', theme: 'Tema', allThemes: 'Alle temaer', period: 'Periode', allPeriods: 'Alle perioder', type: 'Indholdstype', allTypes: 'Historier, cykler og komponenter', story: 'Historie', bike: 'Cykel', component: 'Komponent', reset: 'Nulstil filtre', none: 'Intet indhold passer til filtrene.', result: 'elementer vist', read: 'Åbn →'
 };
 const typeLabel = (type: ContentItem['type']) => type === 'historie' ? copy.story : type === 'cykel' ? copy.bike : copy.component;
+const destination = (item: ContentItem) => de ? germanPageLink(item.canonicalUrl)! : { href: `${base}${en ? item.englishUrl : item.canonicalUrl}`, language };
+const periodLabel = (id: string, fallback: string) => id === '1800-1899' ? 'Von den ersten Rennen bis 1899' : id === '1900-1920' ? '1900–1919' : fallback;
 ---
-<section class="content-explorer" data-content-explorer data-language={language}>
+<section class="content-explorer" data-content-explorer data-language={language} data-result-label={copy.result}>
   <form class="content-filters" onsubmit="return false">
     <label class="content-search"><span>{copy.search}</span><input type="search" placeholder={copy.placeholder} data-content-search /></label>
-    {showTheme && <label><span>{copy.theme}</span><select data-content-theme><option value="">{copy.allThemes}</option>{Object.entries(themes).map(([id, theme]) => <option value={id} selected={id === initialTheme}>{en ? theme.en : theme.da}</option>)}</select></label>}
-    <label><span>{copy.period}</span><select data-content-period><option value="">{copy.allPeriods}</option>{periods.map(([id, da, enLabel]) => <option value={id} selected={id === initialPeriod}>{en ? enLabel : da}</option>)}</select></label>
+    {showTheme && <label><span>{copy.theme}</span><select data-content-theme><option value="">{copy.allThemes}</option>{Object.entries(themes).map(([id, theme]) => <option value={id} selected={id === initialTheme}>{de ? germanThemes[id as ThemeId].title : en ? theme.en : theme.da}</option>)}</select></label>}
+    <label><span>{copy.period}</span><select data-content-period><option value="">{copy.allPeriods}</option>{periods.map(([id, da, enLabel]) => <option value={id} selected={id === initialPeriod}>{de ? periodLabel(id, da) : en ? enLabel : da}</option>)}</select></label>
     <label><span>{copy.type}</span><select data-content-type><option value="">{copy.allTypes}</option><option value="historie">{copy.story}</option><option value="cykel">{copy.bike}</option><option value="komponent">{copy.component}</option></select></label>
     <button type="reset">{copy.reset}</button>
   </form>
   <p class="content-count" aria-live="polite" data-content-count></p>
   <div class="content-results" data-content-results>
-    {items.map((item) => <a href={`${base}${en ? item.englishUrl : item.canonicalUrl}`} data-content-card data-search={`${item.title} ${item.text} ${item.year}`} data-theme={item.themes.join(',')} data-period={item.period} data-type={item.type} data-year={item.sortYear}>
+    {items.map((item) => <a href={destination(item).href} hreflang={de ? destination(item).language : undefined} data-content-card data-search={`${item.title} ${item.text} ${item.year}`} data-theme={item.themes.join(',')} data-period={item.period} data-type={item.type} data-year={item.sortYear}>
       <span>{typeLabel(item.type)} · {item.year}</span><h3>{item.title}</h3><p>{item.text}</p><b>{copy.read}</b>
     </a>)}
   </div>
@@ -48,7 +53,7 @@ const typeLabel = (type: ContentItem['type']) => type === 'historie' ? copy.stor
         card.hidden = !matches;
         if (matches) shown += 1;
       });
-      count.textContent = `${shown} ${root.dataset.language === 'en' ? 'items shown' : 'elementer vist'}`;
+      count.textContent = `${shown} ${root.dataset.resultLabel}`;
       empty.hidden = shown !== 0;
     };
     form.addEventListener('input', render);

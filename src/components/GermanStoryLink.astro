@@ -1,0 +1,9 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { germanStoryLink } from '../data/germanStoryLinks';
+
+type Props = Omit<HTMLAttributes<'a'>, 'href' | 'hreflang'> & { slug: string };
+const { slug, ...attributes } = Astro.props;
+const destination = germanStoryLink(slug);
+---
+<a {...attributes} href={destination.href} hreflang={destination.language}><slot />{destination.language === 'da' && <span class="destination-language"> (auf Dänisch)</span>}</a>

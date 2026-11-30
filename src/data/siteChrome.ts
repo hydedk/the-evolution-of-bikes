@@ -1,11 +1,12 @@
 import { isUnreleasedHref } from './publicationBoundary.mjs';
+import { availablePageTranslations } from './pageTranslations';
 export type SiteLanguage = 'da' | 'en' | 'de';
 export type PageTranslations = Partial<Record<SiteLanguage, string>>;
 
 export const siteLanguages: SiteLanguage[] = ['da', 'en', 'de'];
 export const languageNames = { da: 'Dansk', en: 'English', de: 'Deutsch' };
 
-// Navigation destinations are explicit: German currently links to Danish pages.
+// Navigation destinations are explicit; untranslated German destinations use Danish pages.
 export const siteChrome = {
   da: {
     home: '/', homeLabel: 'The Evolution of Bikes, forside', menuLabel: 'Hovedmenu',
@@ -42,13 +43,13 @@ export const siteChrome = {
     footer: ['A personal collection of vintage bicycles,', 'stories, marques and components.'],
   },
   de: {
-    home: '/', homeLabel: 'The Evolution of Bikes, Startseite auf Dänisch',
-    menuLabel: 'Hauptmenü mit Links zu dänischen Seiten',
+    home: '/de/', homeLabel: 'The Evolution of Bikes, Startseite',
+    menuLabel: 'Hauptmenü',
     languageLabel: 'Sprache wählen', homeFallback: 'Dänische Startseite',
     tagline: 'Fahrräder · Menschen · Rennen · Geschichte',
     navigation: [
-      ['stories', 'Geschichten', '/historier/'], ['periods', 'Epochen', '/perioder/'],
-      ['bikes', 'Fahrräder', '/cykler/'], ['about', 'Über die Website', '/om/'],
+      ['stories', 'Geschichten', '/de/geschichten/'], ['periods', 'Epochen', '/de/epochen/'],
+      ['bikes', 'Fahrräder', '/de/fahrraeder/'], ['about', 'Über die Website', '/de/ueber/'],
     ],
     previewNavigation: [
       ['home', 'Startseite', '/'], ['stories', 'Geschichten', '/historier/'],
@@ -56,7 +57,7 @@ export const siteChrome = {
       ['riders', 'Fahrer', '/ryttere/'], ['brands', 'Fahrradmarken', '/bikes/'],
       ['periods', 'Die guten alten Zeiten', '/perioder/'], ['about', 'Über die Website', '/om/'],
     ],
-    story: null,
+    story: { label: 'Erzähl deine Geschichte', path: '/de/deine-geschichte/' },
     footer: ['Eine persönliche Sammlung historischer Fahrräder,', 'Geschichten, Marken und Komponenten.'],
   },
 } as const;
@@ -64,13 +65,13 @@ export const siteChrome = {
 export function sectionForPath(path: string): string {
   const section = path.replace(/^\/(?:en|de)(?=\/)/, '').split('/')[1];
   return ({ loeb: 'races', races: 'races', teams: 'teams', ryttere: 'riders', riders: 'riders',
-    fahrer: 'riders', bikes: 'brands', brands: 'brands', historier: 'stories', stories: 'stories',
-    perioder: 'periods', periods: 'periods', om: 'about', about: 'about' } as Record<string, string>)[section] ?? (section ? '' : 'home');
+    fahrer: 'riders', fahrraeder: 'bikes', bikes: 'brands', brands: 'brands', historier: 'stories', stories: 'stories', geschichten: 'stories',
+    perioder: 'periods', periods: 'periods', epochen: 'periods', om: 'about', about: 'about', ueber: 'about' } as Record<string, string>)[section] ?? (section ? '' : 'home');
 }
 
 /** Only real translations belong here; homepage fallbacks are separate links. */
 export function pageTranslations(lang: SiteLanguage, path: string, translations: PageTranslations = {}): PageTranslations {
-  return Object.fromEntries(Object.entries({ ...translations, [lang]: path })
+  return Object.fromEntries(Object.entries({ ...translations, ...availablePageTranslations(path), [lang]: path })
     .filter(([, href]) => typeof href === 'string' && href.startsWith('/') && !href.startsWith('//')
       && (import.meta.env.DEV || !isUnreleasedHref(href))));
 }

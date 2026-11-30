@@ -5,11 +5,12 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "node --test scripts/test-site-chrome-build.mjs && node scripts/test-scheduled-story-languages.mjs && astro build && node scripts/audit-seo.mjs && node scripts/audit-site-chrome-build.mjs && node scripts/audit-promotions.mjs && node scripts/audit-private-output.mjs",
+    "build": "node --test scripts/test-temp-directory.test.mjs scripts/test-browser-runner.test.mjs scripts/test-site-chrome-build.mjs scripts/test-three-language-release.mjs scripts/test-german-story-page.mjs scripts/test-english-story-additions.mjs scripts/test-german-support.mjs && node scripts/test-scheduled-story-languages.mjs && astro build && node scripts/audit-seo.mjs && node scripts/audit-site-chrome-build.mjs && node scripts/audit-promotions.mjs && node scripts/audit-three-language-build.mjs && node scripts/audit-private-output.mjs",
+    "browser:run": "node scripts/run-browser-test.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "latest",
+    "astro": "7.3.2",
     "sharp": "^0.35.4"
   },
   "devDependencies": {

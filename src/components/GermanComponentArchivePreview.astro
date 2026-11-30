@@ -1,0 +1,15 @@
+---
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import GermanComponentHead from './GermanComponentHead.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const components = [
+  { year: '1946', title: 'Campagnolo Cambio Corsa', text: 'Zwei Hebel, ein gelöstes Hinterrad und ein Gangwechsel, der Mut und Balance verlangte.', image: 'images/components/campagnolo-cambio-corsa/two-levers.webp', slug: 'campagnolo-cambio-corsa' },
+  { year: '1967', title: 'Campagnolo Valentino', text: 'Als Campagnolo versuchte, für mehr als die Elite zu bauen.', image: 'images/components/campagnolo-valentino/bagskifter.jpg', slug: 'campagnolo-valentino' },
+  { year: '1978', title: 'Shimano 600 EX Arabesque', text: 'Japanische Präzision, gekleidet für das europäische Rennrad.', image: 'images/components/shimano-600-ex-arabesque/group-illustration.webp', slug: 'shimano-600-ex-arabesque' },
+];
+---
+<!doctype html><html lang="de"><head><GermanComponentHead title="Komponenten" description="Ausgewählte Komponenten, Erfindungen und mechanische Zwischenschritte aus der Geschichte des Rennrads bei The Evolution of Bikes." image="/images/components/campagnolo-cambio-corsa/two-levers.webp" imageAlt="Die beiden Campagnolo-Cambio-Corsa-Hebel an der Stella Veneta" /></head><body>
+<SiteHeader lang="de" translations={{ da: '/komponenter/', en: '/en/components/' }} />
+<main data-german-component><header class="archive-hero"><p class="section-label">Technik mit einer Geschichte</p><h1>Komponenten</h1><p>Kein vollständiger Katalog, sondern ausgewählte Teile, Erfindungen und mechanische Zwischenschritte, die das Radfahren veränderten.</p></header><section class="component-archive">{components.map(item => <a href={`${base}/de/komponenten/${item.slug}/`} hreflang="de"><img src={`${base}/${item.image}`} alt={item.title} /><div><span>{item.year}</span><h2>{item.title}</h2><p>{item.text}</p><b>Geschichte lesen →</b></div></a>)}</section></main>
+<SiteFooter lang="de" /></body></html>

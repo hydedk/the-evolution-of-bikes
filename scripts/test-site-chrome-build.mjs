@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, writeFile, rm } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
-import { basename, dirname, join, resolve } from 'node:path';
+import { mkdir, writeFile, rm } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { testDirectory } from './test-temp-directory.mjs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { auditSiteChrome, inspectSiteChrome } from './audit-site-chrome-build.mjs';
@@ -16,12 +16,7 @@ const page = ({ lang = 'da', top = header, bottom = footer, head = '', content =
 const errors = (html, path = '/helt-ny-side/') => inspectSiteChrome(html, path).errors.join('\n');
 
 async function fixture(t, pages) {
-  const directory = await mkdtemp(join(tmpdir(), 'teob-chrome-build-'));
-  t.after(async () => {
-    assert.equal(dirname(directory), resolve(tmpdir()));
-    assert.ok(basename(directory).startsWith('teob-chrome-build-'));
-    await rm(directory, { recursive: true, force: true });
-  });
+  const directory = await testDirectory(t, 'teob-chrome-build-');
   await mkdir(join(directory, '_astro'), { recursive: true });
   // A valid tiny PNG; fixture assets never replace the user's approved logo.
   await writeFile(join(directory, logo.slice(1)), Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=', 'base64'));

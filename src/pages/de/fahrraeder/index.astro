@@ -1,0 +1,34 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import { germanBikes } from '../../../data/germanBikes';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const yearNumber = (year: string) => Number(year.match(/\d{4}/)?.[0] ?? Number.MAX_SAFE_INTEGER);
+const bikeCards = [...germanBikes].sort((a, b) => yearNumber(a.year) - yearNumber(b.year))
+  .map(bike => ({ ...bike, image: `${base}/${bike.image}`, href: `${base}/de/fahrraeder/${bike.slug}/` }));
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Die Fahrräder von The Evolution of Bikes: dokumentierte Rennräder, ihre Technik, Restaurierung und die Geschichten ihrer Besitzer." />
+    <title>Fahrräder der Sammlung · The Evolution of Bikes</title>
+    <link rel="alternate" hreflang="da" href="https://teob.dk/cykler/" />
+    <link rel="alternate" hreflang="en" href="https://teob.dk/en/bikes/" />
+    <link rel="alternate" hreflang="de" href="https://teob.dk/de/fahrraeder/" />
+    <link rel="alternate" hreflang="x-default" href="https://teob.dk/cykler/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-collection.css`} /></head>
+  <body>
+    <SiteHeader lang="de" current="bikes" translations={{ da: '/cykler/', en: '/en/bikes/' }} />
+    <main data-german-collection>
+      <header class="archive-hero"><p class="section-label">Die Sammlung</p><h1>Die Fahrräder</h1><p>Jedes Fahrrad wird mit seiner Technik, seiner Restaurierung und den menschlichen Spuren dokumentiert, die es noch begleiten. Einzelne Fahrräder gehören nicht mehr zur Sammlung, doch ihre Geschichten sind hier erhalten.</p></header>
+      <section class="bike-archive">{bikeCards.map(bike => <a href={bike.href}><img src={bike.image} alt={bike.title} /><div>{bike.status && <small>{bike.status}</small>}<span>{bike.year} · {bike.place}</span><h2>{bike.title}</h2><p>{bike.text}</p><b>Das Fahrrad ansehen →</b></div></a>)}</section>
+    </main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

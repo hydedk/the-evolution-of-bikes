@@ -1,0 +1,66 @@
+---
+import GermanStoryLink from '../../../components/GermanStoryLink.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import PeriodStructure from '../../../components/PeriodStructure.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const facts = [
+  ['1950', 'Koblet wird der erste ausländische Giro-Sieger'],
+  ['1951', 'Der Mont Ventoux kommt zur Tour'],
+  ['1952', 'Erstes Tour-Etappenziel in Alpe d’Huez'],
+  ['1956', 'Magni lenkt mit einem Schlauchreifen zwischen den Zähnen'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Radsport in den 1950er-Jahren: moderne Schaltwerke, neue Bergschauplätze, ein internationales Feld und Rennen, die ins Radio und Fernsehen kamen." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Als die Radrennen ins Wohnzimmer kamen · 1950–1959" />
+    <meta property="og:description" content="Gran Sport, Monte Bondone, Walkowiak und die Kamera, die näher ans Feld rückte." />
+    <meta property="og:image" content="https://teob.dk/images/periods/1950-1959/felt-og-filmhold-illustration.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Als die Radrennen ins Wohnzimmer kamen · 1950–1959</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" /><link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-periods.css`} /><link rel="alternate" hreflang="da" href="https://teob.dk/perioder/1950-1959/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/1950-1959/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/1950-1959/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/1950-1959/" /><link rel="canonical" href="https://teob.dk/de/epochen/1950-1959/" /></head>
+  <body>
+    <SiteHeader lang="de" current="periods" translations={{ da: "/perioder/1950-1959/", en: "/en/periods/1950-1959/" }} />
+    <main data-german-periods><article class="wildwest-page decade1950-page">
+      <header class="wildwest-hero decade1940-hero"><div><p class="section-label">Die Epoche 1950–1959</p><h1>Als die Radrennen<br /><em>ins Wohnzimmer kamen</em></h1></div><p>Moderne Schaltungen, neue Bergschauplätze, Radio und Fernsehen machten den Sport schneller, internationaler und viel sichtbarer.</p></header>
+
+      <figure class="decade1970-hero-image"><img src={`${base}/images/periods/1950-1959/felt-og-filmhold-illustration.jpg`} alt="Illustration eines Fahrerfeldes und eines Kameramotorrads auf einer europäischen Bergstraße in den 1950er-Jahren" /><figcaption>Ein allgemeines Motiv mit zeittypischen Stahlrädern, Filmkamera und Begleitkarawane. KI-generierte Illustration — kein Bild eines bestimmten Rennens oder namentlich bekannter Fahrer.</figcaption></figure>
+
+      <PeriodStructure period="1950-1959" language="de" />
+
+      <section class="wildwest-lead decade1940-lead"><p class="section-label">Von Nachkriegshelden zum Mediensport</p><p>Bartali und Coppi waren noch immer große Namen. Doch um sie herum veränderte sich der Sport selbst: Neue Länder gewannen die alten Rennen, Berge wurden zu Schauplätzen mit eigenen Namen, und die Kamera begann mitzufahren.</p></section>
+
+      <section class="era-facts decade1970-facts" aria-label="Schlaglichter auf den Radsport der 1950er-Jahre">{facts.map(([number, label]) => <div><strong>{number}</strong><span>{label}</span></div>)}</section>
+
+      <section class="wildwest-copy"><div><p class="section-label">1950</p><h2>Als die Italiener nach Hause fuhren</h2></div><div><p>Die Tour de France begann das Jahrzehnt mit einem Konflikt, der über die Ergebnisliste hinausging. Nach Anfeindungen und Zwischenfällen rund um die italienische Mannschaft in den Pyrenäen entschied Gino Bartali, dass sowohl Italiens A- als auch die B-Mannschaft das Rennen verlassen sollten.</p><p>Tour-Chef Jacques Goddet suchte die Delegation selbst auf und versuchte, Bartali zum Weitermachen zu bewegen. Die Entscheidung blieb bestehen. Bei der Tour der Nationalmannschaften waren die Fahrer mehr als Sportler. Sie vertraten Nationen in einem Europa, in dem der Krieg noch dicht unter der Oberfläche lag.</p><p>Im selben Jahr durchbrach der Schweizer Hugo Koblet ein anderes Muster. Er wurde der erste ausländische Sieger des Giro d’Italia. Ein Jahr später gewann er die Tour und stand für eine neue internationale Eleganz im Feld.</p></div></section>
+
+      <section class="decade1970-mechanics"><div><p class="section-label">Die Mechanik findet ihre Form</p><h2>Das Parallelogramm verändert das Schalten</h2><p>Campagnolo hatte 1949 einen Prototyp der Gran Sport gezeigt. 1951 folgte die Ausführung mit einem Schaltzug, die das Prinzip des modernen Schaltwerks am Rennrad sichtbar machte.</p><p>Ein gelenkiges Parallelogramm bewegte das Schaltwerk seitwärts, während zwei Schaltröllchen die Kette führten und gespannt hielten. Der Fahrer bediente noch immer einen Reibungsschalthebel am Unterrohr. Das Hinterrad musste beim Schalten aber nicht mehr gelöst und verschoben werden.</p><p>Die Gran Sport verdrängte Simplex, Huret und andere Systeme nicht sofort. Sie gab dem hochwertigen italienischen Rennrad jedoch ein neues technisches Zentrum und wies auf Jahrzehnte mechanischer Schaltwerke voraus.</p></div><aside aria-label="Typische Details eines hochwertigen Rennrads der 1950er-Jahre"><span>Stahlrahmen</span><span>Zwei Kettenblätter</span><span>Fünf Ritzel</span><span>Reibungsschaltung</span><span>Schlauchreifen</span><span>Pedalhaken</span></aside></section>
+
+      <section class="wildwest-copy dark"><div><p class="section-label">1951–1953</p><h2>Die Berge bekommen eigene Namen</h2></div><div><p>Der Mont Ventoux gehörte 1951 erstmals zur Tour-Strecke. Im folgenden Jahr legten die Veranstalter erstmals ein Etappenziel auf den Gipfel eines Tour-Anstiegs. Fausto Coppi gewann allein in Alpe d’Huez.</p><p>Beim Giro d’Italia kam das Stilfser Joch 1953 hinzu. Coppi griff auf dem neuen Pass an und drehte ein Rennen, das Hugo Koblet bereits gewonnen zu haben schien. Die Hochgebirgsstraßen waren mehr als Gelände. Sie wurden zu dramatischen Schauplätzen, denen Zeitungen, Radio und Bilder eine eigene Identität gaben.</p><p>Die Veranstalter hatten ein bis heute verwendetes Rezept gefunden: dem Berg einen Namen geben, das Klassement auf seiner Straße entscheiden lassen und den Ort zum Teil des Renngedächtnisses machen.</p></div></section>
+
+      <section class="decade1940-return"><div><span>1956</span><h2>Magni und der Schlauchreifen</h2><p>Fiorenzo Magni fuhr den Giro mit gebrochenem Schlüsselbein. Sein Mechaniker befestigte ein Stück Schlauchreifen am Lenker, damit Magni den Arm entlasten und das Fahrrad mit den Zähnen halten konnte.</p></div><div><span>242 km</span><h2>Die Schneeschlacht am Bondone</h2><p>Auf der Etappe Meran–Monte Bondone trafen die Fahrer auf Schnee und heftige Kälte. Charly Gaul gewann. Magni erreichte mit seiner verletzten Schulter als Dritter das Ziel.</p></div></section>
+
+      <section class="wildwest-copy rust"><div><p class="section-label">Eine Lösung aus der Werkstatt</p><h2>Mit den Zähnen lenken</h2></div><div><p>Das Bild von Magni mit dem Schlauchreifen zwischen den Zähnen bündelt vieles am Radsport der 1950er-Jahre. Ärzte, Soigneure und Mechaniker arbeiteten bereits für die Fahrer. Lösungen konnten aber noch immer mit dem improvisiert werden, was im Auto lag.</p><p>Ein Stück des Fahrradreifens wurde zur Stütze für den Körper. Das war zugleich einfallsreich und brutal. Die Geschichte sollte die Verletzung nicht romantisieren. Sie zeigt vielmehr, wie weit von einem Fahrer erwartet werden konnte, dass er weiterfuhr.</p><p>Am Monte Bondone sortierte neben dem Schmerz auch die Kälte das Feld. Zeitungen wurden unter die Trikots geschoben, heiße Getränke gereicht. Helfer versuchten, durchgefrorene Fahrer wieder auf normale Körpertemperatur zu bringen.</p></div></section>
+
+      <section class="wildwest-copy"><div><p class="section-label">Radio, Bilder und Nähe</p><h2>Das Feld war auch aus der Ferne zu erleben</h2></div><div><p>Der Giro richtete 1951 Radio-Giro ein, damit die RAI aktuelle Meldungen aus dem Rennen senden konnte. Das Finale der Tour war bereits 1948 live im Fernsehen übertragen worden. Im Verlauf der 1950er-Jahre wurden die Etappen zunehmend Teil der Nachrichten und abendlichen Zusammenfassungen.</p><p>Bis zu heutigen Livebildern von jedem Kilometer war es noch weit. Trotzdem veränderte die Kamera das Gedächtnis des Sports. Das Publikum konnte Gesichter, Fahrstil und Zusammenbrüche sehen, statt am nächsten Morgen nur Namen zu lesen.</p><p>Das Kameramotorrad und die Begleitkarawane wurden deshalb ebenso typisch für den modernen Radsport wie das neue Schaltwerk.</p></div></section>
+
+      <section class="wildwest-copy dark"><div><p class="section-label">Der Körper ohne Sicherheitsnetz</p><h2>Warnzeichen am Ventoux</h2></div><div><p>Am Mont Ventoux brach Jean Malléjac bei der Tour 1955 zusammen und musste am Straßenrand behandelt werden. Auch Ferdi Kübler litt stark und gab das Rennen später auf. Hitze, Erschöpfung und der damalige Gebrauch von Aufputschmitteln vermischten sich in den Erklärungen.</p><p>Malléjac selbst glaubte, ohne sein Wissen gedopt worden zu sein. Daraus lässt sich keine einfache Erklärung für alle Vorgänge ableiten. Die Episode zeigt jedoch ein Feld ohne moderne Antidopingkontrolle und eine Kultur, in der die Fahrer nicht immer vollständig wussten, was ihnen gegeben wurde.</p><p>Die Professionalisierung der 1950er-Jahre sorgte für besser organisierte Rennen. Sie machte den Umgang mit dem Körper nicht automatisch modern oder sicher.</p></div></section>
+
+      <section class="wildwest-copy"><div><p class="section-label">1956</p><h2>Der Sieger ohne Etappensieg</h2></div><div><p>Roger Walkowiak war nicht für die französische Nationalmannschaft nominiert und begann die Tour im Regionalteam Nord-Est–Centre. Er geriet in eine Ausreißergruppe, der die Favoriten zu viel Zeit zugestanden. Plötzlich war er im Kampf um das Rennen dabei.</p><p>Walkowiak gewann keine Etappe. Dafür verteidigte er sich in den Bergen und holte das Gelbe Trikot vier Tage vor Paris zurück. Sein Name wurde später abwertend für einen zufälligen oder unwürdigen Sieger verwendet.</p><p>Das übersieht den besten Punkt der Geschichte. Als die Favoriten ihren Fehler bemerkten, war Walkowiak stark genug, dass sie ihn nicht mehr korrigieren konnten. Er gewann durch Aufmerksamkeit, Ausdauer und taktische Hartnäckigkeit — nicht durch ein einziges großes Triumphbild.</p></div></section>
+
+      <section class="period-feature decade1940-related"><div><p class="section-label">Ein Jahrzehnt öffnet sich</p><h2>Vom Überblick zum Menschen</h2><p>Die Epoche wird als eigene Geschichte erzählt. Die verknüpfte Geschichte betrachtet die Arbeit hinter dem Feld genauer, ohne als Baustein des Epochenkapitels zu dienen.</p></div><div class="period-feature-links"><GermanStoryLink slug="ivo-faltoni-mekaniker-giro-1954"><span>Geschichte · Giro 1954</span><strong>Der 16-jährige Mechaniker</strong><b>Geschichte lesen →</b></GermanStoryLink></div></section>
+
+      <section class="period-sources"><p class="section-label">Quellen</p><h2>Die Grundlage dieser Epoche</h2><ul><li><a href="https://www.letour.fr/fr/actus/2020/1950-divorce-a-litalienne-5-10/1283550">Tour de France: der Ausstieg der italienischen Mannschaft 1950</a></li><li><a href="https://www.letour.fr/en/news/2015/alpe-d-huez-french-territory-5-5/1263787">Tour de France: Alpe d’Huez und die erste Bergankunft</a></li><li><a href="https://archivio.giroditalia.it/eng/editions/1948-1957/">Giro d’Italia: historisches Archiv 1948–1957</a></li><li><a href="https://www.giroditalia.it/news/ricordi-dal-monte-bondone-1956-luomo-portato-ai-suoi-limiti/">Giro d’Italia: Monte Bondone 1956 und Magnis Schlauchreifen</a></li><li><a href="https://www.giroditalia.it/stelvio/">Giro d’Italia: das Debüt des Stilfser Jochs 1953</a></li><li><a href="https://www.letour.fr/en/news/2017/one-last-breakaway-for-walko/1263971">Tour de France: Roger Walkowiaks Sieg 1956</a></li><li><a href="https://www.museociclismo.it/content/articoli/4885-Storia%2Bdi%2BGentullio%2BCampagnolo/index.html">Museo del Ciclismo: Campagnolo Gran Sport</a></li></ul></section>
+
+      <nav class="wildwest-next" aria-label="Weitere Navigation"><a href={`${base}/de/epochen/`}>← Alle Epochen</a><GermanStoryLink slug="ivo-faltoni-mekaniker-giro-1954">Weiter zum jungen Mechaniker des Giro →</GermanStoryLink></nav>
+    </article></main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

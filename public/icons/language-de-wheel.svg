@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Deutsch">
+  <defs><clipPath id="wheel"><circle cx="18" cy="18" r="14.5"/></clipPath></defs>
+  <g clip-path="url(#wheel)"><path fill="#000" d="M2 2h32v10.6667H2z"/><path fill="#d00" d="M2 12.6667h32v10.6666H2z"/><path fill="#ffce00" d="M2 23.3333h32V34H2z"/></g>
+  <circle cx="18" cy="18" r="15.5" fill="none" stroke="#17251f" stroke-width="1.8"/>
+  <circle cx="18" cy="18" r="2" fill="#f1eee4" stroke="#17251f" stroke-width="1"/>
+</svg>

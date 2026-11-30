@@ -5,8 +5,17 @@ import { readdir, readFile, writeFile, rm } from 'node:fs/promises';
 import { join, relative, sep, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { addAnalytics } from './scripts/analytics.mjs';
+import { germanComponentPreviews } from './src/data/germanComponentPreviews.mjs';
+import { releasedGermanStorySlugs } from './src/data/germanRelease.mjs';
+import { createGermanPageLink } from './src/data/germanPageLinks.mjs';
+import { translationGroup } from './src/data/translationRoutes.mjs';
+import { completeGermanStories, validateEnglishStoryAdditions } from './scripts/build-german-stories.mjs';
+import { germanThemes } from './src/data/germanThemes.mjs';
 
 const storyPromotionPlan = JSON.parse(await readFile(new URL('./src/data/storyPromotions.json', import.meta.url), 'utf8'));
+const germanTranslations = JSON.parse(await readFile(new URL('./src/data/germanStoryPageTranslations.json', import.meta.url), 'utf8'));
+const englishAdditions = JSON.parse(await readFile(new URL('./src/data/englishStoryPageTranslations.json', import.meta.url), 'utf8'));
+const releasedGermanSlugs = releasedGermanStorySlugs(germanTranslations, storyPromotionPlan);
 const siteUrl = 'https://teob.dk';
 const languagePairs = {
   '/fortael-din-historie/': '/en/share-your-story/',
@@ -126,10 +135,11 @@ const initialiseLightbox = () => {
   if (!images.length || document.querySelector('[data-image-lightbox]')) return;
 
   const isEnglish = document.documentElement.lang.startsWith('en');
+  const isGerman = document.documentElement.lang.startsWith('de');
   const dialog = document.createElement('dialog');
   dialog.className = 'image-lightbox';
   dialog.setAttribute('data-image-lightbox', '');
-  dialog.setAttribute('aria-label', isEnglish ? 'Enlarged image' : 'Forstørret billede');
+  dialog.setAttribute('aria-label', isGerman ? 'Vergrößertes Bild' : isEnglish ? 'Enlarged image' : 'Forstørret billede');
   dialog.innerHTML = '<div class="image-lightbox__frame"><button class="image-lightbox__close" type="button"></button><img alt=""><p class="image-lightbox__caption"></p><p class="image-lightbox__hint"></p></div>';
   document.body.append(dialog);
 
@@ -138,8 +148,8 @@ const initialiseLightbox = () => {
   const hint = dialog.querySelector('.image-lightbox__hint');
   const closeButton = dialog.querySelector('.image-lightbox__close');
   closeButton.textContent = '×';
-  closeButton.setAttribute('aria-label', isEnglish ? 'Close image' : 'Luk billede');
-  hint.textContent = isEnglish ? 'Click the image to zoom' : 'Klik på billedet for at zoome';
+  closeButton.setAttribute('aria-label', isGerman ? 'Bild schließen' : isEnglish ? 'Close image' : 'Luk billede');
+  hint.textContent = isGerman ? 'Zum Zoomen auf das Bild klicken' : isEnglish ? 'Click the image to zoom' : 'Klik på billedet for at zoome';
   let opener;
 
   const open = (image) => {
@@ -159,7 +169,7 @@ const initialiseLightbox = () => {
     image.classList.add('lightbox-enabled');
     image.tabIndex = 0;
     image.setAttribute('role', 'button');
-    image.setAttribute('aria-label', (isEnglish ? 'Enlarge image: ' : 'Forstør billede: ') + image.alt);
+    image.setAttribute('aria-label', (isGerman ? 'Bild vergrößern: ' : isEnglish ? 'Enlarge image: ' : 'Forstør billede: ') + image.alt);
     image.addEventListener('click', () => open(image));
     image.addEventListener('keydown', (event) => {
       if (event.key === 'Enter' || event.key === ' ') {
@@ -187,10 +197,27 @@ else initialiseLightbox();
 const socialMetadata = {
   name: 'social-metadata',
   hooks: {
-    'astro:config:setup': ({ command, injectRoute, injectScript }) => {
+    'astro:config:setup': async ({ config, command, injectRoute, injectScript }) => {
+      // All languages share the release boundary; DEV can still inspect future copy.
+      const localGermanSlugs = new Set();
+      {
+        for (const [slug, entrypoint] of Object.entries(germanComponentPreviews)) {
+          injectRoute({ pattern: '/de/komponenten' + (slug ? '/' + slug : ''), entrypoint: fileURLToPath(new URL(entrypoint, import.meta.url)) });
+        }
+        for (const slug of command === 'dev' ? Object.keys(germanTranslations) : releasedGermanSlugs) {
+          // Keep the existing, separately scheduled Willard package intact.
+          if (slug === 'frances-willard-gladys') continue;
+          localGermanSlugs.add(slug);
+          injectRoute({
+            pattern: '/de/geschichten/' + slug,
+            entrypoint: fileURLToPath(new URL(command === 'dev' ? './src/components/GermanStoryPreview.astro' : './src/components/GermanStoryPage.astro', import.meta.url)),
+          });
+        }
+      }
       for (const entry of storyPromotionPlan.entries) {
         if (!entry.publishAt || (command !== 'dev' && !promotionIsDue(entry, storyPromotionPlan))) continue;
         for (const language of promotionLanguages(entry)) {
+          if (language === 'de' && localGermanSlugs.has(entry.slug)) continue;
           const prefix = { da: 'historier', en: 'en/stories', de: 'de/geschichten' }[language];
           injectRoute({ pattern: '/' + prefix + '/' + entry.slug, entrypoint: fileURLToPath(new URL('./src/components/TimedStoryPage.astro', import.meta.url)) });
           if (entry.id === 'hist-000540' && language === 'de') injectRoute({ pattern: '/de/epochen/1800-1899', entrypoint: fileURLToPath(new URL('./src/components/WillardPeriodDe.astro', import.meta.url)) });
@@ -208,11 +235,22 @@ const socialMetadata = {
           const target = resolve(directory, entry.name);
           const relativePath = relative(outputDir, target);
           if (relativePath.startsWith('..') || !target.startsWith(resolve(outputDir) + sep)) throw new Error('Output path escaped dist');
-          if (isUnreleasedHref('/' + relativePath.split(sep).join('/') + '/')) await rm(target, { recursive: true, force: true });
+          const pagePath = '/' + relativePath.split(sep).join('/') + '/';
+          if (isUnreleasedHref(pagePath)) await rm(target, { recursive: true, force: true });
           else await pruneWorkPages(target);
         }
       };
       await pruneWorkPages(outputDir);
+      const staticSlugs = async section => new Set((await readdir(new URL(`./src/pages/${section}/`, import.meta.url)))
+        .filter(name => name.endsWith('.astro') && name !== 'index.astro' && !name.startsWith('[')).map(name => name.slice(0, -6)));
+      const periodSlugs = await staticSlugs('de/epochen');
+      if (releasedGermanSlugs.has('frances-willard-gladys')) periodSlugs.add('1800-1899');
+      const germanLink = createGermanPageLink({ storySlugs: releasedGermanSlugs, periodSlugs,
+        bikeSlugs: await staticSlugs('de/fahrraeder'), componentSlugs: new Set(Object.keys(germanComponentPreviews).filter(Boolean)), componentOverview: true,
+        themeSlugs: new Set(Object.keys(germanThemes)), themeOverview: true, supportPages: true });
+      const completed = await completeGermanStories(outputDir, releasedGermanSlugs, germanTranslations, germanLink);
+      console.log(`Completed ${completed} German stories from the Danish output of the same build.`);
+      await validateEnglishStoryAdditions(outputDir, englishAdditions);
       const htmlFiles = [];
       const sitemapUrls = [];
 
@@ -225,6 +263,15 @@ const socialMetadata = {
       };
 
       await collectHtml(outputDir);
+      const pagePathForFile = file => {
+        const path = relative(outputDir, file).split(sep).join('/');
+        return path === 'index.html' ? '/' : '/' + path.replace(/index\.html$/, '');
+      };
+      const publicPaths = new Set();
+      for (const file of htmlFiles) {
+        const html = await readFile(file, 'utf8');
+        if (!/name=["']robots["'][^>]*noindex/i.test(html) && !/http-equiv=["']refresh["']/i.test(html)) publicPaths.add(pagePathForFile(file));
+      }
 
       for (const file of htmlFiles) {
         let html = await readFile(file, 'utf8');
@@ -243,6 +290,18 @@ const socialMetadata = {
         const image = imagePath.startsWith('http') ? imagePath : new URL(imagePath, `${siteUrl}/`).href;
         const relativePath = relative(outputDir, file).split(sep).join('/');
         const pagePath = relativePath === 'index.html' ? '/' : `/${relativePath.replace(/index\.html$/, '')}`;
+        const declaredTranslations = {};
+        for (const [tag] of html.matchAll(/<link\b[^>]*>/gi)) {
+          if (!/rel=["']alternate["']/i.test(tag)) continue;
+          const lang = tag.match(/hreflang=["'](da|en|de)["']/i)?.[1];
+          const href = tag.match(/href=["']([^"']+)["']/i)?.[1];
+          if (lang && href) {
+            const url = new URL(href, siteUrl);
+            if (url.origin === siteUrl && publicPaths.has(url.pathname)) declaredTranslations[lang] = url.pathname;
+          }
+        }
+        const translations = { ...declaredTranslations, ...(pairedPages[pagePath] || {}), ...translationGroup(pagePath, path => publicPaths.has(path)) };
+        for (const [lang, path] of Object.entries(translations)) if (!publicPaths.has(path)) delete translations[lang];
         const canonical = new URL(pagePath, `${siteUrl}/`).href;
         const isEnglish = pagePath.startsWith('/en/');
         const language = pagePath.startsWith('/de/') ? 'de-DE' : isEnglish ? 'en-GB' : 'da-DK';
@@ -251,13 +310,18 @@ const socialMetadata = {
         const pageTitle = seoTitleOverrides[pagePath] || title;
         const description = seoDescriptionOverrides[pagePath] || sourceDescription;
         const schemaTitle = pageTitle.replace(/\s+(?:·|–|\|)\s+The Evolution of Bikes$/, '');
-        const isHome = pagePath === '/' || pagePath === '/en/';
-        const isAbout = pagePath === '/om/' || pagePath === '/en/about/';
-        const isBike = /^\/(?:en\/bikes|cykler)\/[^/]+\/$/.test(pagePath);
+        const isHome = ['/', '/en/', '/de/'].includes(pagePath);
+        const isAbout = ['/om/', '/en/about/', '/de/ueber/'].includes(pagePath);
+        const isGermanAbout = isAbout && language === 'de-DE';
+        const isBike = /^\/(?:en\/bikes|de\/fahrraeder|cykler)\/[^/]+\/$/.test(pagePath);
+        const isGermanBike = isBike && language === 'de-DE';
+        const isGermanCollection = pagePath.startsWith('/de/fahrraeder/');
+        const isGermanPeriods = pagePath.startsWith('/de/epochen/');
+        const isGermanArchive = pagePath === '/de/geschichten/';
         const isStory = /^\/(?:en\/stories|de\/geschichten|historier)\/[^/]+\/$/.test(pagePath);
-        const isPeriod = /^\/(?:en\/periods|perioder)\/[^/]+\/$/.test(pagePath);
-        const isComponent = /^\/(?:en\/components|komponenter)\/[^/]+\/$/.test(pagePath);
-        const collectionPaths = new Set(['/historier/', '/perioder/', '/cykler/', '/komponenter/', '/en/stories/', '/en/periods/', '/en/bikes/', '/en/components/']);
+        const isPeriod = /^\/(?:en\/periods|de\/epochen|perioder)\/[^/]+\/$/.test(pagePath);
+        const isComponent = /^\/(?:en\/components|de\/komponenten|komponenter)\/[^/]+\/$/.test(pagePath);
+        const collectionPaths = new Set(['/historier/', '/perioder/', '/cykler/', '/komponenter/', '/en/stories/', '/en/periods/', '/en/bikes/', '/en/components/', '/de/fahrraeder/', '/de/epochen/', '/de/geschichten/', '/de/komponenten/']);
         const isArticle = isStory || isPeriod || isComponent;
         const ogType = isArticle ? 'article' : 'website';
 
@@ -265,17 +329,15 @@ const socialMetadata = {
           .replace(/<meta\s+name=["']description["'][^>]*>/i, `<meta name="description" content="${escape(description)}">`)
           .replace(/<link\s+rel=["'](?:shortcut )?icon["'][^>]*>\s*/gi, '')
           .replace(/<link\s+rel=["']canonical["'][^>]*>\s*/gi, '')
+          .replace(/<link\s+rel=["']alternate["'][^>]*hreflang=["'][^"']+["'][^>]*>\s*/gi, '')
           .replace(/<meta\s+(?:property=["']og:[^"']+["']|name=["']twitter:[^"']+["'])[^>]*>\s*/gi, '')
           .replace(/<script\s+type=["']application\/ld\+json["'][^>]*>.*?<\/script>\s*/gis, '');
 
         const tags = [
           `<link rel="icon" href="/favicon.svg" type="image/svg+xml">`,
           `<link rel="canonical" href="${canonical}">`,
-          ...(pairedPages[pagePath] ? [
-            `<link rel="alternate" hreflang="da" href="${new URL(pairedPages[pagePath].da, `${siteUrl}/`).href}">`,
-            `<link rel="alternate" hreflang="en" href="${new URL(pairedPages[pagePath].en, `${siteUrl}/`).href}">`,
-            `<link rel="alternate" hreflang="x-default" href="${new URL(pairedPages[pagePath].da, `${siteUrl}/`).href}">`,
-          ] : []),
+          ...Object.entries(translations).map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${new URL(path, `${siteUrl}/`).href}">`),
+          ...(translations.da ? [`<link rel="alternate" hreflang="x-default" href="${new URL(translations.da, `${siteUrl}/`).href}">`] : []),
           `<meta property="og:locale" content="${locale}">`,
           `<meta property="og:type" content="${ogType}">`,
           `<meta property="og:site_name" content="The Evolution of Bikes">`,
@@ -294,14 +356,14 @@ const socialMetadata = {
         const curator = { '@type': 'Person', '@id': `${siteUrl}/#henning-renita-yde`, name: 'Henning Renita Yde' };
         const collection = {
           '@type': 'Collection', '@id': `${siteUrl}/#collection`, name: 'The Evolution of Bikes',
-          description: isEnglish ? 'A personal collection of historic racing bicycles.' : 'En personlig samling af historiske racercykler.',
+          description: isGermanAbout ? 'Eine persönliche Sammlung historischer Rennräder.' : isEnglish ? 'A personal collection of historic racing bicycles.' : 'En personlig samling af historiske racercykler.',
           url: `${siteUrl}/cykler/`, creator: { '@id': curator['@id'] },
         };
-        const website = { '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: 'The Evolution of Bikes', url: `${siteUrl}/`, inLanguage: ['da-DK', 'en-GB'] };
+        const website = { '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: 'The Evolution of Bikes', url: `${siteUrl}/`, inLanguage: ['da-DK', 'en-GB', 'de-DE'] };
         const articleType = isComponent ? 'TechArticle' : 'Article';
         const productionYear = schemaTitle.match(/\b(18|19|20)\d{2}\b/)?.[0];
         const mainEntity = isHome
-          ? { ...website, description }
+          ? { ...website, description, ...(pagePath === '/de/' ? { url: canonical, inLanguage: language } : {}) }
           : isAbout
             ? {
                 '@type': 'AboutPage', '@id': `${canonical}#page`, name: schemaTitle, description, url: canonical, image, inLanguage: language,
@@ -314,7 +376,7 @@ const socialMetadata = {
                 isPartOf: { '@id': `${siteUrl}/#website` },
                 mainEntity: {
                   '@type': 'IndividualProduct', '@id': `${canonical}#bicycle`, name: schemaTitle, description, image, url: canonical,
-                  category: isEnglish ? 'Historic racing bicycle' : 'Historisk racercykel',
+                  category: isGermanBike ? 'Historisches Rennrad' : isEnglish ? 'Historic racing bicycle' : 'Historisk racercykel',
                   ...(productionYear ? { productionDate: productionYear } : {}),
                 },
               }
@@ -323,7 +385,7 @@ const socialMetadata = {
                   '@type': articleType, '@id': `${canonical}#article`, headline: schemaTitle, description, image, url: canonical,
                   mainEntityOfPage: canonical, inLanguage: language, author: { '@type': 'Person', name: 'Henning Renita Yde' }, publisher,
                 }
-              : collectionPaths.has(pagePath)
+              : collectionPaths.has(pagePath) || pagePath.startsWith('/de/themen/')
                 ? { '@type': 'CollectionPage', '@id': `${canonical}#page`, name: schemaTitle, description, url: canonical, image, inLanguage: language, isPartOf: { '@id': `${siteUrl}/#website` } }
                 : { '@type': 'WebPage', '@id': `${canonical}#page`, name: schemaTitle, description, url: canonical, image, inLanguage: language, isPartOf: { '@id': `${siteUrl}/#website` } };
 
@@ -331,7 +393,17 @@ const socialMetadata = {
         const sectionNames = isEnglish
           ? { en: 'Home', stories: 'Stories', periods: 'Periods', bikes: 'Bicycles', components: 'Components', about: 'About', privacy: 'Privacy', 'share-your-story': 'Share your story' }
           : { historier: 'Historier', perioder: 'Perioder', cykler: 'Cykler', komponenter: 'Komponenter', om: 'Om', privatliv: 'Privatliv', 'fortael-din-historie': 'Fortæl din historie' };
-        const breadcrumbs = sections.length ? {
+        const breadcrumbs = pagePath.startsWith('/de/') && sections.length > 1 ? {
+          '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`,
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Startseite', item: `${siteUrl}/de/` },
+            ...sections.slice(1).map((section, index, all) => ({
+              '@type': 'ListItem', position: index + 2,
+              name: index === all.length - 1 ? schemaTitle : ({ geschichten: 'Geschichten', epochen: 'Epochen', fahrraeder: 'Fahrräder', komponenten: 'Komponenten', themen: 'Themen' }[section] || section),
+              item: `${siteUrl}/${sections.slice(0, index + 2).join('/')}/`,
+            })),
+          ],
+        } : pagePath !== '/de/' && sections.length ? {
           '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`,
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: isEnglish ? 'Home' : 'Forside', item: `${siteUrl}${isEnglish ? '/en/' : '/'}` },

@@ -1,0 +1,97 @@
+---
+import { germanPageLink } from '../../../data/germanStoryLinks';
+const germanComponentDestination = germanPageLink('/komponenter/shimano-600-ex-arabesque/');
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import PeriodStructure from '../../../components/PeriodStructure.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const facts = [
+  ['1975', 'Erstes Tour-Finale auf den Champs-Élysées'],
+  ['1975', 'Das gepunktete Bergtrikot wird eingeführt'],
+  ['1978', 'Hinault gewinnt seine erste Tour'],
+  ['4 Siege', 'De Vlaeminck bei Paris–Roubaix'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Radsport in den 1970er-Jahren: Stahlrahmen, Reibungsschaltungen, besser organisierte Mannschaften und der Übergang von Eddy Merckx zu Bernard Hinault." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Zwischen Kannibale und Dachs · 1970–1979" />
+    <meta property="og:description" content="Ein Jahrzehnt mit Stahlrahmen, Reibungsschaltungen und einem Profifeld im Wandel." />
+    <meta property="og:image" content="https://teob.dk/images/periods/1970-1979/felt-illustration.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Zwischen Kannibale und Dachs · 1970–1979</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-periods.css`} /><link rel="alternate" hreflang="da" href="https://teob.dk/perioder/1970-1979/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/1970-1979/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/1970-1979/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/1970-1979/" /><link rel="canonical" href="https://teob.dk/de/epochen/1970-1979/" /></head>
+  <body>
+    <SiteHeader lang="de" current="periods" translations={{ da: "/perioder/1970-1979/", en: "/en/periods/1970-1979/" }} />
+    <main data-german-periods>
+      <article class="wildwest-page decade1970-page">
+        <header class="wildwest-hero decade1970-hero">
+          <div><p class="section-label">Die Epoche 1970–1979</p><h1>Zwischen Kannibale<br />und <em>Dachs</em></h1></div>
+          <p>Ein Jahrzehnt mit Stahlrahmen, Reibungsschaltungen und einem Profifeld auf dem Weg von Merckx’ Vorherrschaft zu Hinaults neuer Ordnung.</p>
+        </header>
+
+        <figure class="decade1970-hero-image">
+          <img src={`${base}/images/periods/1970-1979/felt-illustration.jpg`} alt="Illustration eines professionellen Fahrerfeldes auf Stahlrädern in den 1970er-Jahren" />
+          <figcaption>Eine allgemeine, zeittypische Szene aus dem Profiradsport der 1970er-Jahre. KI-generierte Illustration — kein Bild eines bestimmten Rennens.</figcaption>
+        </figure>
+
+        <PeriodStructure period="1970-1979" language="de" />
+
+        <section class="wildwest-lead decade1970-lead"><p class="section-label">Die Hand greift zum Unterrohr</p><p>Beim Schalten gab es keinen Klick. Der Fahrer bewegte den Hebel, hörte auf die Kette und korrigierte etwas, wenn sie Geräusche machte. Die Fahrräder sahen bereits wie moderne Rennräder aus, verlangten den Händen aber mehr ab.</p></section>
+
+        <section class="era-facts decade1970-facts" aria-label="Schlaglichter auf den Radsport der 1970er-Jahre">{facts.map(([number, label]) => <div><strong>{number}</strong><span>{label}</span></div>)}</section>
+
+        <section class="wildwest-copy">
+          <div><p class="section-label">Ein Jahrzehnt zwischen zwei Herrschern</p><h2>Merckx konnte fast alles</h2></div>
+          <div><p>Als die 1970er-Jahre begannen, stand Eddy Merckx mitten in seiner beherrschenden Phase. Er konnte Rundfahrten, Klassiker, Zeitfahren und Sprints gewinnen und ließ selten eine Gelegenheit aus. Der Beiname Kannibale war leicht zu verstehen.</p><p>Doch das Jahrzehnt wurde keine ununterbrochene Merckx-Parade. In den Klassikern gab es Spezialisten, die ihm auf ihrem eigenen Gelände begegnen konnten. Roger De Vlaeminck kam aus dem Querfeldeinsport und bewegte sich besonders sicher auf Kopfsteinpflaster. Bei Paris–Roubaix war der Unterschied zwischen ihm und Merckx viel kleiner als bei den großen Rundfahrten.</p><p>1975 verlor Merckx auch die Kontrolle über die Tour de France. Bernard Thévenet übernahm nach Merckx’ Einbruch auf dem Weg nach Pra-Loup das Gelbe Trikot und behielt es bis Paris.</p></div>
+        </section>
+
+        <section class="decade1970-mechanics">
+          <div><p class="section-label">Stahl, Handwerk und feste Gewohnheiten</p><h2>Das Fahrrad wollte gespürt werden</h2><p>Die besten Rennräder wurden weiterhin aus dünnwandigen Stahlrohren gebaut. Campagnolo war an den hochwertigeren europäischen Rädern stark vertreten, und blankes Aluminium passte zu den schlanken Rahmen.</p><p>Die Schaltung hatte keine festen Raststufen. Pedalhaken und Riemen hielten die Füße an den Pedalen. Schlauchreifen wurden auf die Felgen geklebt. Die Vorarbeit des Mechanikers war also schon wichtig, lange bevor ein Laufrad aus dem Servicewagen gereicht wurde.</p></div>
+          <aside aria-label="Typische Details eines Rennrads der 1970er-Jahre"><span>Stahlrahmen</span><span>Reibungsschaltung</span><span>Schlauchreifen</span><span>Pedalhaken und Riemen</span><span>Außenliegende Züge</span></aside>
+        </section>
+
+        <section class="wildwest-copy dark">
+          <div><p class="section-label">Die Technik bewegt sich</p><h2>Japan klopft an</h2></div>
+          <div><p>Es war bewährte Technik, aber kein technischer Stillstand. Leichtere Materialien, bessere Konstruktionen und neue Komponentenhersteller drängten nach vorn. Japanische Ausstattung ließ sich immer schwerer als bloß billigere Alternative zu europäischen Teilen abtun.</p><p>Die Shimano 600 EX Arabesque von 1978 zeigt den Übergang gut: technisch ehrgeizig, sichtbar verziert und für Kunden gemacht, die ein gutes Rennrad noch immer mit offen sichtbarem Metall und Mechanik verbanden.</p><p>Der Wandel bedeutete noch keinen Abschied von Stahl und Reibungsschaltungen. Er fand mitten unter ihnen statt.</p></div>
+        </section>
+
+        <section class="decade1970-callouts" aria-label="Zwei Schlaglichter auf die Epoche">
+          <article><span>Paris–Roubaix · 1975</span><h2>De Vlaeminck gegen Merckx</h2><p>Roger De Vlaeminck schlug Eddy Merckx im Sprint auf der Radrennbahn. Es war sein dritter von vier Siegen bei diesem Rennen und festigte die Verbindung mit dem Namen Monsieur Paris–Roubaix.</p></article>
+          <article><span>Tour de France · 1978</span><h2>Hinault übernimmt die Macht</h2><p>Bernard Hinault gewann seine erste Tour. Unterwegs prägte er auch den Fahrerprotest in Valence-d’Agen. Das Feld überquerte geschlossen die Ziellinie, die Etappe wurde annulliert.</p></article>
+        </section>
+
+        <section class="wildwest-copy rust">
+          <div><p class="section-label">Die Mannschaft um den Fahrer</p><h2>Viele Hände hinter einem Mann</h2></div>
+          <div><p>Der Radprofi war auf der Straße nicht allein, auch wenn Bilder oft diesen Eindruck vermitteln. Hinter dem Feld arbeiteten Mechaniker an Laufrädern, Schaltungen und Bremsen. Soigneure kümmerten sich während einer Rundfahrt um Essen, Getränke, Massagen und den praktischen Alltag. Der Sportliche Leiter verteilte die Aufgaben aus dem Auto.</p><p>Die Rollen wurden deutlicher. Ein Kapitän musste geschützt werden, ein Helfer Trinkflaschen holen, das Feld führen oder sein Laufrad abgeben. Die Spezialisierung war noch nicht so weit entwickelt wie heute. Die größten Fahrer bestritten weiterhin ein umfangreiches Programm. Merckx’ Besonderheit war gerade, dass er sich scheinbar auf alles spezialisierte.</p></div>
+        </section>
+
+        <section class="wildwest-copy">
+          <div><p class="section-label">Ein modernes Erscheinungsbild</p><h2>Die Rennen kommen ins Wohnzimmer</h2></div>
+          <div><p>Das Fernsehen war ein fester Teil des Radsports geworden. Mannschaftstrikots, Führungstrikots und die Ziellinie auf den Champs-Élysées gaben den Rennen eine deutlichere Bildsprache. Kopfsteinpflaster wurde dadurch nicht glatter und Berge nicht niedriger. Doch der Sport ließ sich von zu Hause leichter verfolgen.</p><p>1975 endete die Tour zum ersten Mal auf den Champs-Élysées, und die Bergwertung erhielt das gepunktete Trikot. Gegen Ende des Jahrzehnts kam Bernard Hinault und gewann 1978 seine erste Tour. Zum Schalten griff der Fahrer noch immer ans Unterrohr. Um ihn herum hatte sich fast alles andere in Bewegung gesetzt.</p></div>
+        </section>
+
+        <section class="period-feature decade1970-related">
+          <div><p class="section-label">Fahrräder und Komponenten</p><h2>Das Jahrzehnt im Metall sehen</h2><p>In den Fahrrädern und mechanischen Lösungen nimmt die Epoche eine greifbare Form an. Die folgenden Seiten vertiefen konkrete Gegenstände, ohne die Geschichte der Epoche zu wiederholen.</p></div>
+          <div class="period-feature-links">
+            <a href={`${base}/de/fahrraeder/atala-sanremo/`}><span>Fahrrad · ca. 1978–1982</span><strong>Atala Sanremo</strong><b>Fahrrad ansehen →</b></a>
+            <a href={germanComponentDestination.href} hreflang={germanComponentDestination.language}><span>Komponentengruppe · 1978</span><strong>Shimano 600 EX Arabesque</strong><b>Komponenten ansehen →</b> {germanComponentDestination.language === 'da' && <span class="destination-language">(auf Dänisch)</span>}</a>
+          </div>
+        </section>
+
+        <section class="period-sources"><p class="section-label">Quellen</p><h2>Die Grundlage dieser Epoche</h2><ul><li>Tour de France: die Chronik von 1975, den Champs-Élysées und dem gepunkteten Bergtrikot.</li><li>INA: zeitgenössische Fernsehaufnahmen des Fahrerprotests in Valence-d’Agen 1978.</li><li>Paris–Roubaix: die offizielle Siegerchronik des Rennens.</li></ul></section>
+
+        <nav class="wildwest-next" aria-label="Weitere Navigation"><a href={`${base}/de/epochen/`}>← Alle Epochen</a><a href={germanComponentDestination.href} hreflang={germanComponentDestination.language}>Weiter zur Shimano 600 EX Arabesque → {germanComponentDestination.language === 'da' && <span class="destination-language">(auf Dänisch)</span>}</a></nav>
+      </article>
+    </main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

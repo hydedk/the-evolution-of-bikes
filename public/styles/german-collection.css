@@ -1,0 +1,17 @@
+/* Show the complete existing bicycle photograph in translated collection heroes. */
+[data-german-collection] > .atala-hero > figure {
+  align-self: center;
+}
+[data-german-collection] > .atala-hero > figure picture,
+[data-german-collection] > header + figure.quick-pass picture {
+  display: block;
+  width: 100%;
+}
+[data-german-collection] > .atala-hero > figure picture img,
+[data-german-collection] > header + figure.quick-pass picture img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+}

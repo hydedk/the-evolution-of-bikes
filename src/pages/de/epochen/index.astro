@@ -1,0 +1,71 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import promotionPlan from '../../../data/storyPromotions.json';
+import { promotionIsDue } from '../../../data/storyPromotion.mjs';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const willard = promotionPlan.entries.find(entry => entry.id === 'hist-000540');
+const showGermanPeriod = import.meta.env.DEV || (willard && promotionIsDue(willard, promotionPlan));
+const periods = [{
+  years: 'Von den ersten Rennen bis 1899', title: 'Die wilden Pionierjahre des Radsports',
+  text: 'Sicherheitsfahrrad, Luftreifen, Zeitungsrennen und Radrennbahnen machten das Fahrrad zugleich zur Maschine, zum Sport und zum Volksschauspiel.',
+  image: '1900-1920/wild-west/track-racing.webp', alt: 'Frühe Bahnfahrer auf einer Radrennbahn',
+  href: showGermanPeriod ? '/de/epochen/1800-1899/' : '/perioder/1800-1899/', danish: !showGermanPeriod,
+}, {
+  years: '1900–1919', title: 'Pioniere und Ausdauer',
+  text: 'Die Tour de France entsteht, das Gelbe Trikot bekommt seine Farbe. Die Fahrer kämpfen mit Straßen, Dunkelheit und Mechanik.',
+  image: '1900-1920/rytter-velodrom.webp', alt: 'Ein erschöpfter Fahrer mit seinem Fahrrad auf einer Radrennbahn', href: '/de/epochen/1900-1920/',
+}, {
+  years: '1920–1929', title: 'Die harte Blütezeit des Radsports',
+  text: 'Gewaltige Tour-Etappen, primitive Bergstraßen, Wendehinterräder und Fahrer, die ihre eigenen Mechaniker sein mussten.',
+  image: '1920-1930/mountain-stop.webp', alt: 'Fahrer mit Ersatzreifen an einem Bergpass', href: '/de/epochen/1920-1930/',
+}, {
+  years: '1930–1939', title: 'Als das Rennrad modern wurde',
+  text: 'Nationalmannschaften, Werbekarawane, die erste Vuelta und Gangwechsel ohne Umdrehen des Hinterrads.',
+  image: '1930-1939/romain-maes-cannes-1935.jpg', alt: 'Romain Maes nach der Tour-Etappe nach Cannes 1935', href: '/de/epochen/1930-1939/',
+}, {
+  years: '1940–1949', title: 'Als der Krieg die Straßen sperrte',
+  text: 'Die großen Rundfahrten verschwanden und kehrten in ein Europa zurück, das von Krieg, Wiederaufbau und neuen mechanischen Lösungen geprägt war.',
+  image: '1940-1949/efterkrigsfelt-illustration.jpg', alt: 'Illustration eines Fahrerfeldes auf einer italienischen Nachkriegsstraße', href: '/de/epochen/1940-1949/',
+}, {
+  years: '1950–1959', title: 'Als die Radrennen ins Wohnzimmer kamen',
+  text: 'Moderne Schaltwerke, neue Bergschauplätze, Radio und Fernsehen machten den Sport schneller, internationaler und sichtbarer.',
+  image: '1950-1959/felt-og-filmhold-illustration.jpg', alt: 'Illustration eines Fahrerfeldes und eines Kameramotorrads in den 1950er-Jahren', href: '/de/epochen/1950-1959/',
+}, {
+  years: '1960–1969', title: 'Als das Rennrad seine moderne Form fand',
+  text: 'Anquetil gegen Poulidor, Fredborg auf der Bahn, leichtere Stahlräder und die schwierigen Anfänge der Dopingkontrolle.',
+  image: '1960-1969/anquetil-poulidor-paris-1964.webp', alt: 'Jacques Anquetil und Raymond Poulidor nach der Tour de France 1964', href: '/de/epochen/1960-1969/',
+}, {
+  years: '1970–1979', title: 'Zwischen Kannibale und Dachs',
+  text: 'Stahlrahmen, Reibungsschaltungen und ein Profifeld auf dem Weg von Merckx’ Vorherrschaft zu Hinaults neuer Ordnung.',
+  image: '1970-1979/felt-illustration.jpg', alt: 'Illustration eines Profifeldes auf Stahlrädern in den 1970er-Jahren', href: '/de/epochen/1970-1979/',
+}, {
+  years: '1980–1989', title: 'Als das Fahrrad zum Labor wurde',
+  text: 'Stahlrahmen, Klickpedale, indexierte Schaltungen und radikale Zeitfahrräder trafen in einem Jahrzehnt zusammen, das Fahrrad und Körper genauer vermaß.',
+  image: '1980-1989/teknisk-brydningstid-illustration.webp', alt: 'Illustration von Stahlrädern und aerodynamischen Versuchen der 1980er-Jahre', href: '/de/epochen/1980-1989/',
+}, {
+  years: '1990–1999', title: 'Als das Schalten an den Lenker wanderte',
+  text: 'Indurain, Pantani und Riis, integrierte Schalthebel, neue Rahmenmaterialien und die Festina-Affäre 1998.',
+  image: '1990-1999/galibier-1993.jpg', alt: 'Die Favoritengruppe mit Miguel Indurain am Galibier 1993', href: '/de/epochen/1990-1999/',
+}, {
+  years: '2000–2009', title: 'Als der Radsport zur Leitstelle wurde',
+  text: 'Spezialisierung, Carbon, Leistungsmessung und elektronische Schaltungen trafen auf ein Jahrzehnt annullierter Siege, Razzien und schwindenden Vertrauens.',
+  image: '2000-2009/allos-2000.webp', alt: 'Das Feld der Tour de France am Col d’Allos 2000', href: '/de/epochen/2000-2009/',
+}, {
+  years: '2010–2019', title: 'Als der Computer das Fahrrad übernahm',
+  text: 'Team Sky, Marginal Gains, Carbon und elektronische Schaltungen prägten ein Jahrzehnt, in dem selbst die durchgeplanteste Tour noch zu Fuß enden konnte.',
+  image: '2010-2019/wiggins-2012.webp', alt: 'Bradley Wiggins im Feld auf der letzten Tour-Etappe 2012', href: '/de/epochen/2010-2019/',
+}];
+---
+<!doctype html><html lang="de"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
+<meta name="description" content="Radrennen und Fahrradkultur Epoche für Epoche: eigenständige Kapitel über Rennen, Menschen, Technik und Kultur von den Anfängen bis 2019." />
+<meta property="og:image" content="https://teob.dk/images/periods/1900-1920/wild-west/track-racing.webp" />
+<title>Epochen · The Evolution of Bikes</title>
+<link rel="alternate" hreflang="da" href="https://teob.dk/perioder/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" /><link rel="stylesheet" href={`${base}/styles/global.css`} /><link rel="stylesheet" href={`${base}/styles/german-periods.css`} /><link rel="canonical" href="https://teob.dk/de/epochen/" /></head>
+<body><SiteHeader lang="de" current="periods" translations={{ da: '/perioder/', en: '/en/periods/' }} />
+<main data-german-periods><header class="archive-hero periods-archive-hero"><p class="section-label">Die große, zusammenhängende Geschichte</p><h1>Epochen</h1><p>Jedes Kapitel gibt einen chronologischen Überblick über Rennen, Straßen, Regeln, Technik und Kultur.</p></header>
+<section class="periods-archive">{periods.map(period => <article class="period-overview"><a class="period-overview-main" href={`${base}${period.href}`}><img src={`${base}/images/periods/${period.image}`} alt={period.alt} /><div><span>{period.years}</span><h2>{period.title}</h2><p>{period.text}</p><b>{period.danish ? 'Epoche auf Dänisch lesen →' : 'Epoche lesen →'}</b></div></a></article>)}</section>
+<section class="period-search-intro"><p class="section-label">Ein Thema durch die Zeit verfolgen</p><h2>Die sieben Themen entdecken</h2><p>Die Themenseiten verbinden die Epochen, ohne diesen chronologischen Überblick zu einem weiteren großen Archiv zu machen.</p><a href={`${base}/de/themen/`} hreflang="de">Zu Themen und Suche →</a></section>
+<section class="periods-coming"><p class="section-label">Das Archiv wächst</p><blockquote>Weitere Epochen kommen hinzu, wenn die Fahrräder und Geschichten dokumentiert werden.</blockquote></section></main>
+<SiteFooter lang="de" /></body></html>

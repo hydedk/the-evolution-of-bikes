@@ -1,0 +1,135 @@
+---
+import GermanStoryLink from '../../../components/GermanStoryLink.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+import PeriodStructure from '../../../components/PeriodStructure.astro';
+const facts = [
+  ['1903', 'Die erste Tour de France'],
+  ['1910', 'Der Tourmalet kommt ins Rennen'],
+  ['1913', 'Christophe schmiedet seine Gabel'],
+  ['1919', 'Das erste Gelbe Trikot'],
+];
+const canonical = 'https://teob.dk/de/epochen/1900-1920/';
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="1900–1919: Pioniere, Ausdauer und die Tour de France in den harten Anfangsjahren des Radsports." />
+
+
+
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Pioniere, Berge und Selbsthilfe · 1900–1919" />
+    <meta property="og:description" content="Als Radrennen zum Volksereignis wurden und der Fahrer sein eigener Mechaniker sein musste." />
+    <meta property="og:image" content="https://teob.dk/images/periods/1900-1920/rytter-velodrom.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Pioniere, Berge und Selbsthilfe · 1900–1919</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-periods.css`} /><link rel="alternate" hreflang="da" href="https://teob.dk/perioder/1900-1920/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/1900-1920/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/1900-1920/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/1900-1920/" /><link rel="canonical" href="https://teob.dk/de/epochen/1900-1920/" /></head>
+  <body>
+    <SiteHeader lang="de" current="periods" translations={{ da: "/perioder/1900-1920/", en: "/en/periods/1900-1920/" }} />
+
+    <main data-german-periods>
+      <article class="wildwest-page decade1970-page">
+        <header class="wildwest-hero decade1940-hero">
+          <div class="era-heading">
+            <p class="section-label">Die Epoche 1900–1919</p>
+            <h1>Pioniere, Berge<br /><em>und Selbsthilfe</em></h1>
+          </div>
+          <p class="era-deck">Radrennen wurden zum Volksereignis. Zeitungen legten die Strecken fest, die Fahrer trugen das Werkzeug, und mechanische Probleme konnten mehr entscheiden als die Beine.</p>
+        </header>
+
+        <figure class="decade1970-hero-image">
+          <img src={`${base}/images/periods/1900-1920/rytter-velodrom.webp`} alt="Ein erschöpfter Tour-de-France-Fahrer steht mit seinem Fahrrad auf einer Radrennbahn" />
+          <figcaption>Ein Fahrer nach den Strapazen — Staub, Ersatzteile und Schläuche wurden am Körper getragen. Archivfoto aus der Tour de France dieser Zeit.</figcaption>
+        </figure>
+
+        <PeriodStructure period="1900-1920" language="de" />
+
+        <section class="wildwest-lead decade1940-lead">
+          <p class="section-label">Ein Sport findet seine Form</p>
+          <p>Zu Beginn des Jahrhunderts war das Fahrrad bereits ein brauchbares Verkehrsmittel. Nun rückte es auch ins Zentrum der großen Straßenrennen der Zeitungen: lange, schwer zu kontrollierende Prüfungen, bei denen die Regeln des Veranstalters und die Fähigkeit des Fahrers, sich selbst zu helfen, Teil der Geschichte wurden.</p>
+        </section>
+
+        <section class="period-feature decade1970-related">
+          <div>
+            <p class="section-label">Zwei Zugänge zur Epoche</p>
+            <h2>Der Veranstalter und die Mechanik</h2>
+            <p>Henri Desgranges Regeln erklären das Menschenbild der Zeit. Das Wendehinterrad des Cycles France-Sport zeigt dieselbe Selbstständigkeit in Metall.</p>
+          </div>
+          <div class="period-feature-links"><GermanStoryLink slug="henri-desgrange-og-den-selvhjulpne-rytter"><span>Geschichte · 1903–1920</span><strong>Henri Desgrange und der selbstständige Fahrer</strong><b>Geschichte lesen →</b></GermanStoryLink><GermanStoryLink slug="to-tandhjul-og-en-skruenoegle"><span>Technik · ca. 1919</span><strong>Zwei Ritzel und ein Schraubenschlüssel</strong><b>Geschichte lesen →</b></GermanStoryLink></div>
+        </section>
+
+        <section class="era-facts decade1970-facts" aria-label="Fakten zur Epoche">
+          {facts.map(([number, label]) => <div><strong>{number}</strong><span>{label}</span></div>)}
+        </section>
+
+        <section class="era-story">
+          <div class="era-copy">
+            <p class="section-label">Das Rennen kehrt zurück</p>
+            <h2>5.560 Kilometer durch ein vom Krieg gezeichnetes Land</h2>
+            <p>Die Tour 1919 war die erste nach dem Ersten Weltkrieg. Sie führte vom 29. Juni bis zum 27. Juli über 15 Etappen und insgesamt 5.560 Kilometer. Viele Teilnehmer waren ehemalige Soldaten. Das Rennen durchquerte ein Frankreich, das noch deutliche Spuren des Krieges trug.</p>
+            <p>Die längste Etappe führte von Les Sables-d’Olonne nach Bayonne: 482 Kilometer an einem einzigen Tag. Jean Alavoine gewann nach 18 Stunden, 54 Minuten und 7 Sekunden im Sattel — eine Strecke und eine Fahrzeit, die heute fast unvorstellbar wirken.</p>
+          </div>
+          <figure class="map-figure">
+            <img src={`${base}/images/periods/1900-1920/tour-1920-kort.webp`} alt="Historische Karte der 15 Etappen der Tour de France 1920" loading="lazy" />
+            <figcaption>Karte der 15 Etappen der Tour de France 1920. Die Karte nennt eine Gesamtdistanz von 5.519 Kilometern.</figcaption>
+          </figure>
+        </section>
+
+        <section class="yellow-jersey">
+          <p class="section-label">Eine neue Farbe wird Geschichte</p>
+          <blockquote>Das Gelbe Trikot wurde 1919 geboren.</blockquote>
+          <p>Eugène Christophe war der erste Fahrer im Gelben Trikot. Er erhielt es am Morgen vor der Etappe von Grenoble nach Genf. Die Farbe machte den Führenden für das Publikum erkennbar — und wurde später zum stärksten Symbol der Tour de France.</p>
+        </section>
+
+        <section class="era-gallery">
+          <figure class="gallery-tall"><img src={`${base}/images/periods/1900-1920/rytter-ved-maal.webp`} alt="Ein erschöpfter und verletzter Radrennfahrer erhält im Ziel Hilfe" loading="lazy" /><figcaption>Im Ziel konnte es eher nach einer Rettungsaktion als nach einem sportlichen Triumph aussehen.</figcaption></figure>
+          <figure><img src={`${base}/images/periods/1900-1920/tourmalet.webp`} alt="Albert Dejonghe fährt auf einer Schotterstraße am Tourmalet" loading="lazy" /><figcaption>Archivfoto, bezeichnet als Albert Dejonghe am Tourmalet.</figcaption></figure>
+          <figure><img src={`${base}/images/periods/1900-1920/ryttere-hviler.webp`} alt="Henri Colle und Charles Parel rasten mit ihren Fahrrädern" loading="lazy" /><figcaption>Archivfoto, bezeichnet als Henri Colle und Charles Parel bei einer Rast.</figcaption></figure>
+        </section>
+
+        <section class="mechanics-section">
+          <div>
+            <p class="section-label">Fahrer und Mechaniker</p>
+            <h2>Kein Begleitwagen.<br />Keine schnelle Hilfe.</h2>
+          </div>
+          <div class="mechanics-copy">
+            <p>Die Fahrer mussten Reifenpannen und Defekte selbst beheben. Die Regeln verlangten, dass sie auf demselben Fahrrad ins Ziel kamen und Reparaturen ohne Hilfe ausführten. Ersatzteile, Werkzeug und zusätzliche Schläuche mussten deshalb am Fahrrad oder über den Schultern mitgeführt werden.</p>
+            <p>Auch das Schalten verlangte Handarbeit. Viele Fahrräder hatten ein Wendehinterrad mit einem Ritzel auf jeder Seite. Vor einem Anstieg musste der Fahrer anhalten, das Hinterrad lösen, umdrehen, die Kette spannen und mit der leichteren Übersetzung weiterfahren.</p>
+            <p>Das macht das Fahrrad dieser Zeit zu mehr als einem Sportgerät: Es zeugt von Einfallsreichtum, Handwerk und einer fast unvorstellbaren Ausdauer.</p>
+          </div>
+        </section>
+
+        <figure class="era-wide-photo"><img src={`${base}/images/periods/1900-1920/jean-rossius-1920.webp`} alt="Jean Rossius und ein Helfer an einem Rennrad bei der Tour de France 1920" loading="lazy" /><figcaption>Archivfoto, bezeichnet als Jean Rossius bei der Tour de France 1920. Das Fahrrad zeigt die spärliche Ausstattung und die mitgeführten Vorräte.</figcaption></figure>
+
+        <section class="thys-section">
+          <p class="section-label">1920</p>
+          <div>
+            <h2>Philippe Thys schreibt Geschichte</h2>
+            <p>Der Belgier Philippe Thys gewann 1920 die Tour de France. Nach seinen Siegen 1913 und 1914 wurde er damit zum ersten dreifachen Sieger. Sein Ergebnis verbindet die Pioniere der Vorkriegszeit mit der neuen Generation, die den Radsport nach 1918 wieder aufnahm.</p>
+            <a class="text-link" href={`${base}/de/fahrraeder/cycles-france-sport/`}>Das Fahrrad dieser Epoche in der Sammlung ansehen <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+
+        <section class="period-sources">
+          <p class="section-label">Quellen und Bildhinweise</p>
+          <div><p>Die historischen Angaben wurden mit dem historischen Material der Tour de France und zeitgenössischen Rennergebnissen abgeglichen. Die Bilder stammen aus dem Sammlungsarchiv. Wo sich die Identität nicht unmittelbar belegen lässt, gibt die Bildunterschrift die Bezeichnung des Archivs wieder.</p>
+          <ul><li><a href="https://www.letour.fr/en/news/2019/life-in-yellow/1275993">Tour de France: Life in Yellow</a></li><li><a href="https://netstorage.lequipe.fr/ASO/cycling_tdf/guide-historique-v3.pdf">Tour de France: historischer Leitfaden</a></li><li><a href="https://www.cyclingranking.com/races/1919/tour-de-france/stages/stage-5">Ergebnis der 5. Etappe 1919</a></li></ul></div>
+        </section>
+
+        <nav class="era-bottom-nav" aria-label="Weitere Navigation"><a href={`${base}/de/`} hreflang="de">← Zur Startseite</a><a href={`${base}/de/fahrraeder/cycles-france-sport/`}>Weiter: Cycles France-Sport →</a></nav>
+      </article>
+    </main>
+
+    <SiteFooter lang="de" />
+  </body>
+</html>

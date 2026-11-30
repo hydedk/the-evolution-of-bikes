@@ -1,0 +1,23 @@
+[data-german-home] {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+[data-german-home] .draft-lead > *,
+[data-german-home] .draft-story-row > *,
+[data-german-home] .draft-start > div > *,
+[data-german-home] .draft-periods > div > *,
+[data-german-home] .draft-theme-grid > *,
+[data-german-home] .draft-bike > * {
+  min-width: 0;
+}
+
+[data-german-home] .draft-periods small {
+  display: block;
+  margin-top: .4rem;
+  font-size: .75rem;
+}
+
+[data-german-home] .draft-bike-image img {
+  object-fit: contain;
+}

@@ -1,0 +1,35 @@
+---
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import ContentExplorer from './ContentExplorer.astro';
+import { contentItems, contentForTheme, type ThemeId } from '../data/taxonomy';
+import { germanThemes } from '../data/germanThemes.mjs';
+import { localizeGermanContent } from '../data/germanContent';
+const { theme = '' } = Astro.props as { theme?: ThemeId | '' };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const data = theme ? germanThemes[theme] : null;
+const suffix = theme ? theme + '/' : '';
+const path = '/de/themen/' + suffix;
+const description = data ? `${data.intro} Verfolge das Thema über Epochen, Geschichten, Fahrräder und Komponenten hinweg.` : 'Sieben Themen verbinden Geschichten, Epochen, Fahrräder und Komponenten quer durch die Fahrradgeschichte.';
+const translations = { da: '/tema/' + suffix, en: '/en/themes/' + suffix, de: path };
+const items = localizeGermanContent(theme ? contentForTheme(theme) : contentItems).sort((a, b) => a.sortYear - b.sortYear);
+---
+<!doctype html><html lang="de"><head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
+  <title>{data ? data.title + ' · Thema' : 'Themen'} · The Evolution of Bikes</title>
+  <meta name="description" content={description} /><link rel="canonical" href={`https://teob.dk${base}${path}`} />
+  {Object.entries(translations).map(([lang, href]) => <link rel="alternate" hreflang={lang} href={`https://teob.dk${base}${href}`} />)}
+  <link rel="alternate" hreflang="x-default" href={`https://teob.dk${base}${translations.da}`} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href={`${base}/styles/global.css`} />
+</head><body><SiteHeader lang="de" {translations} />
+<main data-german-themes>
+  <header class="archive-hero theme-hero"><p class="section-label">{data ? 'Ein Thema durch die Fahrradgeschichte' : 'Über die Epochen hinweg'}</p><h1>{data?.title ?? 'Sieben Themen'}</h1><p>{data?.intro ?? 'Die Artikel behalten ihre festen Adressen. Die Themen führen die Verbindungen zusammen und zeigen die Entwicklung in zeitlicher Reihenfolge.'}</p>{data && <a href={`${base}/de/themen/`}>Alle sieben Themen ansehen →</a>}</header>
+  {!data && <><section class="theme-index">{Object.entries(germanThemes).map(([id, copy], index) => <a href={`${base}/de/themen/${id}/`} hreflang="de"><span>0{index + 1}</span><h2>{copy.title}</h2><p>{copy.intro}</p><b>Dem Thema folgen →</b></a>)}</section><section class="theme-search-intro"><p class="section-label">Themenübergreifend suchen</p><h2>Geschichten, Fahrräder und Komponenten finden</h2><p>Wähle Thema, Epoche und Inhaltsart oder suche nach einem Namen, einem Rennen oder einem technischen Detail.</p></section></>}
+  <ContentExplorer {items} language="de" initialTheme={theme} />
+</main><SiteFooter lang="de" /></body></html>
+<style is:global>
+  [data-german-themes] h1,[data-german-themes] h2,[data-german-themes] h3,[data-german-themes] p{hyphens:auto;overflow-wrap:anywhere}
+  [data-german-themes] .content-filters>label{min-width:0}
+</style>

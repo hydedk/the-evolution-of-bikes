@@ -1,0 +1,10 @@
+[data-german-periods] :is(h1,h2,h3,p,blockquote,figcaption,dt,dd,strong,span,li) {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+[data-german-periods] :is(.period-theme-row,.period-summary-boxes,.period-model-timeline li) > * {
+  min-width: 0;
+}
+[data-german-periods] .destination-language { font-size: .75rem; font-weight: 400; }
+[data-german-periods] .decade1970-lead { color: var(--ink); }
+[data-german-periods] .period-theme-placeholder .period-card-brand { justify-content: center; }

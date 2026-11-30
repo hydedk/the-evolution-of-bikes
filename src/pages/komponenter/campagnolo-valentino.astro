@@ -27,9 +27,10 @@ const facts = [
     <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href={`${base}/styles/global.css`} />
-  </head>
+  <link rel="alternate" hreflang="de" href="https://teob.dk/de/komponenten/campagnolo-valentino/" />
+</head>
   <body>
-    <SiteHeader lang="da" translations={{ en: `/en/components/campagnolo-valentino/` }} />
+    <SiteHeader lang="da" translations={{ en: `/en/components/campagnolo-valentino/`, ...{ de: `/de/komponenten/campagnolo-valentino/` } }} />
     <main><article class="component-page">
       <header class="component-hero"><div><p class="section-label">Komponentarkivet · 1967–1980'erne</p><h1>Campagnolo<br /><em>Valentino</em></h1></div><p>Da Campagnolo byggede til andre end eliten.</p></header>
 

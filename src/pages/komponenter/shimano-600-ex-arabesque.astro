@@ -28,9 +28,10 @@ const facts = [
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href={`${base}/styles/global.css`} />
-  </head>
+  <link rel="alternate" hreflang="de" href="https://teob.dk/de/komponenten/shimano-600-ex-arabesque/" />
+</head>
   <body>
-    <SiteHeader lang="da" translations={{ en: `/en/components/shimano-600-ex-arabesque/` }} />
+    <SiteHeader lang="da" translations={{ en: `/en/components/shimano-600-ex-arabesque/`, ...{ de: `/de/komponenten/shimano-600-ex-arabesque/` } }} />
 
     <main>
       <article class="component-page">

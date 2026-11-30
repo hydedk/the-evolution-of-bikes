@@ -1,0 +1,57 @@
+---
+import GermanStoryLink from '../../../components/GermanStoryLink.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+import PeriodStructure from '../../../components/PeriodStructure.astro';
+const facts = [
+  ['1930', 'Nationalmannschaften und Werbekarawane bei der Tour'],
+  ['1935', 'Die erste Vuelta a España'],
+  ['1937', 'Kettenschaltungen werden bei der Tour zugelassen'],
+  ['1939', 'Die letzte Tour vor dem Krieg'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Radsport in den 1930er-Jahren: Nationalmannschaften, Werbekarawane, die erste Vuelta, Kettenschaltungen und die letzten großen Rennen vor dem Krieg." />
+    <meta property="og:type" content="article" /><meta property="og:title" content="Als das Rennrad modern wurde · 1930–1939" /><meta property="og:description" content="Ein Jahrzehnt mit gelben Einheitsrädern, neuen Rundfahrten und Gangwechseln ohne Umdrehen des Hinterrads." />
+    <meta property="og:image" content="https://teob.dk/images/periods/1930-1939/romain-maes-cannes-1935.jpg" /><meta name="twitter:card" content="summary_large_image" />
+    <title>Als das Rennrad modern wurde · 1930–1939</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" /><link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-periods.css`} /><link rel="alternate" hreflang="da" href="https://teob.dk/perioder/1930-1939/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/1930-1939/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/1930-1939/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/1930-1939/" /><link rel="canonical" href="https://teob.dk/de/epochen/1930-1939/" /></head>
+  <body>
+    <SiteHeader lang="de" current="periods" translations={{ da: "/perioder/1930-1939/", en: "/en/periods/1930-1939/" }} />
+    <main data-german-periods><article class="wildwest-page decade1930-page">
+      <header class="wildwest-hero decade1930-hero"><div><p class="section-label">Die Epoche 1930–1939</p><h1>Als das Rennrad<br /><em>modern</em> wurde</h1></div><p>Die Tour entzog den Fahrradfabriken die Kontrolle. Die Vuelta entstand. Und schließlich durften die Fahrer schalten, ohne das Hinterrad umzudrehen.</p></header>
+
+      <figure class="decade1930-hero-image"><img src={`${base}/images/periods/1930-1939/romain-maes-cannes-1935.jpg`} alt="Der erschöpfte Romain Maes, umgeben von Helfern nach der 11. Etappe der Tour de France 1935" /><figcaption>Romain Maes nach dem Sieg auf der 11. Etappe von Nizza nach Cannes 1935. Er trug das Gelbe Trikot vom ersten bis zum letzten Tag. Foto: anonym, <em>Le Miroir des Sports</em>/Gallica · gemeinfrei.</figcaption></figure>
+
+      <PeriodStructure period="1930-1939" language="de" />
+
+      <section class="wildwest-lead decade1930-lead"><p class="section-label">Ein gelbes Fahrrad ohne Herstellernamen</p><p>Ab 1930 stellte der Veranstalter der Tour die Fahrräder bereit. Sie waren gelb, einheitlich und trugen keine der Markennamen, die zuvor die Mannschaften bestimmt hatten. Henri Desgrange wollte sein eigenes Rennen zurück.</p></section>
+
+      <section class="era-facts decade1970-facts" aria-label="Schlaglichter auf den Radsport der 1930er-Jahre">{facts.map(([number, label]) => <div><strong>{number}</strong><span>{label}</span></div>)}</section>
+
+      <section class="wildwest-copy"><div><p class="section-label">Der Veranstalter übernimmt die Kontrolle</p><h2>Von Werksteams zu Nationalmannschaften</h2></div><div><p>Henri Desgrange fand, dass die großen Fahrradhersteller zu viel Einfluss auf die Tour de France gewonnen hatten. 1930 wurden die Werksteams durch Nationalmannschaften ersetzt. Die Organisation lieferte den Fahrern die namenlosen gelben Fahrräder.</p><p>Das war teuer. Wenn die Hersteller Unterkunft, Transport und Verpflegung der Fahrer nicht mehr bezahlten, brauchte das Rennen andere Einnahmen. Die Antwort war die Werbekarawane: eine lange Reihe von Fahrzeugen, die vor dem Feld fuhr und Waren, Unterhaltung und Tour-Stimmung zum Publikum am Straßenrand brachte.</p><p>Die Änderung machte die Nationalität sichtbarer. Frankreich, Belgien, Italien, Spanien und Deutschland traten in ihren jeweiligen Farben an. In einem Europa mit wachsendem Nationalismus war das keine neutrale Einzelheit.</p></div></section>
+
+      <section class="decade1930-panels"><article><span>1935</span><h2>Die Vuelta beginnt</h2><p>Die erste Vuelta a España startete am 29. April 1935. Sie umfasste 14 Etappen und 3.425 Kilometer mit Start und Ziel in Madrid. Der Belgier Gustaaf Deloor gewann und wiederholte den Sieg 1936, bevor der Bürgerkrieg das Rennen unterbrach.</p></article><article><span>1935</span><h2>Maes vom Start bis ins Ziel</h2><p>Romain Maes übernahm das Gelbe Trikot der Tour auf der ersten Etappe und behielt es bis Paris. Das Foto oben zeigt etwas, das in keiner Ergebnisliste steht: wie ein Sieger unmittelbar nach einem weiteren heißen Tag aussah.</p></article></section>
+
+      <section class="decade1970-mechanics"><div><p class="section-label">Die Mechanik zieht ins Rennen ein</p><h2>Schalten, ohne das Rad umzudrehen</h2><p>Das Wendehinterrad war einfach aufgebaut: ein Ritzel auf jeder Seite der Nabe. Für einen kleineren Gang musste der Fahrer absteigen, das Rad lösen, umdrehen und wieder einbauen. Es funktionierte, aber eben nicht während der Fahrt.</p><p>Kettenschaltungen gab es bereits, doch Henri Desgrange hatte sie lange aus der Tour ferngehalten. 1937 wurde das Super-Champion-System für das gesamte Feld zugelassen. Eine Kettenführung bewegte die Kette zwischen den Ritzeln, während ein Arm sie gespannt hielt. Beim eigentlichen Schalten musste der Fahrer rückwärts treten, doch das Rad konnte eingebaut bleiben.</p><p>Das moderne Parallelogramm-Schaltwerk war es noch nicht. Trotzdem bedeutete es einen deutlichen Abschied von der Pause am Straßenrand.</p></div><aside aria-label="Typische Details eines Rennrads der 1930er-Jahre"><span>Stahlrahmen</span><span>Schlauchreifen</span><span>Wendehinterrad</span><span>Super Champion ab 1937</span><span>Trinkflasche am Lenker</span></aside></section>
+
+      <section class="wildwest-copy dark"><div><p class="section-label">Die neuen Schaltungen werden erprobt</p><h2>Eine Lösung mit Folgen</h2></div><div><p>Mit Super Champion ließ sich ein anderer Gang wählen, bevor der Anstieg vorbei war. Das veränderte mehr als das Fahrrad. Der Fahrer konnte auf Gelände und Angriffe reagieren, ohne erst am Straßenrand Zeit zu verlieren.</p><p>Roger Lapébie gewann die Tour de France 1937 mit dem neuen System. Im selben Jahr wurde Jules Rossi der erste italienische Sieger von Paris–Roubaix. Es liegt nahe, einen Klassikersieg als Beweis für den ganzen Wert der Schaltung zu nehmen. Das Rennen zeigt jedoch vor allem, dass die neue Technik auf höchstem Niveau eingesetzt werden konnte.</p><p>Das Wonder Saint Étienne von 1937 in der Sammlung macht die Entwicklung greifbar. Es zeigt, wie anders ein Schaltsystem aussehen konnte, kurz bevor das Schaltwerk seine vertrautere Form erhielt.</p></div></section>
+
+      <section class="wildwest-copy rust"><div><p class="section-label">Essen unterwegs</p><h2>Auch ein Café konnte eine Verpflegungsstelle sein</h2></div><div><p>Die Versorgung war mit den Nationalmannschaften besser organisiert worden. Essen und Getränke waren jedoch noch weit von den genau berechneten Plänen von heute entfernt. Die Fahrer aßen Brot, Obst, Reis, Eier und Fleisch und tranken unter anderem Kaffee, Wasser, Wein und Bier. Das war von Mannschaft zu Mannschaft und von Tag zu Tag verschieden.</p><p>Eine oft wiedergegebene Geschichte von der Tour 1935 erzählt, dass Freunde von Julien Moineau an der Etappe von Pau nach Bordeaux mit Bier auf ihn warteten. Während andere Fahrer in der Hitze anhielten, fuhr er weiter und gewann allein. Die Geschichte ist gut, doch die farbigen Einzelheiten beruhen auf späteren Darstellungen. Soll sie ausführlich erzählt werden, verdient sie einen eigenen Artikel.</p><p>Dasselbe gilt für die Dopinggeschichten der Zeit. Aufputschmittel gab es, eine moderne Kontrolle noch nicht. Genaue Rezepte mit Kokain, Strychnin, Äther und Nitroglyzerin werden jedoch häufig ohne zeitgenössische Quelle wiederholt. Als gesicherte Standardbeschreibung des gesamten Feldes sind sie ungeeignet.</p></div></section>
+
+      <section class="decade1930-finale"><p class="section-label">1938–1939</p><blockquote>Erst gewann Bartali.<br />Dann wurde der Rennkalender geschlossen.</blockquote><div><p>Gino Bartali gewann die Tour de France 1938. Sein Sieg wurde in der öffentlichen Selbstdarstellung des faschistischen Italiens genutzt. Bartalis eigenes Verhältnis zum Regime war jedoch kühl und lässt sich nicht auf ein Propagandaplakat reduzieren.</p><p>Sylvère Maes gewann die Tour 1939. Es war die letzte Austragung vor dem Zweiten Weltkrieg. Als das Rennen 1947 zurückkehrte, hatten sich Organisation, Fahrer und Europa verändert.</p></div></section>
+
+      <section class="period-feature decade1930-related"><div><p class="section-label">Das Jahrzehnt am Fahrrad sehen</p><h2>Von der Epoche zur Mechanik</h2><p>Die Epoche ist ein eigenständiger Überblick. Die verknüpften Seiten betrachten das Fahrrad und das Schalten genauer, ohne das ganze Kapitel zu wiederholen.</p></div><div class="period-feature-links"><a href={`${base}/de/fahrraeder/wonder-saint-etienne/`}><span>Fahrrad · 1937</span><strong>Wonder Saint Étienne</strong><b>Fahrrad ansehen →</b></a><GermanStoryLink slug="da-gearene-kom-og-oel-narrede-feltet"><span>Geschichte · 1935–1937</span><strong>Als die Schaltungen kamen — und Bier das Feld täuschte</strong><b>Geschichte lesen →</b></GermanStoryLink></div></section>
+
+      <section class="period-sources"><p class="section-label">Quellen und Bildhinweis</p><h2>Die Grundlage dieser Epoche</h2><ul><li><a href="https://www.letour.fr/en/news/2020/1930-the-tour-revolutionizes-3-10/1283535">Tour de France: Nationalmannschaften und Werbekarawane 1930</a></li><li><a href="https://www.lavuelta.es/en/news/2025/90-years-of-la-vuelta-an-opportunity-to-look-to-the-future/46231">La Vuelta: die erste Austragung 1935</a></li><li><a href="https://www.disraeligears.co.uk/site/super_champion_route_1st_style_derailleur.html">Disraeli Gears: Super Champion Route und die Entwicklung der Schaltungen</a></li><li><a href="https://www.paris-roubaix.fr/fr/histoire">Paris–Roubaix: offizielle Siegerchronik</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Tour_de_France_1935._11e_%C3%A9tape._Miroir_des_sports._Nice-Cannes._Victoire_R.Maes.png">Wikimedia Commons/Gallica: Romain Maes in Cannes, 1935</a></li></ul></section>
+
+      <nav class="wildwest-next" aria-label="Weitere Navigation"><a href={`${base}/de/epochen/`}>← Alle Epochen</a><a href={`${base}/de/epochen/1940-1949/`}>Weiter zu 1940–1949 →</a></nav>
+    </article></main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

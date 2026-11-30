@@ -26,9 +26,10 @@
 .site-name:focus-visible { outline: 2px solid var(--rust); outline-offset: 5px; }
 .site-languages { display: flex; align-items: center; justify-content: center; gap: 9px; flex-wrap: wrap; }
 .site-language { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 32px; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 50%; font-size: 11px; font-weight: 600; text-decoration: none; }
-.site-language[data-language="da"], .site-language[data-language="en"] { font-size: 0; background: center / 30px 30px no-repeat; }
+.site-language[data-language="da"], .site-language[data-language="en"], .site-language[data-language="de"] { font-size: 0; background: center / 30px 30px no-repeat; }
 .site-language[data-language="da"] { background-image: url('/icons/language-da-wheel.svg'); }
 .site-language[data-language="en"] { background-image: url('/icons/language-en-wheel.svg'); }
+.site-language[data-language="de"] { background-image: url('/icons/language-de-wheel.svg'); }
 .site-language[aria-current="page"] { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--rust); }
 .site-language-home { font-size: 11px; text-underline-offset: 3px; }
 footer.site-footer { align-items: center; }

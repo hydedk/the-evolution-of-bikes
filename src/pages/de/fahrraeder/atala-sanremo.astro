@@ -1,0 +1,101 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const imageRoot = `${base}/images/bikes/atala-sanremo`;
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Atala Sanremo aus den späten 1970er oder frühen 1980er Jahren: ein italienisches Stahlrennrad mit Campagnolo, Gipiemme und Spuren von Atalas langer Renngeschichte." />
+    <meta property="og:title" content="Atala Sanremo – italienisches Stahlrennrad · The Evolution of Bikes" />
+    <meta property="og:description" content="Ein italienisches Stahlrennrad, dessen Lack, Schalthebel und Komponenten eine größere Geschichte über Atala erzählen." />
+    <meta property="og:image" content={`${imageRoot}/hero.webp`} />
+    <title>Atala Sanremo – italienisches Stahlrennrad · The Evolution of Bikes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="alternate" hreflang="da" href="https://teob.dk/cykler/atala-sanremo/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/bikes/atala-sanremo/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/fahrraeder/atala-sanremo/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/cykler/atala-sanremo/" /><link rel="stylesheet" href={`${base}/styles/german-collection.css`} /></head>
+  <body>
+    <SiteHeader lang="de" current="bikes" translations={{ da: "/cykler/atala-sanremo/", en: "/en/bikes/atala-sanremo/" }} />
+
+    <main data-german-collection class="atala-page">
+      <header class="atala-hero">
+        <div>
+          <p class="section-label">Früher in der Sammlung · ca. 1978–1982</p>
+          <h1>Atala<br /><em>Sanremo</em></h1>
+          <p>Als die Marke hinter dem ersten Giro-Sieg ein italienisches Rennrad schuf, das den Stil seiner Zeit bis in die Schalthebel trug.</p>
+        </div>
+        <figure><img src={`${imageRoot}/hero.webp`} alt="Vorderbau des roten Atala Sanremo mit orangefarbenem Lenkerband" /><figcaption>Atala Sanremo. Das Fahrrad gehört nicht mehr zur Sammlung.</figcaption></figure>
+      </header>
+
+      <section class="atala-facts" aria-label="Die wichtigsten Angaben">
+        <div><strong>Atala</strong><span>Marke</span></div>
+        <div><strong>Sanremo</strong><span>Modell</span></div>
+        <div><strong>ca. 1978–82</strong><span>Vorsichtige Datierung</span></div>
+        <div><strong>52 cm</strong><span>Rahmengröße</span></div>
+      </section>
+
+      <section class="atala-opening">
+        <p class="section-label">Ein Fahrrad mit Persönlichkeit</p>
+        <p>Der rote Lack geht in Gelb und Schwarz über. Die langen, geriffelten Schalthebel stehen frei am Unterrohr, und das orangefarbene Lenkerband gibt sich keine Mühe, unauffällig zu sein. Das Atala Sanremo muss kein seltenes Profi-Teamrad sein. Seine Stärke liegt anderswo: Es zeigt, wie ein gutes italienisches Straßenrennrad am Übergang zu den 1980er Jahren aussehen konnte.</p>
+      </section>
+
+      <figure class="atala-wide"><img src={`${imageRoot}/full-bike.webp`} alt="Atala Sanremo von der Seite" /><figcaption>Das vollständige Atala Sanremo mit klassischem Diamantrahmen, schlanken Rohren und italienischen Komponenten.</figcaption></figure>
+
+      <section class="atala-story">
+        <div>
+          <p class="section-label">Vom Maurer zum Giro-Sieger</p>
+          <h2>Ein Name mit Rennsport im Blut</h2>
+        </div>
+        <div>
+          <p>Angelo Gatti, der zuvor für Bianchi gearbeitet hatte, gründete Atala 1907 in Mailand. Schon zwei Jahre später schrieb sich die Marke in die italienische Radsportgeschichte ein, als Luigi Ganna den ersten Giro d’Italia auf einem Atala gewann.</p>
+          <p>Ganna war früher Maurer gewesen und hatte auf dem Weg zur Arbeit lange Strecken mit dem Rad zurückgelegt. Beim Giro 1909 gewann er drei Etappen und die Gesamtwertung, die damals nach Punkten entschieden wurde. Mit ihm wird auch die bodenständige Bemerkung verbunden, sein Hintern brenne nach dem Rennen. Ob die Worte genau so überliefert sind oder nicht: Die Anekdote passt zur rauen Pionierzeit des Sports.</p>
+          <p>Carlo Galetti folgte 1910 mit einem weiteren Giro-Sieg für Atala, und 1912 gewann die Mannschaft die besondere Teamausgabe des Rennens. Der Name Sanremo an diesem viel späteren Fahrrad verweist auf dieselbe Kultur: Mailand–Sanremo, das Frühjahr und die italienische Straße.</p>
+        </div>
+      </section>
+
+      <section class="atala-details">
+        <figure><img src={`${imageRoot}/shifters.webp`} alt="Zwei Reibungsschalthebel am Unterrohr des Atala" /><figcaption>Mit den Reibungsschalthebeln muss der Fahrer die Position der Kette selbst erfühlen.</figcaption></figure>
+        <figure><img src={`${imageRoot}/columbus.webp`} alt="Columbus-Aufkleber am Rahmenrohr des Atala" /><figcaption>Der Columbus-Aufkleber ist eine deutliche italienische Spur am Rahmen.</figcaption></figure>
+        <figure><img src={`${imageRoot}/drivetrain.webp`} alt="Schaltwerk, Kurbelsatz und Hinterrad des Atala" /><figcaption>Eine Mischung italienischer Komponenten war durchaus üblich.</figcaption></figure>
+      </section>
+
+      <section class="atala-components">
+        <div>
+          <p class="section-label">Stahl und Reibung</p>
+          <h2>Sichtbare, verständliche Technik</h2>
+        </div>
+        <div>
+          <p>Der Rahmen ist gemufft. Die schlanken Stahlrohre geben dem Fahrrad jene leichte Silhouette, die italienische Rennräder prägte, bevor Aluminium- und Carbonrahmen vorherrschten.</p>
+          <p>Die Schaltung wird der Campagnolo Nuovo Record-Generation zugeordnet. Die Hebel arbeiten ohne feste Rastungen: Der Fahrer bewegt sie ein wenig, hört auf die Kette und findet selbst die richtige Position. Bremsen und Kurbelsatz von Gipiemme bringen einen weiteren italienischen Namen ans Fahrrad. Gemischte Gruppen waren häufig der normale Weg zu einem gut funktionierenden Rennrad und kein Kompromiss, den man verbergen musste.</p>
+          <p>Ein genaues Baujahr erfordert die Prüfung von Rahmennummer, Datencodes und zeitgenössischen Katalogen. Deshalb wird dieses Fahrrad vorsichtig auf die späten 1970er oder frühen 1980er Jahre datiert.</p>
+        </div>
+      </section>
+
+      <section class="atala-detail-pair">
+        <figure><img src={`${imageRoot}/crank.webp`} alt="Gipiemme-Kurbelsatz und Tretlagerbereich am Atala Sanremo" /><figcaption>Gipiemme am Tretlager.</figcaption></figure>
+        <figure><img src={`${imageRoot}/seat-cluster.webp`} alt="Atala-Logo am Sitz- und Oberrohr" /><figcaption>Kleine Logos und Zierlinien geben dem Rahmen seinen eigenen Charakter.</figcaption></figure>
+      </section>
+
+      <section class="atala-era">
+        <p class="section-label">Zurück im Feld</p>
+        <blockquote>Der Name Atala kehrte in den <em>1980er Jahren</em> auf die große Bühne zurück.</blockquote>
+        <div>
+          <p>Ab 1982 trat Atala–Campagnolo unter Franco Cribiori wieder als Profimannschaft an. Besonders sichtbar wurde das Team durch den Schweizer Sprinter und Bahnfahrer Urs Freuler, der für Atala 14 Giro-Etappen und 1984 die Punktewertung gewann.</p>
+          <p>Das macht dieses Sanremo nicht zu einem Teamrad. Die Verbindung ordnet es jedoch ein: Es stammt aus einer Zeit, in der Atala wieder in den Fernsehbildern vom Giro auftauchte und die italienische Fahrradindustrie sowohl das Feld als auch die Straßen außerhalb der Rennen unverkennbar prägte.</p>
+        </div>
+      </section>
+
+      <section class="atala-closing">
+        <p>Das Atala Sanremo braucht nicht das Fahrrad eines berühmten Meisters zu sein. Es ist ein schönes und erkennbares Stück italienischer Fahrradkultur, gebaut zum Fahren, zum Einstellen mit den Fingerspitzen und zum Anschauen.</p>
+        <a href={`${base}/de/fahrraeder/`}>← Zurück zu den Fahrrädern</a>
+      </section>
+    </main>
+
+    <SiteFooter lang="de" />
+  </body>
+</html>

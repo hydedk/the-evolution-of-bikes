@@ -1,0 +1,40 @@
+---
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const submissionUrl = import.meta.env.PUBLIC_STORY_SUBMISSION_URL ?? 'https://fmxiyfhncvhnwzwipnxu.supabase.co/functions/v1/submit-reader-story';
+---
+<!doctype html><html lang="de"><head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
+  <meta name="description" content="Erzähle deine eigene Geschichte über ein Fahrrad, einen Fahrer, eine Werkstatt oder ein besonderes Erlebnis." />
+  <title>Erzähl deine Geschichte · The Evolution of Bikes</title>
+  <link rel="canonical" href="https://teob.dk/de/deine-geschichte/" />
+  <link rel="alternate" hreflang="da" href="https://teob.dk/fortael-din-historie/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/share-your-story/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/deine-geschichte/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/fortael-din-historie/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" /><link rel="stylesheet" href={`${base}/styles/global.css`} />
+</head><body><SiteHeader lang="de" translations={{ da: '/fortael-din-historie/', en: '/en/share-your-story/' }} />
+<main data-german-support><article class="reader-story-page">
+  <header class="reader-story-hero"><p class="section-label">Geschichten unserer Leser</p><h1>Erzähl deine<br /><em>Geschichte</em></h1><p>Hast du eine Geschichte über ein Fahrrad, einen Fahrer, eine Werkstatt oder ein Erlebnis auf der Straße? Schicke uns, was du weißt. Es kann eine fertige Geschichte sein oder auch nur ein paar Stichpunkte.</p></header>
+  <div class="reader-story-layout">
+    <form class="reader-story-form" aria-describedby="form-status" data-submission-url={submissionUrl}>
+      <label class="form-honeypot" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+      <fieldset><legend>Die Geschichte</legend>
+        <label>Überschrift <span>erforderlich</span><input name="title" required maxlength="140" autocomplete="off" /></label>
+        <div class="form-pair"><label>Wo hat es stattgefunden? <span>erforderlich</span><input name="place" required maxlength="160" /></label><label>Jahr oder Zeitraum <small>optional</small><input name="period" maxlength="80" placeholder="Zum Beispiel um 1978" /></label></div>
+        <label>Deine Geschichte oder Stichpunkte <span>erforderlich</span><textarea name="story" required minlength="20" rows="12" placeholder="Schreibe alles auf, woran du dich erinnerst. Wir helfen dabei, die Geschichte zu recherchieren, zu ordnen und zu schreiben."></textarea></label>
+      </fieldset>
+      <fieldset><legend>Über dich</legend><div class="form-pair"><label>Name <span>erforderlich</span><input name="name" required autocomplete="name" /></label><label>E-Mail <span>erforderlich</span><input name="email" type="email" required autocomplete="email" /></label></div>
+        <label>Wie dürfen wir deinen Namen verwenden? <select name="credit" required><option value="">Bitte wählen</option><option value="name">Mein Name darf bei der Geschichte erscheinen</option><option value="anonymous">Ich möchte anonym bleiben</option><option value="ask">Bitte vorher mit mir vereinbaren</option></select></label>
+      </fieldset>
+      <fieldset><legend>Bilder</legend><p class="field-help">Du kannst bis zu acht Bilder im Format JPG, PNG oder WebP auswählen. Höchstens 10 MB pro Bild.</p><label class="file-field">Bilder auswählen<input id="story-images" name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple /></label><p id="file-summary" class="file-summary" aria-live="polite">Keine Bilder ausgewählt.</p><label>Angaben zu den Bildern <small>optional</small><textarea name="image_notes" rows="4" placeholder="Wer oder was ist zu sehen? Wann wurde das Foto aufgenommen und wer hat es fotografiert?"></textarea></label></fieldset>
+      <fieldset class="consents"><legend>Einwilligung und Datenschutz</legend><label><input name="rights_confirmed" value="yes" type="checkbox" required /> Ich besitze die Rechte an dem Material oder habe die Erlaubnis, es zu teilen.</label><label><input name="editorial_consent" value="yes" type="checkbox" required /> The Evolution of Bikes darf das Material recherchieren, bearbeiten und gegebenenfalls veröffentlichen. Eine Einsendung garantiert keine Veröffentlichung.</label><label><input name="privacy_consent" value="yes" type="checkbox" required /> Ich stimme zu, dass Name, E-Mail-Adresse, Text und Bilder wie in den Datenschutzhinweisen beschrieben verarbeitet werden. Die E-Mail-Adresse wird niemals veröffentlicht.</label></fieldset>
+      <p class="form-privacy-link"><span>So schützen wir deine Daten</span><a href={`${base}/de/datenschutz/`} hreflang="de">Datenschutz und deine Rechte <span aria-hidden="true">→</span></a></p>
+      <div id="form-status" class="form-notice" aria-live="polite">{submissionUrl ? <><strong>Bereit zum Einsenden.</strong> Das Material wird privat gespeichert und vor einer möglichen Veröffentlichung geprüft.</> : <><strong>Das Formular wird vorbereitet.</strong> Einsendungen sind erst möglich, wenn die private und sichere Speicherung angeschlossen und getestet ist.</>}</div><button type="submit" disabled={!submissionUrl}>Geschichte einsenden</button>
+    </form>
+    <aside class="reader-story-aside"><p class="section-label">Was passiert danach?</p><ol><li><strong>Wir lesen das Material</strong><span>Die Einsendung wird nicht öffentlich angezeigt.</span></li><li><strong>Wir recherchieren die Geschichte</strong><span>Namen, Jahreszahlen und technische Einzelheiten werden geprüft.</span></li><li><strong>Wir schreiben einen Entwurf</strong><span>Erinnerungen und unsichere Angaben werden deutlich gekennzeichnet.</span></li><li><strong>Der Eigentümer stimmt zu</strong><span>Die Geschichte wird erst nach gesonderter Zustimmung veröffentlicht.</span></li></ol><p>Wir können dich kontaktieren, wenn Angaben zur Geschichte oder zu den Bildern fehlen.</p></aside>
+  </div>
+</article></main><SiteFooter lang="de" /><script src={`${base}/scripts/reader-story-de.js`} defer></script></body></html>
+<style is:global>
+  [data-german-support] h1,[data-german-support] h2,[data-german-support] p,[data-german-support] label{hyphens:auto;overflow-wrap:anywhere}
+  [data-german-support] .form-pair>*{min-width:0}
+</style>

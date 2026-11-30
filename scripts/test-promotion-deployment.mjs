@@ -1,13 +1,12 @@
 import { strict as assert } from 'node:assert';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
+import { readFile } from 'node:fs/promises';
+import { withTemporaryDirectory } from './test-temp-directory.mjs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { copenhagenDate } from '../src/data/storyPromotion.mjs';
 
-const temporary = await mkdtemp(join(tmpdir(), 'teob-deployment-'));
 const script = new URL('./promotion-deployment.mjs', import.meta.url).href;
-try {
+await withTemporaryDirectory('teob-deployment-', async temporary => {
   for (const [name, body, required] of [
     ['already live', `return {ok:true,json:async()=>({date:'${copenhagenDate()}',sha:'test-commit'})}`, false],
     ['previous day', "return {ok:true,json:async()=>({date:'2000-01-01',sha:'test-commit'})}", true],
@@ -23,6 +22,4 @@ try {
     assert.equal(await readFile(output, 'utf8'), `required=${required}\n`, name);
   }
   console.log('Deployment checks passed: live, stale, new commit, missing marker, network failure, invalid JSON.');
-} finally {
-  await rm(temporary, { recursive: true, force: true });
-}
+});

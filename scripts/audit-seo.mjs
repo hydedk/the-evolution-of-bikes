@@ -55,19 +55,19 @@ for (const page of publicPages) {
   else {
     const graph = page.jsonLd['@graph'] || [page.jsonLd];
     const types = graph.flatMap((node) => Array.isArray(node['@type']) ? node['@type'] : [node['@type']]).filter(Boolean);
-    const expectedType = page.path === '/' || page.path === '/en/' ? 'WebSite'
-      : ['/om/', '/en/about/'].includes(page.path) ? 'AboutPage'
-      : /^\/(?:en\/bikes|cykler)\/[^/]+\/$/.test(page.path) ? 'ItemPage'
-      : /^\/(?:en\/components|komponenter)\/[^/]+\/$/.test(page.path) ? 'TechArticle'
-      : /^\/(?:en\/(?:stories|periods)|de\/geschichten|historier|perioder)\/[^/]+\/$/.test(page.path) ? 'Article'
-      : ['/historier/', '/perioder/', '/cykler/', '/komponenter/', '/en/stories/', '/en/periods/', '/en/bikes/', '/en/components/'].includes(page.path) ? 'CollectionPage'
+    const expectedType = ['/', '/en/', '/de/'].includes(page.path) ? 'WebSite'
+      : ['/om/', '/en/about/', '/de/ueber/'].includes(page.path) ? 'AboutPage'
+      : /^\/(?:en\/bikes|de\/fahrraeder|cykler)\/[^/]+\/$/.test(page.path) ? 'ItemPage'
+      : /^\/(?:en\/components|de\/komponenten|komponenter)\/[^/]+\/$/.test(page.path) ? 'TechArticle'
+      : /^\/(?:en\/(?:stories|periods)|de\/(?:geschichten|epochen)|historier|perioder)\/[^/]+\/$/.test(page.path) ? 'Article'
+      : page.path.startsWith('/de/themen/') || ['/historier/', '/perioder/', '/cykler/', '/komponenter/', '/en/stories/', '/en/periods/', '/en/bikes/', '/en/components/', '/de/fahrraeder/', '/de/epochen/', '/de/geschichten/', '/de/komponenten/'].includes(page.path) ? 'CollectionPage'
       : 'WebPage';
     if (!types.includes(expectedType)) errors.push(`${page.path}: forventede Schema.org-typen ${expectedType}, fandt ${types.join(', ')}`);
-    if (/^\/(?:en\/bikes|cykler)\/[^/]+\/$/.test(page.path)) {
+    if (/^\/(?:en\/bikes|de\/fahrraeder|cykler)\/[^/]+\/$/.test(page.path)) {
       const itemPage = graph.find((node) => node['@type'] === 'ItemPage');
       if (itemPage?.mainEntity?.['@type'] !== 'IndividualProduct') errors.push(`${page.path}: mangler IndividualProduct som hovedgenstand`);
     }
-    if (['/om/', '/en/about/'].includes(page.path)) {
+    if (['/om/', '/en/about/', '/de/ueber/'].includes(page.path)) {
       const aboutPage = graph.find((node) => node['@type'] === 'AboutPage');
       const canonical = `https://teob.dk${page.path}`;
       if (aboutPage?.breadcrumb?.['@id'] !== `${canonical}#breadcrumb`) errors.push(`${page.path}: AboutPage mangler reference til BreadcrumbList`);
@@ -75,7 +75,7 @@ for (const page of publicPages) {
       if (aboutPage?.about?.['@id'] !== 'https://teob.dk/#collection') errors.push(`${page.path}: AboutPage mangler reference til samlingen`);
       if (!graph.some((node) => node['@id'] === 'https://teob.dk/#henning-renita-yde' && node['@type'] === 'Person')) errors.push(`${page.path}: mangler Person-entitet for samlingens kurator`);
     }
-    if (page.path !== '/' && page.path !== '/en/' && !types.includes('BreadcrumbList')) errors.push(`${page.path}: mangler BreadcrumbList`);
+    if (!['/', '/en/', '/de/'].includes(page.path) && !types.includes('BreadcrumbList')) errors.push(`${page.path}: mangler BreadcrumbList`);
   }
   for (const image of page.images) {
     const label = image.src || 'billede uden src';

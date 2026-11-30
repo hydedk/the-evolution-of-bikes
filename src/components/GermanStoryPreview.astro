@@ -1,0 +1,7 @@
+---
+import ApprovedStory from './ApprovedStory.astro';
+import GermanStoryPage from './GermanStoryPage.astro';
+import { germanStoryTranslations } from '../data/germanStoryTranslations';
+const slug = Astro.url.pathname.split('/').filter(Boolean).at(-1);
+---
+{slug === 'soeren-lilholt-angrebslyst' ? <ApprovedStory {slug} language="de" localTranslation={germanStoryTranslations[slug]} /> : <GermanStoryPage />}

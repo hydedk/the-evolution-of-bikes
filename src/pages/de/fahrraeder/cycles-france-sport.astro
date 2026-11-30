@@ -1,0 +1,136 @@
+---
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const images = `${base}/images/bikes/cycles-france-sport`;
+const facts = [
+  ['Datierung', 'ca. 1916–1920'],
+  ['Marke', 'Cycles France-Sport'],
+  ['Herkunft', 'Toulouse, Frankreich'],
+  ['Material', 'Stahl'],
+  ['Gewicht', 'ca. 14 kg'],
+  ['Schaltung', 'Wendbares Hinterrad, 2 Ritzel'],
+  ['Zustand', 'Restauriert, Patina erhalten'],
+];
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Ein Cycles France-Sport-Rennrad von etwa 1919, entdeckt in einer Scheune nördlich von Toulouse, mit Namensschild und einem Flugblatt im Lenker." />
+    <meta property="og:image" content="https://teob.dk/images/bikes/cycles-france-sport/hero.webp" />
+    <title>Cycles France-Sport um 1919 · The Evolution of Bikes</title>
+    <link rel="alternate" hreflang="da" href="https://teob.dk/cykler/cycles-france-sport/" />
+    <link rel="alternate" hreflang="en" href="https://teob.dk/en/bikes/cycles-france-sport/" />
+    <link rel="alternate" hreflang="de" href="https://teob.dk/de/fahrraeder/cycles-france-sport/" />
+    <link rel="alternate" hreflang="x-default" href="https://teob.dk/cykler/cycles-france-sport/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  <link rel="stylesheet" href={`${base}/styles/german-collection.css`} /></head>
+  <body>
+    <SiteHeader lang="de" current="bikes" translations={{ da: '/cykler/cycles-france-sport/', en: '/en/bikes/cycles-france-sport/' }} />
+
+    <main data-german-collection>
+      <article class="bike-page">
+        <header class="bike-hero">
+          <div class="bike-kicker">
+            <a href={`${base}/de/fahrraeder/`}>← Die Sammlung</a>
+            <span>Frankreich · ca. 1919</span>
+          </div>
+          <h1>Cycles<br /><em>France-Sport</em></h1>
+          <p class="bike-lead">Das Fahrrad, das fast 100 Jahre hinten in einer Scheune nördlich von Toulouse wartete.</p>
+        </header>
+
+        <figure class="bike-hero-image">
+          <img src={`${images}/hero.webp`} alt="Das Cycles France-Sport-Rennrad im Fundzustand, vollständig und mit deutlicher Patina" />
+          <figcaption>Das Fahrrad vor der Restaurierung: staubig, vollständig und mit den Spuren seiner Geschichte im Metall.</figcaption>
+        </figure>
+
+        <section class="bike-intro">
+          <p class="section-label">Der Fund</p>
+          <div class="bike-prose bike-prose-large">
+            <p>2019 stand es ganz hinten in einer Scheune nördlich von Toulouse. Unter einer dicken Staubschicht, aber überraschend vollständig und in gutem Zustand.</p>
+            <p>Es ist ein altes Cycles France-Sport, das vorläufig auf etwa 1916–1920 datiert wird. Die Marke war mit René Bancal in Toulouse verbunden und bereits 1909 eingetragen.</p>
+          </div>
+        </section>
+
+        <dl class="bike-facts" aria-label="Angaben zum Fahrrad">
+          {facts.map(([label, value]) => (
+            <div><dt>{label}</dt><dd>{value}</dd></div>
+          ))}
+        </dl>
+
+        <section class="bike-story-split">
+          <div class="bike-prose">
+            <p class="section-label">Ein Name auf Messing</p>
+            <h2>Wer war Alfred?</h2>
+            <p>Um die Sattelstütze war ein kleines, selbst angefertigtes Messingblech mit einer handschriftlichen Beschriftung gelegt. Darauf lässt sich der Name <strong>Alfred</strong> lesen, zusammen mit einem Hinweis auf Alba bei Réalville im Département Tarn-et-Garonne.</p>
+            <p>Wer Alfred war, wissen wir noch nicht. Doch das Schild hinterlässt eine menschliche Spur: den Namen eines Menschen, der dieses Fahrrad wahrscheinlich einmal gefahren hat.</p>
+          </div>
+          <div class="detail-duo">
+            <figure class="detail-figure">
+              <img src={`${images}/owner-plate.webp`} alt="Das selbst angefertigte Messingschild um die Sattelstütze" loading="lazy" />
+              <figcaption>Das handschriftlich beschriftete Besitzerschild war noch am Fahrrad befestigt.</figcaption>
+            </figure>
+            <figure class="detail-figure detail-inset">
+              <img src={`${images}/owner-plate-detail.webp`} alt="Nahaufnahme der Schrift auf dem Messingschild mit dem Namen Alfred" loading="lazy" />
+            </figure>
+          </div>
+        </section>
+
+        <section class="artifact-band">
+          <figure>
+            <img src={`${images}/flyer.webp`} alt="Das abgenutzte französische Flugblatt, das im Lenker gefunden wurde" loading="lazy" />
+          </figure>
+          <div class="bike-prose">
+            <p class="section-label">Im Lenker verborgen</p>
+            <h2>Ein Flugblatt für ein Frühlingsfest</h2>
+            <p>Als das Fahrrad nach Dänemark kam und die Restaurierung begann, wartete noch eine Überraschung. Im Lenker lag dieses Flugblatt für ein französisches Frühlingsfest.</p>
+            <p>Auf dem Flugblatt steht <em lang="fr">dimanche 31 mars</em> – Sonntag, der 31. März. Nach dem Kalender passt vorläufig das Jahr 1957 am besten. Wenn das zutrifft, hatte das Fahrrad bereits etwa 40 Jahre hinter sich, als das Papier im Lenker verstaut wurde.</p>
+            <p class="uncertainty">Die Datierung ist vorläufig. Auf dem erhaltenen Teil des Flugblatts ist keine Jahreszahl überliefert.</p>
+          </div>
+        </section>
+
+        <section class="bike-story-split reverse">
+          <figure class="detail-figure badge-figure">
+            <img src={`${images}/badge.webp`} alt="Das originale emaillierte Steuerrohrschild von Cycles France-Sport" loading="lazy" />
+            <figcaption>Das originale Steuerrohrschild in den französischen Nationalfarben.</figcaption>
+          </figure>
+          <div class="bike-prose">
+            <p class="section-label">Die Technik</p>
+            <h2>Zwei Gänge – und eine Pause am Straßenrand</h2>
+            <p>Das Fahrrad hat keine moderne Gangschaltung. Das Hinterrad lässt sich wenden und hat auf jeder Seite ein Ritzel: eine längere Übersetzung für die Ebene und eine kürzere für Steigungen.</p>
+            <p>Zum Gangwechsel musste der Fahrer anhalten, das Hinterrad lösen, wenden und wieder einbauen. Das war einfach, robust und eine wichtige Weiterentwicklung gegenüber Fahrrädern mit nur einer festen Übersetzung.</p>
+          </div>
+        </section>
+
+        <section class="restoration-note">
+          <p class="section-label">Die Restaurierung</p>
+          <blockquote>Restauriert – aber nicht auf neu gemacht.</blockquote>
+          <p>Das Fahrrad wurde unter Erhalt der originalen Oberflächen instand gesetzt. Die Patina, die Gebrauchsspuren und sein altes Erscheinungsbild sind erhalten geblieben, weil sie ein wesentlicher Teil seiner Geschichte sind.</p>
+        </section>
+
+        <section class="period-note">
+          <span>Die Epoche</span>
+          <p>Als dieses Fahrrad gebaut wurde, gehörte der Belgier Philippe Thys zu den großen Namen des Radsports. Er gewann die Tour de France 1913, 1914 und erneut 1920. Dieses Cycles France-Sport war keines seiner Fahrräder, doch die Technik und die Bedingungen, unter denen die Fahrer unterwegs waren, gehörten derselben Epoche an.</p>
+        </section>
+
+        <nav class="bike-bottom-nav" aria-label="Navigation zwischen den Fahrrädern">
+          <a href={`${base}/de/fahrraeder/`}>← Alle Fahrräder</a>
+          <a href={`${base}/de/fahrraeder/wonder-saint-etienne/`}>Wonder Saint-Étienne →</a>
+        </nav>
+      </article>
+    </main>
+
+    <SiteFooter lang="de" />
+  </body>
+</html>
+
+<style>
+  .detail-duo { display: grid; gap: 24px; padding: 0; }
+  .detail-inset { position: static; justify-self: end; width: 50%; border: 0; }
+</style>

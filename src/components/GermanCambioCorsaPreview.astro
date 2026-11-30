@@ -1,0 +1,85 @@
+---
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const images = `${base}/images/components/campagnolo-cambio-corsa`;
+const path = '/de/komponenten/campagnolo-cambio-corsa/';
+const canonical = new URL(`${base}${path}`, Astro.site).toString();
+const title = 'Campagnolo Cambio Corsa – Schalten mit Mut und Balance';
+const description = 'Campagnolo Cambio Corsa: das Schaltsystem, bei dem der Fahrer während der Fahrt sein Hinterrad löste und den Gang wechselte.';
+const steps = [
+  ['01', 'Achse lösen', 'Der obere Hebel öffnet den Schnellspanner an der Hinterradachse.'],
+  ['02', 'Kette versetzen', 'Die zweite Stange führt die Kette auf ein größeres oder kleineres Ritzel.'],
+  ['03', 'Rückwärts treten', 'Die Kette wechselt zwischen den Ritzeln, während das Fahrrad weiterrollt.'],
+  ['04', 'Positionieren und spannen', 'Die Zugkraft der Kette und die Bremse verschieben das Rad, bevor die Achse wieder geklemmt wird.'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
+    {import.meta.env.DEV && <meta name="robots" content="noindex,nofollow" />}
+    <title>{title} · The Evolution of Bikes</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="da" href="https://teob.dk/komponenter/campagnolo-cambio-corsa/" />
+    <link rel="alternate" hreflang="en" href="https://teob.dk/en/components/campagnolo-cambio-corsa/" />
+    <link rel="alternate" hreflang="de" href={canonical} />
+    <link rel="alternate" hreflang="x-default" href="https://teob.dk/komponenter/campagnolo-cambio-corsa/" />
+    <meta property="og:type" content="article" /><meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content="The Evolution of Bikes" />
+    <meta property="og:title" content={title} /><meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} /><meta property="og:image" content="https://teob.dk/images/components/campagnolo-cambio-corsa/two-levers.webp" />
+    <meta property="og:image:alt" content="Die beiden Campagnolo-Cambio-Corsa-Hebel an der Stella Veneta" />
+    <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} /><meta name="twitter:image" content="https://teob.dk/images/components/campagnolo-cambio-corsa/two-levers.webp" />
+    <meta name="twitter:image:alt" content="Die beiden Campagnolo-Cambio-Corsa-Hebel an der Stella Veneta" />
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description, inLanguage: 'de-DE', mainEntityOfPage: canonical, image: 'https://teob.dk/images/components/campagnolo-cambio-corsa/two-levers.webp' })} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+  </head>
+  <body>
+    <SiteHeader lang="de" translations={{ da: '/komponenter/campagnolo-cambio-corsa/', en: '/en/components/campagnolo-cambio-corsa/' }} />
+    <main data-german-component><article class="cambio-page">
+      <header class="cambio-hero"><p class="section-label">Campagnolo · Italien · 1946</p><h1>Cambio Corsa</h1><p>Die Schaltung, die Mut und Balance verlangte — und bei der der Fahrer sein eigenes Hinterrad löste, während das Fahrrad in Bewegung war.</p></header>
+
+      <figure class="cambio-main-image"><img src={`${images}/two-levers.webp`} alt="Die beiden langen Campagnolo-Cambio-Corsa-Hebel an der rechten Hinterbaustrebe der Stella Veneta" /><figcaption><em>Due leve</em> — die beiden Hebel an der Stella Veneta aus der Sammlung zeigen, warum sich das System nicht ohne Übung bedienen ließ.</figcaption></figure>
+
+      <section class="cambio-opening"><p class="section-label">Ein mechanischer Zwischenschritt</p><p>In den Jahren nach dem Zweiten Weltkrieg erlebte das Rennrad eine technische Revolution. Mit Cambio Corsa konnte der Fahrer schalten, ohne abzusteigen — doch die Bedienung erscheint heute beinahe unvorstellbar riskant.</p></section>
+
+      <section class="cambio-story"><aside><strong>due leve</strong><span>Italienisch für<br />„zwei Hebel“</span></aside><div>
+        <p>Campagnolo brachte das System 1946 auf den Markt. Es war weder ein modernes Schaltwerk noch ein einfacher seilzugbetätigter Schalthebel. Cambio Corsa bewegte sowohl die Kette als auch das Hinterrad selbst.</p>
+        <p>Es gab kein federbelastetes Schaltwerk, das die Kette straff hielt. Die Hinterradachse saß in besonderen waagerechten, verzahnten Ausfallenden, sodass sich das Rad vor- und zurückbewegen konnte. Wurde die Kette auf ein größeres oder kleineres Ritzel versetzt, änderte sich die benötigte Kettenlänge — und damit musste sich auch die Position des Rades ändern.</p>
+        <blockquote>All das geschah, während das Fahrrad in Bewegung war.</blockquote>
+      </div></section>
+
+      <section class="cambio-mechanism"><div><p class="section-label">So wurde geschaltet</p><h2>Rechte Hand nach hinten.<br />Hinterrad gelöst.</h2></div><div class="cambio-steps">{steps.map(([number,title,text]) => <div><span>{number}</span><h3>{title}</h3><p>{text}</p></div>)}</div></section>
+
+      <section class="cambio-risk"><div><p class="section-label">Mut und Balance</p><h2>Ein schlechter Gangwechsel konnte mehr als Tempo kosten</h2></div><div><p>Der Fahrer musste die rechte Hand vom Lenker nehmen, den Arm nach hinten strecken, sein eigenes Hinterrad lösen und rückwärts treten — oft auf einer unebenen Straße oder mitten im Feld. Wurde die Achse nicht richtig geklemmt, konnte sich das Rad verschieben oder schief im Rahmen stehen.</p><p>Deshalb wird die Konstruktion heute oft als „Selbstmordschaltung“ bezeichnet. Das war damals wohl kaum der übliche Name des Systems. Für Profifahrer war es ein fortschrittliches Wettkampfwerkzeug, das einen echten Vorteil bot, wenn sie die Technik beherrschten.</p><p>Erfahrene Fahrer lernten, das Rad mit der Zugkraft der Kette nach vorn zu ziehen und es mit der Bremse wieder nach hinten zu führen. Die Bewegungen mussten in der richtigen Reihenfolge erfolgen; sonst drohten eine lose Kette, ein schief stehendes Rad oder Tempoverlust.</p></div></section>
+
+      <figure class="cambio-race"><img src={`${images}/race.webp`} alt="Historischer Radrennfahrer, der zu den Schalthebeln am Hinterrad greift" loading="lazy" /><figcaption>Das erforderte Balance: Der Fahrer musste bis zum Hinterrad greifen, während das Fahrrad rollte.</figcaption></figure>
+
+      <section class="cambio-era"><p class="section-label">Drei oder vier Ritzel</p><blockquote>Heute bescheiden.<br /><em>Damals</em> ein großer Schritt.</blockquote><div><p>Nur wenige Jahre zuvor mussten die Fahrer anhalten, das Rad lösen und die Kette mit den Händen umlegen oder das ganze Hinterrad wenden. Mit Cambio Corsa konnten sie während des Schaltens weiterfahren.</p><p>Gino Bartali und Fausto Coppi werden mit dieser Generation italienischer Schaltsysteme verbunden. Ihre Rivalität machte alles — von Ernährung und Training bis zu Rahmen, Reifen und Schaltungen — zum Gegenstand heftiger Debatten in Italien.</p></div></section>
+
+      <section class="cambio-coppi"><div><p class="section-label">Dem Mythos widersprechen</p><h2>Coppi, Bartali und die Tour</h2></div><div><p>Es stimmt nicht, dass Coppi und Bartali bei der Tour de France 1948 in den Pyrenäen ein Cambio-Corsa-Duell austrugen. Coppi nahm in diesem Jahr gar nicht teil. Bartali übernahm die Kapitänsrolle und gewann nach seinen berühmten Angriffen in den Alpen.</p><p>1949 reisten sie als gemeinsame Kapitäne unter Alfredo Binda nach Frankreich. Coppi gewann sowohl den Giro als auch die Tour, doch Quellen deuten darauf hin, dass er in dieser Zeit auch französische Simplex-Komponenten verwendete. Sein Tour-Sieg sollte deshalb nicht ohne Weiteres Cambio Corsa zugeschrieben werden.</p></div></section>
+
+      <section class="cambio-gallery"><figure><img src={`${images}/stella-veneta.webp`} alt="Rotes Stella-Veneta-Rennrad mit Campagnolo Cambio Corsa" loading="lazy" /><figcaption>Die Stella Veneta aus der Sammlung mit Cambio Corsa — eine greifbare Verbindung zur italienischen Fahrradtechnik der Nachkriegszeit.</figcaption></figure><figure><img src={`${images}/drawing.webp`} alt="Technische Patentzeichnung von Campagnolo Cambio Corsa" loading="lazy" /><figcaption>Die technische Zeichnung zeigt Hebel, Kettenführung, Nabe und verzahnte Ausfallenden als ein zusammenhängendes System.</figcaption></figure></section>
+
+      <section class="cambio-evolution"><div><p class="section-label">Der Weg danach</p><h2>Paris–Roubaix und Gran Sport</h2></div><div><p>1949 kam ein neues Modell mit nur einem Bedienhebel. Später wurde es als Paris–Roubaix-Schaltung bekannt, nachdem Coppi den Klassiker 1950 mit einem solchen System gewonnen hatte. Die Hinterradachse musste weiterhin gelöst werden, und der Fahrer musste weiterhin rückwärts treten, doch die Bedienung war einfacher.</p><p>Die eigentliche Lösung brachte Campagnolo Gran Sport. Hier blieb das Rad fest eingespannt, während ein federbelastetes Schaltwerk die Kette versetzte und automatisch gespannt hielt. Anfang der 1950er-Jahre machte Gran Sport die alten Stangensysteme rasch überflüssig.</p></div></section>
+
+      <section class="cambio-closing"><blockquote>Nicht bloß eine „Selbstmordschaltung“ —<br />sondern ein mutiger Zwischenschritt auf dem Weg zum <em>modernen Rennrad.</em></blockquote></section>
+      <nav class="era-bottom-nav" aria-label="Weiterführende Navigation"><a href={`${base}/de/komponenten/`} hreflang="de">← Alle Komponenten</a><a href={`${base}/de/komponenten/shimano-600-ex-arabesque/`} hreflang="de">Shimano 600 EX Arabesque →</a></nav>
+    </article></main>
+    <SiteFooter lang="de" />
+  </body>
+</html>
+<style is:global>
+  [data-german-component] h1,[data-german-component] h2,[data-german-component] h3{overflow-wrap:anywhere;hyphens:auto}
+  [data-german-component] p,[data-german-component] figcaption,[data-german-component] blockquote{overflow-wrap:break-word;hyphens:auto}
+  @media(max-width:600px){
+    [data-german-component] .cambio-steps{grid-template-columns:1fr}
+    [data-german-component] .cambio-steps>div{min-height:0;border-right:1px solid rgba(241,238,228,.22)}
+    [data-german-component] .cambio-steps h3{margin-top:1.5rem;overflow-wrap:normal}
+  }
+</style>

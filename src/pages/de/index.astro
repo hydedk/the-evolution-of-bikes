@@ -1,0 +1,172 @@
+---
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import { stories } from '../../data/stories';
+import { germanBikes as bikes } from '../../data/germanBikes';
+import { germanHomeStory } from '../../data/germanHomeStories';
+import { germanStoryLink } from '../../data/germanStoryLinks';
+import promotionPlan from '../../data/storyPromotions.json';
+import { promotionIsDue } from '../../data/storyPromotion.mjs';
+import { Image } from 'astro:assets';
+
+const willard = promotionPlan.entries.find(entry => entry.id === 'hist-000540');
+const showGermanPeriod = import.meta.env.DEV || (willard && promotionIsDue(willard, promotionPlan));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const toCard = (story) => ({
+  ...germanHomeStory(story),
+  imageUrl: typeof story.image === 'string' ? `${base}/${story.image}` : story.image.src,
+  destination: germanStoryLink(story.slug),
+});
+
+const leadStory = toCard(stories[0]);
+const latestStories = stories.slice(1, 4).map(toCard);
+const startHereSlugs = [
+  'snyd-soem-tour-de-france-1904',
+  'peppino-drali-bianchi-ved-filebaenken',
+  'soigneuren-og-maden-i-1970erne',
+];
+const startHere = startHereSlugs.map((slug) => stories.find((story) => story.slug === slug)).filter(Boolean).map(toCard);
+const rotatingBikes = bikes.filter((bike) => !bike.status);
+const featuredBike = rotatingBikes[0] ?? bikes[0];
+
+const themes = [
+  ['Rennen und große Momente', 'Dramatische Momente auf der Straße, auf der Bahn und an der Ziellinie.', 'loeb-og-store-oejeblikke'],
+  ['Die Fahrer der Epoche', 'Meister, Helfer und Menschen, die in den Ergebnislisten fast in Vergessenheit gerieten.', 'ryttere'],
+  ['Fahrräder und technische Neuerungen', 'Schaltungen, Rahmen und Lösungen, die das Radfahren veränderten.', 'teknik'],
+  ['Ernährung, Training und Wissenschaft', 'Von Steak und Cognac bis zu Laboren, Sportgetränken und Pulsmessern.', 'kost-traening-og-videnskab'],
+  ['Fahrradkultur', 'Vereine, Publikum, Mode und der Platz des Fahrrads im Alltag.', 'cykelkultur'],
+  ['Gesellschaft und Zeitgeist', 'Krieg, Medien, Sponsoren und die Veränderungen, die der Radsport mit sich brachte.', 'samfund-og-tidsaand'],
+  ['Die Menschen im Hintergrund', 'Mechaniker, Soigneure, Veranstalter und andere abseits des Podiums.', 'menneskene-bag'],
+];
+
+const periods = [
+  ['Vor 1900', 'Die ersten Rennen', '1800-1899'], ['1900', 'Die Pioniere', '1900-1920'],
+  ['1920', 'Stahl und Staub', '1920-1930'], ['1930', 'Schaltungen und Volksfest', '1930-1939'],
+  ['1940', 'Krieg und Neubeginn', '1940-1949'], ['1950', 'Helden und Mannschaften', '1950-1959'],
+  ['1960', 'Tempo und Wandel', '1960-1969'], ['1970', 'Tradition im Umbruch', '1970-1979'],
+  ['1980', 'Daten und Aerodynamik', '1980-1989'], ['1990', 'Neue Werkstoffe', '1990-1999'],
+  ['2000', 'Carbon und Krisen', '2000-2009'], ['2010', 'Das digitale Fahrrad', '2010-2019'],
+];
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Eine persönliche Sammlung historischer Rennräder und Geschichten über Fahrer, Rennen, Werkstätten und die technische Entwicklung des Fahrrads." />
+    <link rel="canonical" href="https://teob.dk/de/" />
+    <link rel="alternate" hreflang="da" href="https://teob.dk/" />
+    <link rel="alternate" hreflang="en" href="https://teob.dk/en/" />
+    <link rel="alternate" hreflang="de" href="https://teob.dk/de/" />
+    <link rel="alternate" hreflang="x-default" href="https://teob.dk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content="The Evolution of Bikes" />
+    <meta property="og:title" content="Radsportgeschichte hat viele Spuren | The Evolution of Bikes" />
+    <meta property="og:description" content="Historische Rennräder und Geschichten über die Fahrer, Rennen, Werkstätten und mechanischen Entscheidungen, die das Fahrrad veränderten." />
+    <meta property="og:url" content="https://teob.dk/de/" />
+    <meta property="og:image" content="https://teob.dk/og.png" />
+    <meta property="og:image:alt" content="The Evolution of Bikes – Radsportgeschichten und historische Rennräder" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Radsportgeschichte hat viele Spuren | The Evolution of Bikes" />
+    <meta name="twitter:description" content="Historische Rennräder und Geschichten über die Fahrer, Rennen, Werkstätten und mechanischen Entscheidungen, die das Fahrrad veränderten." />
+    <meta name="twitter:image" content="https://teob.dk/og.png" />
+    <title>Radsportgeschichte hat viele Spuren | The Evolution of Bikes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href={`${base}/styles/global.css`} />
+    <link rel="stylesheet" href={`${base}/styles/german-home.css`} />
+  </head>
+  <body class="editorial-home-draft">
+    <SiteHeader lang="de" translations={{ da: `/`, en: `/en/` }} />
+
+    <main data-german-home>
+      <section class="draft-lead" aria-labelledby="draft-lead-title">
+        <div class="draft-lead-intro">
+          <p class="eyebrow">Komm wegen der Fahrräder. Bleib wegen der Geschichten.</p>
+          <h1 id="draft-lead-title">Die Radsport&shy;geschichte<br /><em>hat viele Spuren.</em></h1>
+          <p>Hier trifft eine persönliche Sammlung historischer Rennräder auf die Geschichten der Fahrer, Rennen und Werkstätten, die sie geprägt haben. Wir folgen den Spuren von den ersten staubigen Landstraßen bis zu Carbon, Elektronik und modernem Training.</p>
+          <p>Geh Jahrzehnt für Jahrzehnt durch die Geschichte, folge sieben Themen durch die Zeit – oder sieh dir ein Fahrrad und die kleinen mechanischen Entscheidungen genauer an, die es im Lauf der Jahre verändert haben.</p>
+          <a href={`${base}/de/geschichten/`}>Alle Geschichten entdecken →</a>
+        </div>
+        <a class="draft-lead-story" href={leadStory.destination.href} hreflang={leadStory.destination.language}>
+          {typeof leadStory.image === 'string'
+            ? <img src={leadStory.imageUrl} alt={leadStory.title} fetchpriority="high" />
+            : <Image src={leadStory.image} alt={leadStory.title} widths={[720, 1080, 1440]} sizes="(max-width: 900px) 100vw, 60vw" loading="eager" fetchpriority="high" />}
+          <span class="draft-lead-overlay" aria-hidden="true"></span>
+          <span class="draft-lead-story-copy"><small>Die heutige Hauptgeschichte · {leadStory.year}</small><strong>{leadStory.title}</strong><p>{leadStory.text}</p><i>{leadStory.destination.language === 'de' ? 'Geschichte lesen →' : 'Geschichte auf Dänisch lesen →'}</i></span>
+        </a>
+      </section>
+
+      <section class="draft-latest" aria-labelledby="draft-latest-title">
+        <header><div><p class="section-label">Neu aus dem Archiv</p><h2 id="draft-latest-title">Drei neue Geschichten</h2></div><p>Wir veröffentlichen regelmäßig neue Geschichten. Hier sind die weiteren Wege, die heute ins Archiv führen.</p></header>
+        <div class="draft-story-row">
+          {latestStories.map((story, index) => (
+            <a class="draft-story-card" href={story.destination.href} hreflang={story.destination.language}><span class="draft-card-index">0{index + 1}</span><span class="draft-story-card-image">{typeof story.image === 'string' ? <img src={story.imageUrl} alt={story.title} loading="lazy" /> : <Image src={story.image} alt={story.title} widths={[420, 720]} sizes="(max-width: 900px) 100vw, 33vw" loading="lazy" />}</span><small>{story.year}</small><h3>{story.title}</h3><p>{story.text}</p><i>{story.destination.language === 'de' ? 'Geschichte lesen →' : 'Geschichte auf Dänisch lesen →'}</i></a>
+          ))}
+        </div>
+      </section>
+
+      <aside class="draft-manifesto" aria-label="Über die Sammlung">
+        <span aria-hidden="true">“</span>
+        <blockquote>Interessant ist nicht nur, wie alt ein Fahrrad ist – sondern welche Wege es zurückgelegt hat, woher es kommt und wer darauf gefahren ist!</blockquote>
+      </aside>
+
+      <section class="draft-start" aria-labelledby="draft-start-title">
+        <header><div><p class="section-label">Neu hier?</p><h2 id="draft-start-title">Beginne mit drei Geschichten</h2></div><p>Drei verschiedene Seiten der Radsportgeschichte: das Rennen, der Mensch und das mechanische Detail.</p></header>
+        <div>
+          {startHere.map((story) => (
+            <a href={story.destination.href} hreflang={story.destination.language}><img src={story.imageUrl} alt="" loading="lazy" /><span><small>{story.year}</small><h3>{story.title}</h3><p>{story.text}</p><i>{story.destination.language === 'de' ? 'Hier beginnen →' : 'Hier beginnen (auf Dänisch) →'}</i></span></a>
+          ))}
+        </div>
+      </section>
+
+      <section class="draft-periods" aria-labelledby="draft-periods-title">
+        <header><div><p class="section-label">Der große Zusammenhang</p><h2 id="draft-periods-title">Eine Reise durch die Zeit</h2></div><p>Die Epochen bringen die Rennen, Fahrräder und die Kultur zusammen, aus denen die Geschichten entstanden sind.</p></header>
+        <div>{periods.map(([year, label, slug]) => {
+          const danish = slug === '1800-1899' && !showGermanPeriod;
+          return <a href={`${base}/${danish ? 'perioder' : 'de/epochen'}/${slug}/`}><strong>{year}</strong><span>{label}</span>{danish && <small>Epoche auf Dänisch lesen</small>}</a>;
+        })}</div>
+      </section>
+
+      <section class="draft-themes" aria-labelledby="draft-themes-title">
+        <header><div><p class="section-label">Einer Spur folgen</p><h2 id="draft-themes-title">Sieben Themen durch die Radsport&shy;geschichte</h2></div><p>Sieh, wie sich dieselbe Frage von Jahrzehnt zu Jahrzehnt verändert – von der Ernährung im Peloton bis zur Technik unter dem Fahrer.</p></header>
+        <div class="draft-theme-grid">
+          {themes.map(([title, text, key], index) => (
+            <a href={`${base}/de/themen/${key}/`} hreflang="de"><small>{String(index + 1).padStart(2, '0')}</small><h3>{title}</h3><p>{text}</p><i>Thema entdecken →</i></a>
+          ))}
+        </div>
+      </section>
+
+      <section class="draft-bike">
+        <div class="draft-bike-image"><img id="draft-rotating-bike-image" src={`${base}/${featuredBike.image}`} alt={featuredBike.title} loading="lazy" /></div>
+        <div class="draft-bike-copy"><p class="section-label">Aus der Sammlung</p><p id="draft-rotating-bike-meta" class="draft-bike-meta">{featuredBike.year} · {featuredBike.place}</p><h2 id="draft-rotating-bike-title">{featuredBike.title}</h2><p id="draft-rotating-bike-text">{featuredBike.text}</p><a id="draft-rotating-bike-link" href={`${base}/de/fahrraeder/${featuredBike.slug}/`}>Das Fahrrad und seine Geschichte ansehen →</a><a class="draft-quiet-link" href={`${base}/de/fahrraeder/`}>Die ganze Sammlung ansehen</a></div>
+      </section>
+
+      <section class="draft-return">
+        <p class="section-label">Es gibt immer eine neue Spur</p><h2>Eine Geschichte führt zur nächsten.</h2><p>Kehre ins Archiv zurück, wähle eine Epoche – oder beginne mit einem Fahrrad aus der Sammlung.</p><div><a href={`${base}/de/geschichten/`}>Alle Geschichten →</a><a href={`${base}/de/epochen/`}>Alle Epochen →</a></div>
+      </section>
+    </main>
+
+    <SiteFooter lang="de" />
+    <script is:inline define:vars={{ rotatingBikes, base }}>
+      const threeDays = 3 * 24 * 60 * 60 * 1000;
+      const bike = rotatingBikes[Math.floor(Date.now() / threeDays) % rotatingBikes.length];
+      const image = document.querySelector('#draft-rotating-bike-image');
+      const meta = document.querySelector('#draft-rotating-bike-meta');
+      const title = document.querySelector('#draft-rotating-bike-title');
+      const text = document.querySelector('#draft-rotating-bike-text');
+      const link = document.querySelector('#draft-rotating-bike-link');
+      if (bike && image && meta && title && text && link) {
+        image.src = `${base}/${bike.image}`;
+        image.alt = bike.title;
+        meta.textContent = `${bike.year} · ${bike.place}`;
+        title.textContent = bike.title;
+        text.textContent = bike.text;
+        link.href = `${base}/de/fahrraeder/${bike.slug}/`;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+---
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import GermanComponentHead from './GermanComponentHead.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const images = `${base}/images/components/campagnolo-valentino`;
+const facts = [
+  ['Erstes Valentino-Modell', 'Valentino Super · Katalog 15 (1967)'],
+  ['Valentino Extra', '1968 vorgestellt'],
+  ['Hersteller', 'Campagnolo · Vicenza, Italien'],
+  ['Typ', 'Friktionsschaltung'],
+  ['Schaltwerk', 'Modell 2170'],
+  ['Umwerfer', 'Modell 2050'],
+];
+---
+<!doctype html>
+<html lang="de">
+  <head><GermanComponentHead slug="campagnolo-valentino" title="Campagnolo Valentino – Schaltung für Sporträder" description="Campagnolo Valentino: die günstigere Schaltungsserie, die den Namen Campagnolo ab Ende der 1960er-Jahre auf gewöhnliche Sporträder brachte." image="/images/components/campagnolo-valentino/bagskifter.jpg" imageAlt="Campagnolo-Valentino-Extra-Schaltwerk an einem grünen Rennrad" /></head>
+  <body>
+    <SiteHeader lang="de" translations={{ da: '/komponenter/campagnolo-valentino/', en: '/en/components/campagnolo-valentino/' }} />
+    <main data-german-component><article class="component-page">
+      <header class="component-hero"><div><p class="section-label">Komponentenarchiv · 1967–1980er-Jahre</p><h1>Campagnolo<br /><em>Valentino</em></h1></div><p>Als Campagnolo für mehr als die Elite baute.</p></header>
+
+      <figure class="component-hero-image component-photo"><img src={`${images}/bagskifter.jpg`} alt="Campagnolo-Valentino-Extra-Schaltwerk an einem grünen Rennrad" /><figcaption>Das Valentino-Extra-Schaltwerk an einem Fahrrad aus der Sammlung. Der Name ist direkt in die vordere Platte geprägt. Foto: The Evolution of Bikes.</figcaption></figure>
+
+      <section class="component-opening"><p class="section-label">Ein anderes Campagnolo</p><div><p>Valentino war nicht Record in billiger Verkleidung. Es war Campagnolos Versuch, die Sporträder zu erreichen, bei denen Preis, Einfachheit und ein bekannter Name mehr zählten als das Ansehen im Profiradsport.</p></div></section>
+
+      <section class="component-facts" aria-label="Angaben zu Campagnolo Valentino">{facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</section>
+
+      <section class="component-narrative">
+        <aside><span>Vicenza</span><strong>1967</strong><i></i><span>Günstigerer Preis</span></aside>
+        <div class="component-copy">
+          <p class="dropcap">Campagnolo stand in den 1960er-Jahren für nahezu das Feinste, womit sich ein europäisches Rennrad ausstatten ließ. Record-Komponenten fanden sich an Profirädern und teuren Maschinen für ehrgeizige Amateure. Unterhalb dieses Marktes gab es jedoch weit mehr Alltagsräder und preiswerte Sporträder.</p>
+          <p>Im Katalog 15 von 1967 erschien <em>Valentino Super</em>. Im folgenden Jahr wurde <em>Valentino Extra</em> als günstiges Schaltwerk vorgestellt. Das Modell blieb durch die 1970er-Jahre und bis in die 1980er-Jahre in Campagnolos Katalogen.</p>
+
+          <blockquote>Das geflügelte Logo erreichte die günstigeren Preisklassen im Fahrradladen.</blockquote>
+
+          <h2>Günstiger — aber nicht bloß Blech</h2>
+          <p>Valentino wird oft als Schaltwerk aus gestanztem Stahl beschrieben. Das ist zu einfach. Beim abgebildeten Valentino Extra besteht die Konstruktion aus geformten Metallteilen, Gussteilen und einem Blechkäfig um die Schaltröllchen. Es war deutlich weniger ausgereift als Nuovo Record, bestand aber nicht einfach aus ein paar zusammengesetzten dünnen Blechplatten.</p>
+          <p>Der Unterschied war beim Fahren zu spüren. Geschaltet wurde mit Friktion, und der Fahrer musste den Hebel selbst in die Position bringen, in der die Kette sauber lief. Mehr Spiel und geringere Steifigkeit machten präzise Gangwechsel mit Valentino schwieriger als mit Campagnolos teureren Modellen. Es konnte funktionieren, verlangte aber eine sorgfältige Einstellung.</p>
+
+          <h2>Der Umwerfer aus einer älteren Welt</h2>
+          <p>Der Umwerfer, Modell 2050, wirkt fast eigenwilliger als das Schaltwerk. Der Schaltzug betätigt einen außen liegenden Hebel, der den Mechanismus seitlich verschiebt. Die Konstruktion hat ihre Wurzeln in Campagnolos frühen Umwerfern und wirkt gröber als die kompakten Parallelogramme, die später zum Standard wurden.</p>
+          <p>Auf dem Foto ist der Valentino-Umwerfer mit einer Kurbelgarnitur eines anderen Herstellers kombiniert. Das zeigt etwas Typisches für viele Fahrräder dieser Klasse: Valentino war häufig Teil einer gemischten Ausstattung und nicht unbedingt einer vollständigen, einheitlichen Gruppe.</p>
+        </div>
+      </section>
+
+      <section class="catalog-spread component-photo-pair">
+        <figure><img src={`${images}/frontskifter.jpg`} alt="Campagnolo-Valentino-Umwerfer mit außen liegendem Betätigungshebel" loading="lazy" /><figcaption>Der Umwerfer zeigt den langen außen liegenden Hebel und Campagnolos eingraviertes Logo. Die Kurbelgarnitur ist kein Valentino-Teil. Foto: The Evolution of Bikes.</figcaption></figure>
+        <figure><img src={`${images}/bagskifter.jpg`} alt="Detail des Campagnolo-Valentino-Extra-Schaltwerks, des Schraubkranzes und des Schaltzugs" loading="lazy" /><figcaption>Die offene Bauweise des Schaltwerks, die Rückstellfeder und der Schaltkäfig sind am Exemplar aus der Sammlung deutlich zu erkennen. Foto: The Evolution of Bikes.</figcaption></figure>
+      </section>
+
+      <section class="friction-section"><div><p class="section-label">„Der Böse und der Hässliche“?</p><h2>Ein späteres Urteil — kein zeitgenössischer Name</h2></div><div><p>Sammler und Mechaniker haben Valentino mit harten Worten bedacht; gelegentlich wird es als „the bad and the ugly“ bezeichnet. Es gibt keinen Beleg dafür, dies als gängigen Spitznamen aus den 1960er- oder 1970er-Jahren zu behandeln. Es ist eher eine spätere, zugespitzte Bewertung des Unterschieds zwischen Valentino und Campagnolos teureren Modellen.</p><p>Auch dieser Vergleich ist nicht ganz gerecht. Valentino sollte Record weder bei Gewicht und Verarbeitung noch bei der Präzision schlagen. Es sollte einem günstigeren Fahrrad eine Campagnolo-Schaltung geben, die sich mit gewöhnlicher mechanischer Wartung in Betrieb halten ließ.</p></div></section>
+
+      <section class="component-closing"><p class="section-label">Was das Bauteil erzählt</p><blockquote>Valentino ist gerade deshalb interessant, weil es nicht Campagnolos Bestes war.</blockquote><p>Es zeigt eine Marke, die von der Spitze des Rennfeldes auf einen größeren Markt vorstoßen wollte. Das Ergebnis war kein neues Record, sondern eine einfache, unverkennbare Schaltungsserie, die jahrzehntelang an gewöhnlichen europäischen Sporträdern saß. Deshalb gehört sie zur Geschichte.</p></section>
+
+      <nav class="era-bottom-nav" aria-label="Weiterführende Navigation"><a href={`${base}/de/komponenten/`} hreflang="de">← Alle Komponenten</a><a href={`${base}/de/epochen/1970-1979/`} hreflang="de">Über die Epoche 1970–1979 lesen →</a></nav>
+    </article></main>
+    <SiteFooter lang="de" />
+  </body>
+</html>

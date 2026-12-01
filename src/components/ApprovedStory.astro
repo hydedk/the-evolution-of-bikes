@@ -30,6 +30,7 @@ const copy = german && 'de' in story ? story.de : language === 'en' && 'en' in s
 const shareImage = 'shareImage' in story ? story.shareImage : story.image;
 const timedPreview = import.meta.env.DEV && 'de' in story;
 const imageAlt = german && 'altDe' in story.hero ? story.hero.altDe : language === 'en' ? story.hero.altEn : story.hero.altDa;
+const shareAlt = 'shareAlt' in story ? story.shareAlt[language] : imageAlt;
 const imageCredit = german && 'captionDe' in story.hero ? story.hero.captionDe : language === 'en' ? story.hero.captionEn : story.hero.captionDa;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const daPath = `/historier/${slug}/`;
@@ -43,10 +44,11 @@ const periodDestination = german ? germanPageLink(`/perioder/${story.period}/`) 
 const periodPath = periodDestination?.href ?? `${base}/${language === 'da' ? 'perioder' : 'en/periods'}/${story.period}/`;
 const localizedYear = willardReady && 'year' in copy ? copy.year : language === 'en' ? story.year.replaceAll('’erne','s') : story.year;
 const preferred = {"eileen-gray-kvindernes-startplads":"alfonsina-strada-giro-1924","rammebyggeren-bag-sponsorens-navn":"faliero-masi-vigorelli","styr-frempind-foer-1950":"bremsekabler-foer-1950","banecyklen-fast-gear-uden-bremser":"haandslyng-kabiner-144-timer-forum","coppi-verdensmester-lugano-1953":"coppi-koblet-lugano-1951","sarah-maddock-cyklede-i-nederdel":"annie-londonderry-verden-rundt","styrtape-foer-1950":"styr-frempind-foer-1950","klamer-lykke-kay-werners-makkere":"par-nummer-syv","guimard-tre-tour-kaptajner":"hinault-sallanches-1980","montreal-vm-1974-merckx":"maertens-montreal-1974","hans-henrik-oersted-forfoelgelse":"par-nummer-syv","vm-ronse-1988":"maertens-saronni-moser-vm-1981","soeren-lilholt-angrebslyst":"lemond-fignon-otte-sekunder-1989","hjelm-regler-sikkerhed":"wattmaaleren-flyttede-laboratoriet-ud-paa-vejen","muffer-lugs-staalramme":"forgaffelbygning-foer-1950","kaj-allan-olsen-fritz-ravn-makkerskab":"christian-christensen-tour-de-france-1913","rolf-soerensen-klassikernes-dansker":"boonen-paris-roubaix-2009","bausager-marcussen-to-veje-i-professionel-cykling":"maertens-saronni-moser-vm-1981","lakeringen-foer-pulverlakken":"forgaffelbygning-foer-1950","eluf-dalgaard-bane-og-landevej":"fredsloebet-1948","carl-hellemann-vm-ordrup-1903":"orla-nord-dansk-banepioner","mavic-zap-mektronic-elektroniske-gear":"mavic-neutral-service","hinault-sallanches-1980":"maertens-saronni-moser-vm-1981","alfonsina-strada-giro-1924":"eugene-christophe-smedjen-1913","pino-cerami-sene-sejre":"jacques-moujica-1949-1950","sadelpindens-diameter-staalrammer":"drillium-vaegtbesparelse","thorvald-ellegaard-fra-fangel-til-verdensbanerne":"banecykling-ellegaard-1912","wattmaaleren-flyttede-laboratoriet-ud-paa-vejen":"polar-pulsmaaler-traening","coppi-koblet-lugano-1951":"coppi-bartali-et-delt-italien","forgaffelbygning-foer-1950":"krankboksmuffen-foer-1950","kay-werner-sagde-nej-til-par-nummer-et":"par-nummer-syv","vito-di-tano-cykelcross":"keetie-van-oosten-hage","danguillaume-fredsloeb-1969":"fredsloebet-1948","stan-ockers-styrtet-i-antwerpen":"maertens-saronni-moser-vm-1981","orla-nord-dansk-banepioner":"banecykling-ellegaard-1912","gaffelender-foer-1950":"forgaffelbygning-foer-1950","zipp-motorsport-aerodynamik":"wattmaaleren-flyttede-laboratoriet-ud-paa-vejen"};
-const related = (german && localTranslation ? germanStories : !german ? (language === 'da' ? stories : englishStories) : []).find(s => s.slug === preferred[slug]);
+const preferredSlug = slug === 'balsamo-vos-vm-leuven-2021' ? 'arndt-schleicher-madrid-2005' : preferred[slug];
+const related = (german ? germanStories : language === 'da' ? stories : englishStories).find(s => s.slug === preferredSlug);
 const needsCompactTitle = copy.title.length > 31;
 const caption = (img) => german ? img.captionDe : language === 'da' ? img.captionDa : img.captionEn;
-const credit = (img) => (willardReady || localTranslation) && german && 'creditDe' in img ? img.creditDe : language === 'da' ? img.creditDa : img.creditEn;
+const credit = (img) => german && 'creditDe' in img ? img.creditDe : language === 'da' ? img.creditDa : img.creditEn;
 const alt = (img) => german ? img.altDe : language === 'da' ? img.altDa : img.altEn;
 const sourceLink = (href: string) => {
   const destination = german ? germanPageLink(href) : undefined;
@@ -75,18 +77,18 @@ const sourceLink = (href: string) => {
     <meta property="og:description" content={copy.description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL(shareImage.src, Astro.site).toString()} />
-    <meta property="og:image:alt" content={imageAlt} />
+    <meta property="og:image:alt" content={shareAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={copy.title} />
     <meta name="twitter:description" content={copy.description} />
     <meta name="twitter:image" content={new URL(shareImage.src, Astro.site).toString()} />
-    <meta name="twitter:image:alt" content={imageAlt} />
+    <meta name="twitter:image:alt" content={shareAlt} />
     <script type="application/ld+json" set:html={JSON.stringify({ '@context':'https://schema.org', '@type':'Article', headline:copy.title, description:copy.description, inLanguage:language, mainEntityOfPage:canonical, image:new URL(shareImage.src, Astro.site).toString() })} />
     <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet"/><link rel="stylesheet" href={`${base}/styles/global.css`}/>
   </head>
-  <body data-unpublished-story={(promotion && !promotionIsDue(promotion, promotionPlan)) || undefined}>
+  <body data-inline-story={('de' in story) || undefined} data-unpublished-story={(promotion && !promotionIsDue(promotion, promotionPlan)) || undefined}>
   <SiteHeader lang={language} current="stories" translations={translations} />
-  <main data-german-story={german && localTranslation ? true : undefined}>
+  <main data-german-story={german ? true : undefined}>
     <article>
       <header class:list={['hero', {
         'portrait-hero': true,

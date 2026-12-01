@@ -14,7 +14,9 @@ assert(!plan.entries.some(e=>e.slug==='alfonsina-strada-giro-1924'),'Existing ca
 for(const prefix of ['historier','en/stories']){const page=await readFile(new URL(`../src/pages/${prefix}/alfonsina-strada-giro-1924.astro`,import.meta.url),'utf8');assert(page.includes("copenhagenDate() >= '2026-11-05'"));assert(page.includes('<Previous/>'));}
 console.log('Approved story schedule: fourteen date boundaries, unapproved exclusion and canonical scheduled revision passed.');
 
-const timed = plan.entries.filter(entry => entry.publishAt);
+// Preserve the previous batch. Balsamo's separately approved date,
+// timestamp and three-language boundary are checked in test-scheduled-story-languages.
+const timed = plan.entries.filter(entry => entry.publishAt && entry.id !== 'hist-001139');
 assert.deepEqual(timed.map(({id,publishAt})=>[id,publishAt]), [
   ['hist-000273','2026-11-22T09:00:00+01:00'],
   ['hist-000134','2026-11-23T09:00:00+01:00'],

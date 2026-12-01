@@ -1,4 +1,5 @@
 ---
+import Period2020Card from '../../components/Period2020Card.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -56,6 +57,7 @@ const periods = [{
 <body><SiteHeader lang="da" translations={{ en: `/en/periods/` }} />
 <main><header class="archive-hero periods-archive-hero"><p class="section-label">Den store, sammenhængende historie</p><h1>Perioder</h1><p>Hvert kapitel giver kronologisk overblik over løb, veje, regler, teknik og kultur.</p></header>
 <section class="periods-archive">{periods.map((period) => <article class="period-overview"><a class="period-overview-main" href={period.href}><img src={period.image} alt={`Illustration fra perioden ${period.years}`} /><div><span>{period.years}</span><h2>{period.title}</h2><p>{period.text}</p><b>Læs perioden →</b></div></a></article>)}</section>
+<Period2020Card language="da" />
 <section class="period-search-intro"><p class="section-label">Følg et emne gennem tiden</p><h2>Se de syv temaer</h2><p>Temasiderne forbinder perioderne uden at gøre dette kronologiske overblik til endnu et stort arkiv.</p><a href={`${base}/tema/`}>Gå til temaer og søgning →</a></section>
 <section class="periods-coming"><p class="section-label">Arkivet vokser</p><blockquote>Flere perioder kommer til, efterhånden som cyklerne og historierne bliver dokumenteret.</blockquote></section></main>
 <SiteFooter lang="da" /></body></html>

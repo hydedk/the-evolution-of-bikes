@@ -5,7 +5,15 @@
   if (!(section instanceof HTMLElement) || !(form instanceof HTMLFormElement) || !(status instanceof HTMLElement)) return;
 
   const german = section.dataset.language === 'de';
-  const copy = german ? {
+  const english = section.dataset.language === 'en';
+  const copy = english ? {
+    titlePrefix: 'Comment on:', locale: 'en-GB', anonymous: 'Anonymous reader',
+    empty: 'There are no published comments on this story yet.',
+    loadError: 'The comments cannot be loaded right now.',
+    sending: 'Sending your contribution …', sendError: 'Your contribution could not be sent.',
+    received: 'Thank you. Your contribution has been received and will be reviewed before it may appear on the website.',
+    retry: 'Your contribution could not be sent. Please try again later.',
+  } : german ? {
     titlePrefix: 'Kommentar zu:', locale: 'de-DE', anonymous: 'Anonymer Leser',
     empty: 'Zu dieser Geschichte gibt es noch keine veröffentlichten Kommentare.',
     loadError: 'Die Kommentare können gerade nicht geladen werden.',
@@ -30,7 +38,7 @@
   const commentsEndpoint = section.dataset.commentsUrl;
   const anonKey = section.dataset.anonKey;
   const canonicalUrl = section.dataset.canonicalUrl || `${window.location.origin}${window.location.pathname}`;
-  if (place instanceof HTMLInputElement) place.value = (german ? canonicalUrl : window.location.href).slice(0, 160);
+  if (place instanceof HTMLInputElement) place.value = (german || english ? canonicalUrl : window.location.href).slice(0, 160);
 
   const loadComments = async () => {
     if (!(commentsStatus instanceof HTMLElement) || !(commentsList instanceof HTMLElement) || !commentsEndpoint) return;

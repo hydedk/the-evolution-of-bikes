@@ -1,4 +1,5 @@
 ---
+import Period2020Card from '../../../components/Period2020Card.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import SiteFooter from '../../../components/SiteFooter.astro';
 import promotionPlan from '../../../data/storyPromotions.json';
@@ -58,7 +59,7 @@ const periods = [{
 }];
 ---
 <!doctype html><html lang="de"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" />
-<meta name="description" content="Radrennen und Fahrradkultur Epoche für Epoche: eigenständige Kapitel über Rennen, Menschen, Technik und Kultur von den Anfängen bis 2019." />
+<meta name="description" content="Radrennen und Fahrradkultur Epoche für Epoche: eigenständige Kapitel über Rennen, Menschen, Technik und Kultur von den Anfängen bis in die 2020er-Jahre." />
 <meta property="og:image" content="https://teob.dk/images/periods/1900-1920/wild-west/track-racing.webp" />
 <title>Epochen · The Evolution of Bikes</title>
 <link rel="alternate" hreflang="da" href="https://teob.dk/perioder/" /><link rel="alternate" hreflang="en" href="https://teob.dk/en/periods/" /><link rel="alternate" hreflang="de" href="https://teob.dk/de/epochen/" /><link rel="alternate" hreflang="x-default" href="https://teob.dk/perioder/" />
@@ -66,6 +67,7 @@ const periods = [{
 <body><SiteHeader lang="de" current="periods" translations={{ da: '/perioder/', en: '/en/periods/' }} />
 <main data-german-periods><header class="archive-hero periods-archive-hero"><p class="section-label">Die große, zusammenhängende Geschichte</p><h1>Epochen</h1><p>Jedes Kapitel gibt einen chronologischen Überblick über Rennen, Straßen, Regeln, Technik und Kultur.</p></header>
 <section class="periods-archive">{periods.map(period => <article class="period-overview"><a class="period-overview-main" href={`${base}${period.href}`}><img src={`${base}/images/periods/${period.image}`} alt={period.alt} /><div><span>{period.years}</span><h2>{period.title}</h2><p>{period.text}</p><b>{period.danish ? 'Epoche auf Dänisch lesen →' : 'Epoche lesen →'}</b></div></a></article>)}</section>
+<Period2020Card language="de" />
 <section class="period-search-intro"><p class="section-label">Ein Thema durch die Zeit verfolgen</p><h2>Die sieben Themen entdecken</h2><p>Die Themenseiten verbinden die Epochen, ohne diesen chronologischen Überblick zu einem weiteren großen Archiv zu machen.</p><a href={`${base}/de/themen/`} hreflang="de">Zu Themen und Suche →</a></section>
 <section class="periods-coming"><p class="section-label">Das Archiv wächst</p><blockquote>Weitere Epochen kommen hinzu, wenn die Fahrräder und Geschichten dokumentiert werden.</blockquote></section></main>
 <SiteFooter lang="de" /></body></html>

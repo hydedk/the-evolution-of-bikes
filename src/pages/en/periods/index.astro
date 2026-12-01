@@ -1,4 +1,5 @@
 ---
+import Period2020Card from '../../../components/Period2020Card.astro';
 import EnglishHeader from '../../../components/EnglishHeader.astro';
 import EnglishFooter from '../../../components/EnglishFooter.astro';
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
@@ -21,5 +22,6 @@ const periodCards = definitions.map(([years,title,text,id,image]) => ({ years,ti
 <!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width"/><meta name="description" content="Cycle racing and cycling culture told period by period, with links to the stories from each era."/><title>Periods · The Evolution of Bikes</title><link rel="stylesheet" href={`${base}/styles/global.css`}/></head><body><EnglishHeader current="periods" danishPath="/perioder/"/><main>
 <header class="archive-hero periods-archive-hero"><p class="section-label">The larger, connected history</p><h1>Periods</h1><p>Each chapter gives a chronological view of racing, roads, rules, mechanics and culture.</p></header>
 <section class="periods-archive">{periodCards.map((period) => <article class="period-overview"><a class="period-overview-main" href={`${base}/en/periods/${period.id}/`}><img src={period.image} alt={`Illustration from ${period.years}`}/><div><span>{period.years}</span><h2>{period.title}</h2><p>{period.text}</p><b>Read the period →</b></div></a></article>)}</section>
+<Period2020Card language="en" />
 <section class="period-search-intro"><p class="section-label">Follow a subject through time</p><h2>Explore the seven themes</h2><p>The theme pages connect the periods without turning this chronological overview into another large archive.</p><a href={`${base}/en/themes/`}>Go to themes and search →</a></section>
 </main><EnglishFooter/></body></html>

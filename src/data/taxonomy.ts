@@ -32,11 +32,13 @@ export const periods = [
   ['1960-1969', '1960–1969', '1960–1969'], ['1970-1979', '1970–1979', '1970–1979'],
   ['1980-1989', '1980–1989', '1980–1989'], ['1990-1999', '1990–1999', '1990–1999'],
   ['2000-2009', '2000–2009', '2000–2009'], ['2010-2019', '2010–2019', '2010–2019'],
+  ['2020-2029', '2020–2029', '2020–2029'],
 ] as const;
 
 type Classification = { period: string; primary: ThemeId; secondary?: ThemeId[] };
 
 const storyClassifications: Record<string, Classification> = {
+  'balsamo-vos-vm-leuven-2021': { period: '2020-2029', primary: 'loeb-og-store-oejeblikke', secondary: ['menneskene-bag'] },
   'frances-willard-gladys': { period: '1800-1899', primary: 'samfund-og-tidsaand', secondary: ['cykelkultur'] },
   'eileen-gray-kvindernes-startplads': { period: '1970-1979', primary: 'menneskene-bag' },
   'rammebyggeren-bag-sponsorens-navn': { period: '1970-1979', primary: 'teknik' },

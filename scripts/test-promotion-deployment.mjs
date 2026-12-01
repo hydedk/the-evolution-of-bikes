@@ -56,7 +56,23 @@ await inspectDeployment(stamp, plan, { now, fetcher: fetcher({}, seen) });
 assert(!seen.some(path => /tomorrow|unapproved/.test(path)), 'Never probe unreleased articles');
 
 const workflow = await readFile(new URL('../.github/workflows/deploy.yml', import.meta.url), 'utf8');
-for (const cron of ['15 9 * * *', '20 9 * * *', '25 9 * * *', '35,50 9 * * *', '5,20,35,50 10-23 * * *']) assert(workflow.includes(`cron: '${cron}'`));
+const schedules = [...workflow.matchAll(/cron: '([^']+)'\r?\n\s+timezone: Europe\/Copenhagen/g)].map(match => match[1]);
+assert.equal(schedules.length, 5);
+const expand = field => field.split(',').flatMap(part => {
+  if (!part.includes('-')) return [Number(part)];
+  const [first, last] = part.split('-').map(Number);
+  return Array.from({ length: last - first + 1 }, (_, index) => first + index);
+});
+const slots = schedules.flatMap(cron => {
+  const [minute, hour, day, month, weekday] = cron.split(' ');
+  assert.equal(day, '*');
+  assert.equal(month, '*');
+  assert.deepEqual(expand(weekday), [0, 1, 2, 3, 4, 5, 6], 'Every weekday remains scheduled');
+  return expand(hour).flatMap(h => expand(minute).map(m => h * 60 + m));
+}).sort((a, b) => a - b);
+const expectedSlots = [9 * 60 + 15, 9 * 60 + 20, 9 * 60 + 25, 9 * 60 + 35, 9 * 60 + 50];
+for (let hour = 10; hour <= 23; hour++) for (const minute of [5, 20, 35, 50]) expectedSlots.push(hour * 60 + minute);
+assert.deepEqual(slots, expectedSlots, 'All 61 agreed daily attempts keep their Copenhagen wall-clock times');
 assert.equal((workflow.match(/timezone: Europe\/Copenhagen/g) || []).length, 5);
 assert(workflow.includes('run: node scripts/promotion-deployment.mjs verify'));
 assert(workflow.includes('/src/data/storyPromotions.json'));

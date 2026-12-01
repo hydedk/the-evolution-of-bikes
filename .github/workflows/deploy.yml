@@ -1,24 +1,16 @@
 name: Deploy to GitHub Pages
-run-name: "Pages · ${{ github.event_name }} · ${{ github.event.schedule || github.sha }}"
+run-name: "Pages · ${{ inputs.automatic && 'supabase-cron' || github.event_name }} · ${{ github.sha }}"
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    # Explicit daily weekdays renew cron registration while preserving all times.
-    # GitHub can delay or drop schedule events; retain recovery attempts below.
-    - cron: '15 9 * * 0-6'
-      timezone: Europe/Copenhagen
-    - cron: '20 9 * * 0-6'
-      timezone: Europe/Copenhagen
-    - cron: '25 9 * * 0-6'
-      timezone: Europe/Copenhagen
-    # Recover missed morning events in the same workflow. A verified site skips build.
-    - cron: '35,50 9 * * 0-6'
-      timezone: Europe/Copenhagen
-    - cron: '5,20,35,50 10-23 * * 0-6'
-      timezone: Europe/Copenhagen
+    inputs:
+      automatic:
+        description: Independent scheduler check; build only when recovery is needed
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -53,10 +45,11 @@ jobs:
         env:
           PROMOTION_EVENT: ${{ github.event_name }}
           PROMOTION_SCHEDULE: ${{ github.event.schedule }}
+          PROMOTION_SOURCE: ${{ inputs.automatic && 'supabase-cron' || github.event_name }}
 
   build:
     needs: promotion-check
-    if: github.event_name != 'schedule' || needs.promotion-check.outputs.required == 'true'
+    if: (github.event_name != 'schedule' && (github.event_name != 'workflow_dispatch' || !inputs.automatic)) || needs.promotion-check.outputs.required == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

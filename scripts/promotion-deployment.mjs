@@ -63,8 +63,9 @@ async function main() {
   if (!['check', 'verify'].includes(mode)) throw new Error('Use check, write or verify');
   const plan = JSON.parse(await readFile(new URL('../src/data/storyPromotions.json', import.meta.url), 'utf8'));
   const trigger = process.env.PROMOTION_EVENT || 'local';
+  const source = process.env.PROMOTION_SOURCE || trigger;
   const schedule = process.env.PROMOTION_SCHEDULE || 'none';
-  console.log(JSON.stringify({ trigger, schedule, timezone: 'Europe/Copenhagen', startedAt: now.toISOString(), ...stamp }));
+  console.log(JSON.stringify({ trigger, source, schedule, timezone: 'Europe/Copenhagen', startedAt: now.toISOString(), ...stamp }));
   let result;
   const attempts = mode === 'verify' ? 12 : 1;
   for (let attempt = 0; attempt < attempts; attempt++) {
@@ -76,7 +77,7 @@ async function main() {
   const required = !result.current;
   if (process.env.GITHUB_STEP_SUMMARY) {
     await appendFile(process.env.GITHUB_STEP_SUMMARY,
-      `## Daily promotion\n\nTrigger: ${trigger}\n\nCron: ${schedule} (Europe/Copenhagen)\n\nCheck started: ${now.toISOString()}\n\nDanish date: ${stamp.date}\n\nBuild required: ${required}\n\n${result.reason}\n`);
+      `## Daily promotion\n\nTrigger: ${trigger}\n\nSource: ${source}\n\nCron: ${schedule} (Europe/Copenhagen)\n\nCheck started: ${now.toISOString()}\n\nDanish date: ${stamp.date}\n\nBuild required: ${required}\n\n${result.reason}\n`);
   }
   if (mode === 'verify') {
     if (required) throw new Error(`Public publication could not be verified: ${result.reason}`);

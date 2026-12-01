@@ -56,32 +56,29 @@ await inspectDeployment(stamp, plan, { now, fetcher: fetcher({}, seen) });
 assert(!seen.some(path => /tomorrow|unapproved/.test(path)), 'Never probe unreleased articles');
 
 const workflow = await readFile(new URL('../.github/workflows/deploy.yml', import.meta.url), 'utf8');
-const schedules = [...workflow.matchAll(/cron: '([^']+)'\r?\n\s+timezone: Europe\/Copenhagen/g)].map(match => match[1]);
-assert.equal(schedules.length, 5);
-const expand = field => field.split(',').flatMap(part => {
-  if (!part.includes('-')) return [Number(part)];
-  const [first, last] = part.split('-').map(Number);
-  return Array.from({ length: last - first + 1 }, (_, index) => first + index);
-});
-const slots = schedules.flatMap(cron => {
-  const [minute, hour, day, month, weekday] = cron.split(' ');
-  assert.equal(day, '*');
-  assert.equal(month, '*');
-  assert.deepEqual(expand(weekday), [0, 1, 2, 3, 4, 5, 6], 'Every weekday remains scheduled');
-  return expand(hour).flatMap(h => expand(minute).map(m => h * 60 + m));
-}).sort((a, b) => a - b);
-const expectedSlots = [9 * 60 + 15, 9 * 60 + 20, 9 * 60 + 25, 9 * 60 + 35, 9 * 60 + 50];
-for (let hour = 10; hour <= 23; hour++) for (const minute of [5, 20, 35, 50]) expectedSlots.push(hour * 60 + minute);
-assert.deepEqual(slots, expectedSlots, 'All 61 agreed daily attempts keep their Copenhagen wall-clock times');
-assert.equal((workflow.match(/timezone: Europe\/Copenhagen/g) || []).length, 5);
+assert(!/\n  schedule:/.test(workflow), 'The independent scheduler replaces GitHub cron');
+assert.match(workflow, /workflow_dispatch:\s+inputs:\s+automatic:/);
+assert.match(workflow, /automatic:[\s\S]*?type: boolean[\s\S]*?default: false/);
+assert(workflow.includes("github.event_name != 'workflow_dispatch' || !inputs.automatic"), 'Automatic dispatch retains the recovery gate; manual dispatch and push still build');
+assert(workflow.includes("needs.promotion-check.outputs.required == 'true'"));
+const migration = await readFile(new URL('../supabase/migrations/202612010001_publication_scheduler.sql', import.meta.url), 'utf8');
+assert(migration.includes("'*/5 * * * *'"));
+assert(migration.includes("'Europe/Copenhagen'"));
+assert(migration.includes("'ref', 'main', 'inputs', jsonb_build_object('automatic', true)"));
+assert(migration.includes("active := false"), 'Provisioning does not enable an unconfigured scheduler');
+const sqlTests = await readFile(new URL('../supabase/tests/publication_scheduler.sql', import.meta.url), 'utf8');
+assert(sqlTests.includes('attempts <> 61') && sqlTests.includes('days_checked <> 14'), 'Deployment tests cover the original daily slots on every weekday in winter and summer');
 assert(workflow.includes('run: node scripts/promotion-deployment.mjs verify'));
 assert(workflow.includes('/src/data/storyPromotions.json'));
 await withTemporaryDirectory('teob-deployment-', async temporary => {
   const output = join(temporary, 'check-output');
   const script = new URL('./promotion-deployment.mjs', import.meta.url).href;
-  execFileSync(process.execPath, ['--input-type=module', '-e',
+  const log = execFileSync(process.execPath, ['--input-type=module', '-e',
     `globalThis.fetch=async()=>{throw Error('offline')}; process.argv[1]=${JSON.stringify(fileURLToPath(script))}; process.argv[2]='check'; await import(${JSON.stringify(script)});`],
-    { env: { ...process.env, GITHUB_SHA: 'test-commit', GITHUB_OUTPUT: output, GITHUB_STEP_SUMMARY: join(temporary, 'summary') } });
+    { encoding: 'utf8', env: { ...process.env, PROMOTION_EVENT: 'workflow_dispatch', PROMOTION_SOURCE: 'supabase-cron', GITHUB_SHA: 'test-commit', GITHUB_OUTPUT: output, GITHUB_STEP_SUMMARY: join(temporary, 'summary') } });
+  const metadata = JSON.parse(log.split('\n')[0]);
+  assert.equal(metadata.trigger, 'workflow_dispatch');
+  assert.equal(metadata.source, 'supabase-cron');
   assert.equal(await readFile(output, 'utf8'), 'required=true\n');
 });
 console.log('Deployment checks passed: recovery triggers, marker and live DA/EN/DE content, timing, approval, DST and CLI failure recovery.');

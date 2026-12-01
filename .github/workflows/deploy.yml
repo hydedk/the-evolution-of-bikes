@@ -6,13 +6,17 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # Allow about two minutes for build/deploy; target visibility around 09:17.
-    # Keep separate morning triggers and handle DST in the scheduler itself.
+    # Keep the agreed morning attempts; GitHub can delay or drop schedule events.
     - cron: '15 9 * * *'
       timezone: Europe/Copenhagen
     - cron: '20 9 * * *'
       timezone: Europe/Copenhagen
     - cron: '25 9 * * *'
+      timezone: Europe/Copenhagen
+    # Recover missed morning events in the same workflow. A verified site skips build.
+    - cron: '35,50 9 * * *'
+      timezone: Europe/Copenhagen
+    - cron: '5,20,35,50 10-23 * * *'
       timezone: Europe/Copenhagen
 
 permissions:
@@ -36,6 +40,7 @@ jobs:
           sparse-checkout: |
             /scripts/promotion-deployment.mjs
             /src/data/storyPromotion.mjs
+            /src/data/storyPromotions.json
           sparse-checkout-cone-mode: false
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -112,3 +117,17 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Checkout publication verification
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /scripts/promotion-deployment.mjs
+            /src/data/storyPromotion.mjs
+            /src/data/storyPromotions.json
+          sparse-checkout-cone-mode: false
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify public publication
+        run: node scripts/promotion-deployment.mjs verify

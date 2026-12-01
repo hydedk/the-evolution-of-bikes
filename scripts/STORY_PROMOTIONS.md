@@ -25,6 +25,10 @@ Direkte DA/EN-adresser og sitemap er tilgængelige før fremhævelsesdatoen.
 Målet er synlig fremhævelse omkring kl. 09:17 dansk tid. GitHub forsøger
 kl. 09:15, med reserver kl. 09:20 og 09:25, alle i `Europe/Copenhagen`.
 De tre cron-entries er særskilte: `15 9 * * *`, `20 9 * * *`, `25 9 * * *`.
+Fra 1. december 2026 suppleres de i samme workflow af `35,50 9 * * *` og
+`5,20,35,50 10-23 * * *`: kontrolforsøg hvert kvarter fra 09.35 til 23.50
+dansk tid. De indhenter
+manglende eller fejlede morgenudgivelser uden at fremrykke nogen historie.
 Det giver omtrent to minutter til bygning og deployment og følger automatisk
 sommer- og vintertid. Den gamle UTC-plan ville starte kl. 08:17 om vinteren.
 
@@ -35,9 +39,13 @@ dansk dato og beslutningen om genbygning. En manglende kørsel er ikke et
 bevis på en fejl i artikelkode eller cache.
 
 `promotion-check` læser `https://teob.dk/promotion-deployment.json` og sammenligner
-bygningens danske dato og Git-commit. Er dagens commit allerede live, springes
-build og deployment over ved planlagte starter. Manglende eller ugyldigt mærke
-og netværksfejl tillader en genbygning. Push og manuel Run workflow genbygger altid.
+bygningens danske dato og Git-commit. Et korrekt mærke er ikke tilstrækkeligt:
+den seneste godkendte, tidsmodne historie skal også svare korrekt og være
+forbundet fra forside og historieoversigt på hvert frigivet sprog. Kun da
+springes build og deployment over. Manglende indhold, forkert sidesprog,
+ugyldigt mærke og netværksfejl tillader genbygning. Push og manuel Run workflow
+genbygger altid. Efter deployment gentages den offentlige kontrol med korte
+forsøg, så CDN-opdatering får tid; manglende offentlig adgang fejler kørslen.
 Mærket skrives først efter build, SEO-kontrol og fremhævelseskontrol er bestået.
 Billedcachen genbruges ved nødvendige bygninger; reservestarter uden bygning
 behandler ingen billeder. Ingen nye secrets kræves.
@@ -83,6 +91,7 @@ ikke udledes af repositoryets logs.
 med vellykket deployment 14:01:09. Den gamle cron var gyldig POSIX-syntaks;
 GitHubs API viser ikke, om dette var en forsinket tidligere trigger eller
 sidste reservestart. Den interne årsag til de manglende morgenstarter er
-ikke dokumenteret. Tidsplanen er ændret til tre særskilte morgenforsøg med
-udtrykkelig dansk tidszone og bedre diagnoselogning; ingen aftenkørsel eller
-løbsudgivelse indføres som en del af den permanente løsning.
+ikke dokumenteret. Tidsplanen blev ændret til tre særskilte morgenforsøg med
+udtrykkelig dansk tidszone og bedre diagnoselogning. Den nyere beslutning
+1. december om kontrolforsøg senere på dagen fremgår ovenfor; løbssektionen
+er fortsat tilbageholdt.

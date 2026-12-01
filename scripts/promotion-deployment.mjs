@@ -1,37 +1,89 @@
-import { appendFile, writeFile } from 'node:fs/promises';
-import { copenhagenDate } from '../src/data/storyPromotion.mjs';
+import { appendFile, readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { setTimeout as delay } from 'node:timers/promises';
+import { copenhagenDate, promotionIsDue, promotionLanguages } from '../src/data/storyPromotion.mjs';
 
-const mode = process.argv[2];
-const stamp = { date: copenhagenDate(), sha: process.env.GITHUB_SHA };
-if (!stamp.sha) throw new Error('GITHUB_SHA is required');
+const origin = 'https://teob.dk';
+const routes = {
+  da: { home: '/', archive: '/historier/', story: '/historier/' },
+  en: { home: '/en/', archive: '/en/stories/', story: '/en/stories/' },
+  de: { home: '/de/', archive: '/de/geschichten/', story: '/de/geschichten/' },
+};
 
-if (mode === 'write') {
-  // Written only after the production build and both audits succeed.
-  await writeFile(new URL('../dist/promotion-deployment.json', import.meta.url), JSON.stringify(stamp));
-} else if (mode === 'check') {
-  const startedAt = new Date().toISOString();
+export function expectedPublication(plan, now = new Date()) {
+  return plan.entries.filter(entry => promotionIsDue(entry, plan, now))
+    .sort((a, b) => b.date.localeCompare(a.date))[0];
+}
+
+export async function inspectDeployment(stamp, plan, { now = new Date(), fetcher = fetch } = {}) {
+  async function get(path) {
+    const url = new URL(path, origin);
+    url.searchParams.set('publication-check', String(Number(now)));
+    const response = await fetcher(url.href, { cache: 'no-store', signal: AbortSignal.timeout(20000) });
+    if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
+    return response;
+  }
+  try {
+    const live = await (await get('/promotion-deployment.json')).json();
+    if (live.date !== stamp.date || live.sha !== stamp.sha) return { current: false, reason: 'Deployment date or commit is stale' };
+    const entry = expectedPublication(plan, now);
+    if (!entry) return { current: true, reason: 'Current deployment; no approved publication is due' };
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(entry.slug)) throw new Error('Invalid publication slug');
+    await Promise.all(promotionLanguages(entry).map(async language => {
+      const route = routes[language];
+      if (!route) throw new Error('Invalid publication language');
+      const storyPath = `${route.story}${entry.slug}/`;
+      const link = new RegExp(`<a\\b[^>]*\\bhref=["']${storyPath}["']`, 'i');
+      await Promise.all([route.home, route.archive, storyPath].map(async path => {
+        const html = await (await get(path)).text();
+        if (!new RegExp(`<html\\b[^>]*\\blang=["']${language}["']`, 'i').test(html)) throw new Error(`${path}: wrong page language`);
+        if (path === storyPath) {
+          if (!/<main\b/i.test(html) || !/<h1\b/i.test(html)) throw new Error(`${path}: missing article`);
+        } else if (!link.test(html)) throw new Error(`${path}: missing link to ${entry.slug}`);
+      }));
+    }));
+    return { current: true, reason: `Approved publication is live in ${promotionLanguages(entry).join('/')}: ${entry.slug}` };
+  } catch (error) {
+    // Missing content, invalid markers and network failures require recovery.
+    return { current: false, reason: error.message };
+  }
+}
+
+async function main() {
+  const mode = process.argv[2];
+  const now = new Date();
+  const stamp = { date: copenhagenDate(now), sha: process.env.GITHUB_SHA };
+  if (!stamp.sha) throw new Error('GITHUB_SHA is required');
+  if (mode === 'write') {
+    // Written only after the production build and all audits succeed.
+    await writeFile(new URL('../dist/promotion-deployment.json', import.meta.url), JSON.stringify(stamp));
+    return;
+  }
+  if (!['check', 'verify'].includes(mode)) throw new Error('Use check, write or verify');
+  const plan = JSON.parse(await readFile(new URL('../src/data/storyPromotions.json', import.meta.url), 'utf8'));
   const trigger = process.env.PROMOTION_EVENT || 'local';
   const schedule = process.env.PROMOTION_SCHEDULE || 'none';
-  console.log(JSON.stringify({ trigger, schedule, timezone: 'Europe/Copenhagen', startedAt, ...stamp }));
-  let required = true;
-  try {
-    const response = await fetch(`https://teob.dk/promotion-deployment.json?t=${Date.now()}`, {
-      cache: 'no-store', signal: AbortSignal.timeout(20000),
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const live = await response.json();
-    required = live.date !== stamp.date || live.sha !== stamp.sha;
-  } catch (error) {
-    // Missing marker, timeout or invalid response must permit a recovery build.
-    console.log(`Cannot confirm today's deployment: ${error.message}`);
+  console.log(JSON.stringify({ trigger, schedule, timezone: 'Europe/Copenhagen', startedAt: now.toISOString(), ...stamp }));
+  let result;
+  const attempts = mode === 'verify' ? 12 : 1;
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    if (attempt) await delay(10000);
+    result = await inspectDeployment(stamp, plan);
+    console.log(result.reason);
+    if (result.current) break;
   }
-  console.log(required ? 'Deployment required' : "Today's commit is already live; skipping build");
+  const required = !result.current;
   if (process.env.GITHUB_STEP_SUMMARY) {
     await appendFile(process.env.GITHUB_STEP_SUMMARY,
-      `## Daily promotion\n\nTrigger: ${trigger}\n\nCron: ${schedule} (Europe/Copenhagen)\n\nCheck started: ${startedAt}\n\nDanish date: ${stamp.date}\n\nBuild required: ${required}\n`);
+      `## Daily promotion\n\nTrigger: ${trigger}\n\nCron: ${schedule} (Europe/Copenhagen)\n\nCheck started: ${now.toISOString()}\n\nDanish date: ${stamp.date}\n\nBuild required: ${required}\n\n${result.reason}\n`);
   }
-  if (!process.env.GITHUB_OUTPUT) throw new Error('GITHUB_OUTPUT is required');
-  await appendFile(process.env.GITHUB_OUTPUT, `required=${required}\n`);
-} else {
-  throw new Error('Use check or write');
+  if (mode === 'verify') {
+    if (required) throw new Error(`Public publication could not be verified: ${result.reason}`);
+  } else {
+    if (!process.env.GITHUB_OUTPUT) throw new Error('GITHUB_OUTPUT is required');
+    await appendFile(process.env.GITHUB_OUTPUT, `required=${required}\n`);
+  }
 }
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

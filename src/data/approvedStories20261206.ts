@@ -346,15 +346,15 @@ export const approvedStories20261206 = {
       "image": decemberImage3,
       "choice": "hero",
       "after": -1,
-      "captionDa": "Feltet under VM i Montréal i 1974, som registreret i projektets godkendte billedarkiv.",
-      "captionEn": "The field at the 1974 Montréal world championships, identified by the project’s approved image register.",
+      "captionDa": "Feltet ved landevejs-VM i Montréal, 25. august 1974.",
+      "captionEn": "The field at the road world championships in Montréal, 25 August 1974.",
       "altDa": "Ryttere i feltet ved verdensmesterskabet.",
       "altEn": "Riders in the world championship field.",
-      "creditDa": "Historisk pressefoto fra ejerens arkiv; fotograf ikke oplyst i registeret",
-      "creditEn": "Historisk pressefoto fra ejerens arkiv; fotograf ikke oplyst i registeret",
-      "source": "",
-      "license": "",
-      "licenseUrl": ""
+      "creditDa": "Ken / Flickr",
+      "creditEn": "Ken / Flickr",
+      "source": "https://commons.wikimedia.org/wiki/File:1974_World_Championship_Road_Race_Montreal_Canada.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     },
     "images": [],
     "da": {

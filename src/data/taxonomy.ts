@@ -38,6 +38,7 @@ export const periods = [
 type Classification = { period: string; primary: ThemeId; secondary?: ThemeId[] };
 
 const storyClassifications: Record<string, Classification> = {
+  'to-gange-par-nummer-7': { period: '2020-2029', primary: 'cykelkultur' },
   'milano-torino-1876': { period: '1800-1899', primary: 'loeb-og-store-oejeblikke' },
   'conconi-testen-moser': { period: '1980-1989', primary: 'kost-traening-og-videnskab' },
   'zilioli-merckx-angers-1970': { period: '1970-1979', primary: 'ryttere' },

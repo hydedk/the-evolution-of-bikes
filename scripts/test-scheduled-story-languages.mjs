@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {promotionLanguages, validatePromotionPlan, promotionIsDue} from '../src/data/storyPromotion.mjs';
 const plan=JSON.parse(await readFile(new URL('../src/data/storyPromotions.json',import.meta.url)));
-assert.equal(plan.entries.filter(e=>e.languages).length,43);
-const inlineIds=["hist-000099","hist-000123","hist-000261","hist-000310","hist-000411","hist-000423","hist-000443","hist-000450","hist-000464","hist-000474","hist-000476","hist-000483","hist-000489","hist-000493","hist-000495","hist-000496","hist-000518","hist-000541","hist-000693"];
+assert.equal(plan.entries.filter(e=>e.languages).length,44);
+const inlineIds=["hist-000099","hist-000123","hist-000261","hist-000310","hist-000411","hist-000423","hist-000443","hist-000450","hist-000464","hist-000474","hist-000476","hist-000483","hist-000489","hist-000493","hist-000495","hist-000496","hist-000518","hist-000541","hist-000693","hist-002653"];
 const entries=plan.entries.filter(e=>!inlineIds.includes(e.id) && e.languages && !['hist-000540','hist-001139'].includes(e.id));assert.equal(entries.length,22);
 const translations=JSON.parse(await readFile(new URL('../src/data/germanStoryPageTranslations.json',import.meta.url)));
 for(const entry of entries){assert.deepEqual(promotionLanguages(entry),['da','en','de']);assert(translations[entry.slug]?.texts.length,`Missing reviewed German copy: ${entry.slug}`);const exact=new Date(entry.publishAt);assert(!promotionIsDue(entry,plan,new Date(+exact-1)));assert(promotionIsDue(entry,plan,exact));assert(!promotionIsDue({...entry,approved:false},plan,exact));}

@@ -1,3 +1,10 @@
+import photo19_0 from '../assets/stories/to-gange-par-nummer-7/jesper-moerkoev-graf-bremen-2014.jpg';
+import photo19_1 from '../assets/stories/to-gange-par-nummer-7/aarhus-1954.jpg';
+import photo19_2 from '../assets/stories/to-gange-par-nummer-7/ballerup-2008.jpg';
+import photo19_3 from '../assets/stories/to-gange-par-nummer-7/michael-moerkoev-2020.jpg';
+import photo19_4 from '../assets/stories/to-gange-par-nummer-7/lasse-norman-2020.jpg';
+import photo19_5 from '../assets/stories/to-gange-par-nummer-7/dideriksen-2022.jpg';
+import photo19_6 from '../assets/stories/to-gange-par-nummer-7/fialla-2026.jpg';
 import photo0_0 from '../assets/stories/milano-torino-1876/image-0.png';
 import photo1_0 from '../assets/stories/conconi-testen-moser/image-0.jpg';
 import photo1_1 from '../assets/stories/conconi-testen-moser/image-1.jpg';
@@ -5740,6 +5747,451 @@ export const approvedStories20261230 = {
       "creditDe": "Matthieu Riegler",
       "captionDe": "Cadel Evans beim Critérium du Dauphiné 2012. Das Rennen in Geelong trägt seinen Namen.",
       "altDe": "Cadel Evans beim Critérium du Dauphiné 2012. Das Rennen in Geelong trägt seinen Namen."
+    }
+  },
+  "to-gange-par-nummer-7": {
+    "id": "hist-002653",
+    "slug": "to-gange-par-nummer-7",
+    "date": "2027-01-02",
+    "year": "1953–2026",
+    "period": "2020-2029",
+    "periods": [
+      "2020-2029"
+    ],
+    "track": "race",
+    "images": [
+      {
+        "image": photo19_1,
+        "choice": "include",
+        "after": 6,
+        "source": "https://www.aarhusarkivet.dk/records/000493282",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "creditDa": "Børge Andre Venge / AarhusArkivet.dk",
+        "captionDa": "Kay Werner Nielsen og Evan Klamer var med i 100-kilometerparløbet i Aarhus-Hallen den 19. januar 1954.",
+        "altDa": "Feltet passerer målstregen foran tilskuerne i Aarhus-Hallen.",
+        "creditEn": "Børge Andre Venge / AarhusArkivet.dk",
+        "captionEn": "Kay Werner Nielsen and Evan Klamer rode the 100 km Madison at Aarhus-Hallen on 19 January 1954.",
+        "altEn": "The field crosses the finish line at Aarhus-Hallen in front of the spectators.",
+        "creditDe": "Børge Andre Venge / AarhusArkivet.dk",
+        "captionDe": "Kay Werner Nielsen und Evan Klamer fuhren am 19. Januar 1954 beim 100-Kilometer-Zweiermannschaftsfahren in der Aarhus-Hallen mit.",
+        "altDe": "Das Feld fährt in der Aarhus-Hallen über die Ziellinie."
+      },
+      {
+        "image": photo19_2,
+        "choice": "include",
+        "after": 8,
+        "source": "https://commons.wikimedia.org/wiki/File:Seksdagesl%C3%B8b_i_Ballerup_2008.JPG",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "creditDa": "Santac, Wikimedia Commons · Public domain",
+        "captionDa": "Seksdagesløbet i Ballerup i 2008, året før Rasmussen og Mørkøv vandt sammen for første gang i København.",
+        "altDa": "Udsigt over træbanen og de mange telte på inderkredsen.",
+        "creditEn": "Santac, Wikimedia Commons · Public domain",
+        "captionEn": "Ballerup in 2008, a year before Rasmussen and Mørkøv won their first Copenhagen Six together.",
+        "altEn": "View across the wooden track and the tents on the infield.",
+        "creditDe": "Santac, Wikimedia Commons · Public domain",
+        "captionDe": "Das Sechstagerennen in Ballerup 2008, ein Jahr vor dem ersten gemeinsamen Sieg von Rasmussen und Mørkøv in Kopenhagen.",
+        "altDe": "Blick auf die Holzbahn und die Zelte im Innenraum."
+      },
+      {
+        "image": photo19_3,
+        "choice": "include",
+        "after": 9,
+        "source": "https://commons.wikimedia.org/wiki/File:Michael_M%C3%B8rk%C3%B8v_(2020-03-01)_(1)_-_UCI_Track_World_Championships_2020.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "creditDa": "Nicola, Wikimedia Commons",
+        "captionDa": "Michael Mørkøv vandt VM i parløb sammen med Lasse Norman Hansen i 2020.",
+        "altDa": "Michael Mørkøv med medalje og regnbuestriber.",
+        "creditEn": "Nicola, Wikimedia Commons",
+        "captionEn": "Michael Mørkøv won the 2020 Madison world title with Lasse Norman Hansen.",
+        "altEn": "Michael Mørkøv with his medal and rainbow bands.",
+        "creditDe": "Nicola, Wikimedia Commons",
+        "captionDe": "Michael Mørkøv wurde 2020 mit Lasse Norman Hansen Weltmeister im Zweiermannschaftsfahren.",
+        "altDe": "Michael Mørkøv mit Medaille und Regenbogenstreifen."
+      },
+      {
+        "image": photo19_4,
+        "choice": "include",
+        "after": 9,
+        "source": "https://commons.wikimedia.org/wiki/File:Lasse_Norman_Hansen_(2020-03-01)_-_UCI_Track_World_Championships_2020.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "creditDa": "Nicola, Wikimedia Commons",
+        "captionDa": "Lasse Norman Hansen, senere Lasse Norman Leth, med VM-guld i parløb i 2020.",
+        "altDa": "Lasse Norman Hansen i regnbuetrøjen viser sin guldmedalje frem.",
+        "creditEn": "Nicola, Wikimedia Commons",
+        "captionEn": "Lasse Norman Hansen, later Lasse Norman Leth, with his 2020 Madison world championship gold medal.",
+        "altEn": "Lasse Norman Hansen, wearing the rainbow jersey, holds up his gold medal.",
+        "creditDe": "Nicola, Wikimedia Commons",
+        "captionDe": "Lasse Norman Hansen, später Lasse Norman Leth, mit WM-Gold im Zweiermannschaftsfahren 2020.",
+        "altDe": "Lasse Norman Hansen im Regenbogentrikot mit Goldmedaille."
+      },
+      {
+        "image": photo19_5,
+        "choice": "include",
+        "after": 15,
+        "source": "https://commons.wikimedia.org/wiki/File:2022-08-16_European_Championships_2022_%E2%80%93_Track_Cycling_Women%27s_Madison_by_Sandro_Halank%E2%80%93083.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "creditDa": "Sandro Halank, Wikimedia Commons",
+        "captionDa": "Amalie Dideriksen ved EM i München i 2022.",
+        "altDa": "Amalie Dideriksen i rød dansk landsholdstrøje.",
+        "creditEn": "Sandro Halank, Wikimedia Commons",
+        "captionEn": "Amalie Dideriksen at the 2022 European Championships in Munich.",
+        "altEn": "Amalie Dideriksen in Denmark’s red jersey.",
+        "creditDe": "Sandro Halank, Wikimedia Commons",
+        "captionDe": "Amalie Dideriksen bei der EM 2022 in München.",
+        "altDe": "Amalie Dideriksen im roten dänischen Nationaltrikot."
+      },
+      {
+        "image": photo19_6,
+        "choice": "include",
+        "after": 15,
+        "source": "https://commons.wikimedia.org/wiki/File:2026_UEC_Track_Jun_%26_U23_European_Championships_251.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "creditDa": "Nicola, Wikimedia Commons",
+        "captionDa": "Ida Fialla med bronze i omnium ved U23-EM i 2026.",
+        "altDa": "Ida Fialla holder sin bronzemedalje frem.",
+        "creditEn": "Nicola, Wikimedia Commons",
+        "captionEn": "Ida Fialla with her omnium bronze at the 2026 European Under-23 Championships.",
+        "altEn": "Ida Fialla holds up her bronze medal.",
+        "creditDe": "Nicola, Wikimedia Commons",
+        "captionDe": "Ida Fialla mit Bronze im Omnium bei der U23-EM 2026.",
+        "altDe": "Ida Fialla zeigt ihre Bronzemedaille."
+      }
+    ],
+    "da": {
+      "title": "Da par nummer 7 vandt og blev nummer seks",
+      "year": "1953–2026",
+      "description": "Kay Werner ville have sit eget nummer i Forum. Godt 70 år senere delte fire ryttere i Ballerup det samme syvtal.",
+      "deck": "Kay Werner ville have sit eget nummer i Forum. Godt 70 år senere delte fire ryttere i Ballerup det samme syvtal.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Josie Knight og Michelle Andres havde en omgang tilbage. Spurten havde de lige kørt."
+        },
+        {
+          "heading": false,
+          "text": "Briten og schweizeren kørte med tretallet på ryggen i Ballerup Super Arena den 28. december 2026. De var nået til den sidste spurt i parudskilningsløbet. Ifølge CyclingWorld spurtede de en omgang for tidligt. Da det gjaldt, vandt Amalie Dideriksen og Ida Fialla."
+        },
+        {
+          "heading": false,
+          "text": "Det var aftenens anden sejr til par nummer 7. Kvinderne manglede endnu 80 omgange. Mændene havde alle 100 kilometer til gode, og på deres startliste stod der også et par nummer 7."
+        },
+        {
+          "heading": false,
+          "text": "I et parløb er begge makkere på banen, men kun én ad gangen er med i jagten. Den, der skal afløse, rækker hånden bagud. Med et træk i armen slynger den anden sin makker frem og trækker selv op ad banen. Det er håndslynget."
+        },
+        {
+          "heading": true,
+          "text": "Kay Werners eget nummer"
+        },
+        {
+          "heading": false,
+          "text": "Da Kay Werner Nielsen i 1953 skulle vælge rygnummer i Forum, lå nummer 1 lige for. Det havde Willy Falck Hansen kørt med, og nu var han sportsleder på vinterbanen. Efter hvad der siden er fortalt, ville Kay Werner gerne have sit eget nummer. Han valgte syv."
+        },
+        {
+          "heading": false,
+          "text": "I parløbene delte han syvtallet med Evan Klamer."
+        },
+        {
+          "heading": false,
+          "text": "Da Palle Lykke afløste Klamer, kunne publikum i Forum blive ved med at råbe på syverne. Det kunne de også, da Kay Werner selv holdt op."
+        },
+        {
+          "heading": false,
+          "text": "I 1980’erne kørte Gert Frank og Hans-Henrik Ørsted med syvtallet, i 1990’erne Jens Veggerby og Jimmi Madsen. Da Michael Mørkøv begyndte at køre cykelløb, drømte han om selv at blive den ene af syverne."
+        },
+        {
+          "heading": false,
+          "text": "Michael Mørkøv og Alex Rasmussen vandt det københavnske seksdagesløb i Ballerup i 2009, 2010 og 2011. I 2016 stod der igen Rasmussen og Mørkøv ud for syvtallet øverst på resultatlisten. Denne gang hed Mørkøv Jesper. Det var Michaels lillebror."
+        },
+        {
+          "heading": true,
+          "text": "To gange par nummer 7"
+        },
+        {
+          "heading": false,
+          "text": "Fredag den 2. februar 2018 kunne man slå op i stillingen efter to døgn af seksdagesløbet i Ballerup og finde par nummer 7 i spidsen. Michael Mørkøv var tilbage, nu sammen med belgieren Kenny De Ketele."
+        },
+        {
+          "heading": false,
+          "text": "I samme aftens resultater fra kvindernes løb lå par nummer 7 på femtepladsen med 21 point."
+        },
+        {
+          "heading": false,
+          "text": "Julie Leth og Tusnelda Svanholmer havde kørt syv af de ni afdelinger i kvindernes omnium. Her samlede parrene point i flere forskellige discipliner. Der var blevet plads til to sæt hjemmebanefavoritter med det samme nummer."
+        },
+        {
+          "heading": false,
+          "text": "På DBC’s startliste til nytårsstævnet i 2024 stod Julie Leth igen ud for syvtallet. Denne gang hed makkeren Amalie Dideriksen."
+        },
+        {
+          "heading": false,
+          "text": "I november 2025 kørte Ida Fialla for første gang med syvtallet ved tredagesløbet i Ballerup. Hun og Dideriksen vandt. Da de året efter skulle forsvare sejren, angreb Ellen Hjøllund Klinge og Michelle Andres hen mod slutningen af den sidste jagt. Fialla og Dideriksen hentede dem og vandt den sidste spurt."
+        },
+        {
+          "heading": false,
+          "text": "Den aften i november 2026 vandt begge par med nummer 7. Hos mændene manglede Lasse Norman Leth og Carl-Frederik Bévort en omgang for at komme på højde med par nummer 13. Den tog de med otte omgange igen. På point havde de to danske verdensmestre nok til sejren."
+        },
+        {
+          "heading": true,
+          "text": "Tretten omgange igen"
+        },
+        {
+          "heading": false,
+          "text": "Godt seks uger senere stillede de samme fire ryttere op med syvtallet ved nytårsstævnet i Ballerup."
+        },
+        {
+          "heading": false,
+          "text": "Dideriksen og Fialla havde vundet både åbningsløbet over 60 omgange og parudskilningsløbet. Nu gjaldt det de sidste 80 omgange. Dideriksen vandt den sidste spurt i jagten og sikrede dermed parret den samlede sejr i kvindernes omnium."
+        },
+        {
+          "heading": false,
+          "text": "Hos mændene var der tre par tilbage i kampen om sejren. De kørte med nummer 6, 8 og 13."
+        },
+        {
+          "heading": false,
+          "text": "Med 13 omgange tilbage af de 400 tog hollænderne Yoeri Havik og Yanne Dorenbos den afgørende omgang. De kørte de 100 kilometer på 1 time, 44 minutter og 18 sekunder. Det var banerekord i Ballerup."
+        },
+        {
+          "heading": false,
+          "text": "I november havde Leth og Bévort manglet én omgang og hentet den."
+        },
+        {
+          "heading": false,
+          "text": "Den 28. december manglede de fire. Det rakte til en sjetteplads."
+        }
+      ]
+    },
+    "en": {
+      "title": "The night number 7 won and came sixth",
+      "year": "1953–2026",
+      "description": "Kay Werner wanted a number of his own at Copenhagen’s Forum. More than 70 years later, four riders in Ballerup shared his number 7.",
+      "deck": "Kay Werner wanted a number of his own at Copenhagen’s Forum. More than 70 years later, four riders in Ballerup shared his number 7.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Josie Knight and Michelle Andres still had a lap to ride. They’d already made their sprint."
+        },
+        {
+          "heading": false,
+          "text": "The British and Swiss riders, wearing number 3, were through to the final sprint of the team elimination at Ballerup Super Arena on 28 December 2026. According to CyclingWorld, they went a lap too early. Amalie Dideriksen and Ida Fialla won the sprint that counted."
+        },
+        {
+          "heading": false,
+          "text": "That was the second win of the evening for the Sevens. The women still had 80 laps to go. The men had all 100 kilometres ahead of them, and there was a number 7 on their start list too."
+        },
+        {
+          "heading": false,
+          "text": "In a Madison both partners are on the track, but only one is racing at a time. The rider about to take over reaches back. The racing rider takes that hand, slings their partner up to speed and swings up the banking. That’s the hand sling."
+        },
+        {
+          "heading": true,
+          "text": "A number of his own"
+        },
+        {
+          "heading": false,
+          "text": "When Kay Werner Nielsen came to choose a number at Copenhagen’s Forum in 1953, number 1 was the obvious choice. It had belonged to Willy Falck Hansen, now sporting director of the winter track. The story goes that Kay Werner wanted a number of his own. He chose seven."
+        },
+        {
+          "heading": false,
+          "text": "In the Madison he shared it with Evan Klamer."
+        },
+        {
+          "heading": false,
+          "text": "When Palle Lykke replaced Klamer, the crowd at the Forum could still cheer for the Sevens. And when Kay Werner retired, they carried on cheering for the Sevens."
+        },
+        {
+          "heading": false,
+          "text": "Gert Frank and Hans-Henrik Ørsted wore seven in the 1980s, Jens Veggerby and Jimmi Madsen in the 1990s. When Michael Mørkøv took up racing, he dreamed of being one of the Sevens himself."
+        },
+        {
+          "heading": false,
+          "text": "Michael Mørkøv and Alex Rasmussen won the Copenhagen Six in Ballerup in 2009, 2010 and 2011. In 2016 the results again showed Rasmussen and Mørkøv at the top, riding as number 7. This time Rasmussen’s partner was Jesper Mørkøv, Michael’s younger brother."
+        },
+        {
+          "heading": true,
+          "text": "Two pairs, one number"
+        },
+        {
+          "heading": false,
+          "text": "On Friday 2 February 2018, anyone checking the standings after two nights of the Copenhagen Six in Ballerup would have found Pair Number 7 in the lead. Michael Mørkøv was back, this time with Belgium’s Kenny De Ketele."
+        },
+        {
+          "heading": false,
+          "text": "In the women’s results that same evening, Pair Number 7 were fifth on 21 points."
+        },
+        {
+          "heading": false,
+          "text": "Julie Leth and Tusnelda Svanholmer had ridden seven of the nine events in the women’s omnium, picking up points across a range of disciplines. Two pairs of home favourites now shared a number."
+        },
+        {
+          "heading": false,
+          "text": "On the start list DBC issued for its 2024 New Year meeting, Julie Leth was again down to ride as number 7. Alongside her was Amalie Dideriksen."
+        },
+        {
+          "heading": false,
+          "text": "Ida Fialla first wore seven at the Ballerup Three Days in November 2025. She and Dideriksen won. A year later, as they defended their title, Ellen Hjøllund Klinge and Michelle Andres attacked late in the final Madison. Fialla and Dideriksen chased them down and won the last sprint."
+        },
+        {
+          "heading": false,
+          "text": "Both pairs wearing seven won that evening in November 2026. In the men’s race Lasse Norman Leth and Carl-Frederik Bévort needed to gain a lap to draw level with number 13. With eight laps to go they did just that. The two Danish world champions had enough points to win."
+        },
+        {
+          "heading": true,
+          "text": "Thirteen laps to go"
+        },
+        {
+          "heading": false,
+          "text": "Just over six weeks later all four were back in Ballerup for the New Year meeting, still wearing seven."
+        },
+        {
+          "heading": false,
+          "text": "Dideriksen and Fialla had won the 60-lap opener and the team elimination. That left the 80-lap Madison. Dideriksen won the final sprint to seal the women’s omnium for the pair."
+        },
+        {
+          "heading": false,
+          "text": "Three pairs were still in contention in the men’s race. They wore numbers 6, 8 and 13."
+        },
+        {
+          "heading": false,
+          "text": "With 13 of the 400 laps to go, Dutch riders Yoeri Havik and Yanne Dorenbos gained the decisive lap. Their time of 1 hour 44 minutes 18 seconds was a Ballerup track record for 100 km."
+        },
+        {
+          "heading": false,
+          "text": "In November Leth and Bévort had been a lap down and made it up."
+        },
+        {
+          "heading": false,
+          "text": "On 28 December they finished four laps down, in sixth place."
+        }
+      ]
+    },
+    "de": {
+      "title": "Als die Sieben gewann und Sechste wurde",
+      "year": "1953–2026",
+      "description": "Kay Werner wollte im Kopenhagener Forum eine eigene Startnummer. Gut 70 Jahre später teilten sich in Ballerup zwei Frauen und zwei Männer seine Sieben.",
+      "deck": "Kay Werner wollte im Kopenhagener Forum eine eigene Startnummer. Gut 70 Jahre später teilten sich in Ballerup zwei Frauen und zwei Männer seine Sieben.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Josie Knight und Michelle Andres hatten noch eine Runde vor sich. Den Schlussspurt hatten sie schon hinter sich."
+        },
+        {
+          "heading": false,
+          "text": "Die Britin und die Schweizerin mit der Startnummer 3 standen am 28. Dezember 2026 in der Ballerup Super Arena im Finale des Ausscheidungsfahrens für Zweierteams. Wie CyclingWorld berichtet, sprinteten sie eine Runde zu früh. Den entscheidenden Sprint gewannen Amalie Dideriksen und Ida Fialla."
+        },
+        {
+          "heading": false,
+          "text": "Für die Sieben war es bereits der zweite Sieg des Abends. Die Frauen hatten noch 80 Runden vor sich, die Männer die vollen 100 Kilometer. Auch auf ihrer Startliste stand eine Sieben."
+        },
+        {
+          "heading": false,
+          "text": "Beim Zweiermannschaftsfahren sind beide auf der Bahn, doch immer nur einer der beiden fährt im Feld mit. Wer ablösen will, streckt die Hand nach hinten. Der Partner greift zu, zieht den anderen mit Schwung nach vorn und schert selbst nach oben aus. Das ist der Schleudergriff."
+        },
+        {
+          "heading": true,
+          "text": "Eine eigene Startnummer für Kay Werner"
+        },
+        {
+          "heading": false,
+          "text": "Als Kay Werner Nielsen 1953 im Kopenhagener Forum eine Startnummer wählen sollte, lag die Eins nahe. Die hatte Willy Falck Hansen getragen, der inzwischen die sportliche Leitung der Winterbahn übernommen hatte. Wie man sich später erzählte, wollte Kay Werner eine eigene Nummer. Er wählte die Sieben."
+        },
+        {
+          "heading": false,
+          "text": "Im Zweiermannschaftsfahren teilte er sie mit Evan Klamer."
+        },
+        {
+          "heading": false,
+          "text": "Als Palle Lykke für Klamer ins Rennen ging, feuerten die Zuschauer im Forum weiter die Sieben an. Dabei blieb es auch, als Kay Werner selbst aufhörte."
+        },
+        {
+          "heading": false,
+          "text": "In den 1980er-Jahren trugen Gert Frank und Hans-Henrik Ørsted die Sieben, in den 1990ern Jens Veggerby und Jimmi Madsen. Als Michael Mørkøv mit dem Radsport anfing, träumte er davon, selbst einmal mit der Sieben zu fahren."
+        },
+        {
+          "heading": false,
+          "text": "Michael Mørkøv und Alex Rasmussen gewannen 2009, 2010 und 2011 das Kopenhagener Sechstagerennen in Ballerup. 2016 standen ganz oben in der Ergebnisliste neben der Sieben wieder Rasmussen und Mørkøv. Diesmal fuhr Rasmussen mit Michaels jüngerem Bruder Jesper Mørkøv."
+        },
+        {
+          "heading": true,
+          "text": "Zweimal die Sieben im Programm"
+        },
+        {
+          "heading": false,
+          "text": "Wer am Freitag, dem 2. Februar 2018, nach der zweiten Nacht des Sechstagerennens in Ballerup den Gesamtstand nachschlug, fand die Nummer 7 an der Spitze. Michael Mørkøv war wieder dabei, diesmal mit dem Belgier Kenny De Ketele."
+        },
+        {
+          "heading": false,
+          "text": "Im Zwischenstand der Frauen vom selben Abend lag die Nummer 7 mit 21 Punkten auf Platz fünf."
+        },
+        {
+          "heading": false,
+          "text": "Julie Leth und Tusnelda Svanholmer hatten sieben der neun Wettbewerbe im Omnium der Frauen bestritten. Die Teams sammelten dabei in verschiedenen Disziplinen Punkte. Nun trugen gleich zwei einheimische Favoritenpaare die Sieben."
+        },
+        {
+          "heading": false,
+          "text": "Auf der Startliste des DBC für das Neujahrsmeeting 2024 stand neben der Sieben wieder Julie Leth. Als ihre Partnerin war diesmal Amalie Dideriksen gemeldet."
+        },
+        {
+          "heading": false,
+          "text": "Im November 2025 trug Ida Fialla beim Dreitagerennen in Ballerup zum ersten Mal die Sieben. Sie und Dideriksen gewannen. Ein Jahr später griffen Ellen Hjøllund Klinge und Michelle Andres kurz vor Schluss der letzten Jagd an. Fialla und Dideriksen holten sie ein und gewannen den Schlussspurt."
+        },
+        {
+          "heading": false,
+          "text": "An jenem Abend im November 2026 gewannen beide Teams mit der Sieben. Bei den Männern fehlte Lasse Norman Leth und Carl-Frederik Bévort noch eine Runde zur Nummer 13. Acht Runden vor Schluss gelang ihnen der Rundengewinn. Nach Punkten lagen die beiden dänischen Weltmeister vorn."
+        },
+        {
+          "heading": true,
+          "text": "Noch dreizehn Runden"
+        },
+        {
+          "heading": false,
+          "text": "Gut sechs Wochen später trugen beim Neujahrsmeeting in Ballerup wieder alle vier die Sieben."
+        },
+        {
+          "heading": false,
+          "text": "Dideriksen und Fialla hatten das Auftaktrennen über 60 Runden und das Ausscheidungsfahren gewonnen. Nun blieben noch die 80 Runden der letzten Jagd. Dideriksen gewann den Schlussspurt und sicherte den beiden damit den Gesamtsieg im Omnium der Frauen."
+        },
+        {
+          "heading": false,
+          "text": "Bei den Männern waren noch drei Teams im Rennen um den Sieg. Sie trugen die Nummern 6, 8 und 13."
+        },
+        {
+          "heading": false,
+          "text": "Noch 13 der 400 Runden waren zu fahren, als den Niederländern Yoeri Havik und Yanne Dorenbos der entscheidende Rundengewinn gelang. Mit 1 Stunde, 44 Minuten und 18 Sekunden stellten sie in Ballerup einen Bahnrekord über 100 Kilometer auf."
+        },
+        {
+          "heading": false,
+          "text": "Im November hatten Leth und Bévort eine Runde Rückstand aufgeholt."
+        },
+        {
+          "heading": false,
+          "text": "Am 28. Dezember kamen sie mit vier Runden Rückstand auf Platz sechs."
+        }
+      ]
+    },
+    "image": photo19_0,
+    "hero": {
+      "image": photo19_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Jesper_M%C3%B8rk%C3%B8v%2C_Andreas_Graf_-_Bremen_2014.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "creditDa": "…some guy (Flowizm), Wikimedia Commons",
+      "captionDa": "Jesper Mørkøv til venstre tager over fra Andreas Graf ved seksdagesløbet i Bremen i 2014. Samme håndslyng bruger syverne i Ballerup.",
+      "altDa": "To baneryttere set ovenfra i det øjeblik, de griber hinandens hænder.",
+      "creditEn": "…some guy (Flowizm), Wikimedia Commons",
+      "captionEn": "Jesper Mørkøv, left, takes over from Andreas Graf at the 2014 Bremen Six. The Sevens use the same hand sling in Ballerup.",
+      "altEn": "Two track riders clasp hands during a changeover, seen from above.",
+      "creditDe": "…some guy (Flowizm), Wikimedia Commons",
+      "captionDe": "Jesper Mørkøv (links) löst Andreas Graf 2014 beim Bremer Sechstagerennen ab. Den Schleudergriff nutzt auch die Sieben in Ballerup.",
+      "altDe": "Zwei Bahnfahrer beim Schleudergriff aus der Vogelperspektive."
     }
   }
 };

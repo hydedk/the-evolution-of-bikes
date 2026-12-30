@@ -313,7 +313,7 @@ export const approvedStories20261230 = {
   "conconi-testen-moser": {
     "id": "hist-000123",
     "slug": "conconi-testen-moser",
-    "date": "2027-01-02",
+    "date": "2026-12-30",
     "year": "1984",
     "period": "1980-1989",
     "periods": [

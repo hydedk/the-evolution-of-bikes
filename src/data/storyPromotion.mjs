@@ -23,7 +23,9 @@ export function validatePromotionPlan(stories, plan) {
       !Number.isFinite(Date.parse(entry.publishAt))
     )) throw new Error('Invalid publication time');
     if (entry.languages !== undefined && (!Array.isArray(entry.languages) || !entry.languages.length || new Set(entry.languages).size !== entry.languages.length || entry.languages.some(lang => !['da','en','de'].includes(lang)))) throw new Error('Invalid publication languages');
-    const doubleIssue = entry.date === '2027-01-05' && [dates.get(entry.date),entry.id].sort().join(',') === 'hist-000450,hist-000693';
+    const pair = [dates.get(entry.date), entry.id].sort().join(',');
+    const doubleIssue = (entry.date === '2027-01-05' && pair === 'hist-000450,hist-000693') ||
+      (entry.date === '2026-12-30' && pair === 'hist-000123,hist-000541');
     if (dates.has(entry.date) && !doubleIssue) throw new Error('Only one promotion per day is supported');
     if (typeof entry.approved !== 'boolean') throw new Error('Explicit promotion approval is required');
     seen.add(entry.slug); ids.add(entry.id); dates.set(entry.date,entry.id);

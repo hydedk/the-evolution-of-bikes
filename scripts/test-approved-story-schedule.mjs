@@ -11,6 +11,8 @@ assert(plan.entries.some(e=>e.id==="hist-000204"&&e.date==="2026-11-11"&&e.appro
 assert(plan.entries.some(e=>e.id==="hist-000127"&&e.date==="2026-11-16"&&e.approved));
 const currentIds=["hist-000099","hist-000123","hist-000261","hist-000310","hist-000411","hist-000423","hist-000443","hist-000450","hist-000464","hist-000474","hist-000476","hist-000483","hist-000489","hist-000493","hist-000495","hist-000496","hist-000518","hist-000541","hist-000693"];
 assert.deepEqual(plan.entries.filter(e=>e.date==='2027-01-05').map(e=>e.id).sort(),['hist-000450','hist-000693']);
+assert.deepEqual(plan.entries.filter(e=>e.date==='2026-12-30').map(e=>e.id).sort(),['hist-000123','hist-000541']);
+assert.equal(plan.entries.find(e=>e.id==='hist-000123').publishAt,'2026-12-30T17:43:00+01:00');
 for(const id of currentIds){const e=plan.entries.find(e=>e.id===id);assert.deepEqual(e.languages,['da','en','de']);const time=Date.parse(e.publishAt);for(const offset of [-1,0])assert.equal(selectPromotedStories(stories,plan,undefined,new Date(time+offset)).some(s=>s.slug===e.slug),offset===0);}
 assert(!plan.entries.some(e=>e.slug==='alfonsina-strada-giro-1924'),'Existing canonical article must remain visible before its revision');
 for(const prefix of ['historier','en/stories']){const page=await readFile(new URL(`../src/pages/${prefix}/alfonsina-strada-giro-1924.astro`,import.meta.url),'utf8');assert(page.includes("copenhagenDate() >= '2026-11-05'"));assert(page.includes('<Previous/>'));}

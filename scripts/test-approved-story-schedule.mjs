@@ -9,7 +9,7 @@ for(const entry of scheduled){const before=new Date(Date.parse(entry.date)-86400
 for (const [id,date] of Object.entries({"hist-000220":"2026-11-19","hist-000254":"2026-11-15","hist-000272":"2026-11-18","hist-000469":"2026-11-17"})) assert(plan.entries.some(e=>e.id===id && e.date===date && e.approved));
 assert(plan.entries.some(e=>e.id==="hist-000204"&&e.date==="2026-11-11"&&e.approved));
 assert(plan.entries.some(e=>e.id==="hist-000127"&&e.date==="2026-11-16"&&e.approved));
-const currentIds=["hist-000099","hist-000123","hist-000261","hist-000310","hist-000411","hist-000423","hist-000443","hist-000450","hist-000464","hist-000474","hist-000476","hist-000483","hist-000489","hist-000493","hist-000495","hist-000496","hist-000518","hist-000541","hist-000693"];
+const currentIds=["hist-000099","hist-000123","hist-000261","hist-000310","hist-000411","hist-000423","hist-000443","hist-000450","hist-000464","hist-000474","hist-000476","hist-000483","hist-000489","hist-000493","hist-000495","hist-000496","hist-000518","hist-000541","hist-000693","hist-002653"];
 assert.deepEqual(plan.entries.filter(e=>e.date==='2027-01-05').map(e=>e.id).sort(),['hist-000450','hist-000693']);
 assert.deepEqual(plan.entries.filter(e=>e.date==='2026-12-30').map(e=>e.id).sort(),['hist-000123','hist-000541']);
 assert.equal(plan.entries.find(e=>e.id==='hist-000123').publishAt,'2026-12-30T17:43:00+01:00');

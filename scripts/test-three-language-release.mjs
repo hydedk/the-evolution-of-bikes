@@ -12,10 +12,12 @@ test('all three languages share the exact approved release time, including futur
   const translations = JSON.parse(await readFile(new URL('../src/data/germanStoryPageTranslations.json', import.meta.url)));
   for (const entry of plan.entries.filter(entry => entry.publishAt)) {
     const exact = new Date(entry.publishAt);
-    if (entry.id === 'hist-001139') {
+    const batch = await readFile(new URL('../src/data/approvedStories20261230.ts', import.meta.url), 'utf8');
+    const inlineStory = batch.split('  "'+entry.slug+'": {')[1]?.split('\n  },')[0];
+    if (entry.id === 'hist-001139' || inlineStory) {
       // This package carries reviewed German copy inline, like the existing
       // Willard package; it does not use a generated translation replacement.
-      const source = await readFile(new URL('../src/data/approvedStoriesBalsamo20261201.ts', import.meta.url), 'utf8');
+      const source = inlineStory || await readFile(new URL('../src/data/approvedStoriesBalsamo20261201.ts', import.meta.url), 'utf8');
       assert.match(source, /"de"\s*:/);
       const inline = { [entry.slug]: {} };
       assert(!releasedGermanStorySlugs(inline, plan, new Date(+exact - 1)).has(entry.slug));

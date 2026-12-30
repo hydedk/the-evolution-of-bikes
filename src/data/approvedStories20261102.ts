@@ -1,3 +1,4 @@
+import { approvedStories20261230 } from './approvedStories20261230';
 import { approvedStoriesBalsamo20261201 } from './approvedStoriesBalsamo20261201';
 import { approvedStoriesWillard20261128 } from './approvedStoriesWillard20261128';
 import { approvedStories20261213 } from './approvedStories20261213';
@@ -28,6 +29,7 @@ import releaseImage13 from '../assets/stories/sadelpindens-diameter-staalrammer/
 import releaseImage14 from '../assets/stories/forgaffelbygning-foer-1950/image-1.png';
 
 export const approvedStories20261102 = {
+  ...approvedStories20261230,
   ...approvedStoriesBalsamo20261201,
   ...approvedStoriesWillard20261128,
   ...approvedStories20261122,

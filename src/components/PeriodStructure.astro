@@ -538,7 +538,7 @@ const decadeName = en
   <div class="period-theme-sections"><header><p class="section-label">{de ? 'Sieben feste Themen' : en ? 'Seven fixed themes' : 'Syv faste temaer'}</p><h2>{de ? 'Die Epoche auf der Website' : en ? 'The decade, seen across the site' : 'Årtiet på tværs af hjemmesiden'}</h2></header>
     {themeIds.map((id, index) => {
       const theme = themes[id];
-      const related = items.filter((item) => item.themes.includes(id)).slice(0, 4);
+      const related = items.filter((item) => item.themes.includes(id)).filter((item, index) => index < 4 || (item.type === 'historie' && promotionPlan.entries.some(entry => entry.slug === item.id && promotionIsDue(entry, promotionPlan))));
       return <section id={id} class="period-theme-row">
         <div><span>0{index + 1}</span><h3>{de ? germanThemeNames[id] : en ? theme.en : theme.da}</h3><p>{periodThemeCopy[id]}</p><a href={`${base}/${de ? 'de/themen' : en ? 'en/themes' : 'tema'}/${id}/`} hreflang={de ? 'de' : undefined}>{de ? 'Dieses Thema durch die Fahrradgeschichte verfolgen →' : en ? 'Follow this theme through cycling history →' : 'Følg temaet gennem cykelhistorien →'}</a></div>
         <div class="period-theme-items">

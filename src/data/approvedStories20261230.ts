@@ -4849,14 +4849,14 @@ export const approvedStories20261230 = {
       "license": "",
       "licenseUrl": "",
       "creditDa": "TEOB",
-      "captionDa": "Illustration. Den opmålte mile mellem skinnerne. Gennemsnitsfarten er beregnet ud fra tiden.",
-      "altDa": "Illustration. Den opmålte mile mellem skinnerne. Gennemsnitsfarten er beregnet ud fra tiden.",
+      "captionDa": "Charles Murphy i læ af toget på Long Island i 1899. AI-genereret illustration.",
+      "altDa": "Set fra toget træder en cyklist hårdt i pedalerne på træbanen mellem skinnerne. Til venstre holder en hånd et stopur.",
       "creditEn": "TEOB",
-      "captionEn": "Illustration. The timed mile between the rails. Average speed calculated from the recorded time.",
-      "altEn": "Illustration. The timed mile between the rails. Average speed calculated from the recorded time.",
+      "captionEn": "Charles Murphy riding in the slipstream of a train on Long Island in 1899. AI-generated illustration.",
+      "altEn": "Seen from the train, a cyclist pedals hard on the wooden track between the rails. A hand holds a stopwatch on the left.",
       "creditDe": "TEOB",
-      "captionDe": "Schaubild. Die Messstrecke zwischen den Schienen. Aus der Fahrzeit ergibt sich die Durchschnittsgeschwindigkeit.",
-      "altDe": "Schaubild. Die Messstrecke zwischen den Schienen. Aus der Fahrzeit ergibt sich die Durchschnittsgeschwindigkeit."
+      "captionDe": "Charles Murphy im Windschatten des Zuges auf Long Island im Jahr 1899. KI-generierte Illustration.",
+      "altDe": "Blick aus dem Zug auf einen Radfahrer, der auf der Holzbahn zwischen den Schienen kräftig in die Pedale tritt. Links hält eine Hand eine Stoppuhr."
     }
   },
   "michelin-punkteringen-1891": {

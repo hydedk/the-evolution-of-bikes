@@ -1,6 +1,6 @@
 import { readFile, readdir, access } from 'node:fs/promises';
 import { join } from 'node:path';
-import { promotionIsDue, promotionLanguages } from '../src/data/storyPromotion.mjs';
+import { latestPromotions, promotionIsDue, promotionLanguages } from '../src/data/storyPromotion.mjs';
 import { isUnreleasedHref } from '../src/data/publicationBoundary.mjs';
 const root = new URL('../dist/', import.meta.url);
 const plan = JSON.parse(await readFile(new URL('../src/data/storyPromotions.json',import.meta.url),'utf8'));
@@ -17,7 +17,9 @@ async function collect(dir) {
 }
 // A direct existence check also works with Windows file URLs.
 const top = await readdir(root);
+
 const englishBikes = await readdir(new URL('en/bikes/',root));
+
 if ((await readdir(new URL('en/',root))).includes('brands')) throw new Error('English brand overview must not ship');
 await readFile(new URL('en/bikes/index.html',root));
 for (const file of await readdir(new URL('../src/pages/en/bikes/',import.meta.url))) {
@@ -94,10 +96,14 @@ for (const entry of due) {
     }
   }
 }
-const latest = [...due].sort((a,b)=>b.date.localeCompare(a.date))[0];
-if (latest) for (const [home,prefix] of [['','historier'],['en/','en/stories']]) {
-  const html = await readFile(new URL(`${home}index.html`,root),'utf8');
-  if (!html.includes(`/${prefix}/${latest.slug}/`)) throw new Error('Latest promotion missing from homepage');
+for (const entry of latestPromotions(plan, now)) {
+  for (const language of promotionLanguages(entry)) {
+    const [home, archive] = {da:['','historier'], en:['en/','en/stories'], de:['de/','de/geschichten']}[language];
+    for (const path of [home, archive + '/']) {
+      const html = await readFile(new URL(path + 'index.html',root),'utf8');
+      if (!html.includes('/'+archive+'/'+entry.slug+'/')) throw new Error('Missing promotion on /'+path+': '+entry.slug);
+    }
+  }
 }
 const sitemap = await readFile(new URL('sitemap.xml',root),'utf8');
 if (sitemap.includes('/en/brands/')) throw new Error('English brand work pages in sitemap');

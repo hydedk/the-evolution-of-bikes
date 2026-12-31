@@ -23,13 +23,30 @@ export function validatePromotionPlan(stories, plan) {
       !Number.isFinite(Date.parse(entry.publishAt))
     )) throw new Error('Invalid publication time');
     if (entry.languages !== undefined && (!Array.isArray(entry.languages) || !entry.languages.length || new Set(entry.languages).size !== entry.languages.length || entry.languages.some(lang => !['da','en','de'].includes(lang)))) throw new Error('Invalid publication languages');
-    const pair = [dates.get(entry.date), entry.id].sort().join(',');
-    const doubleIssue = (entry.date === '2027-01-05' && pair === 'hist-000450,hist-000693') ||
-      (entry.date === '2026-12-30' && pair === 'hist-000123,hist-000541');
-    if (dates.has(entry.date) && !doubleIssue) throw new Error('Only one promotion per day is supported');
+    const slot = entry.slot === undefined ? 'neutral' : entry.slot;
+    if (!['neutral', 'extra'].includes(slot)) throw new Error('Invalid promotion slot');
+    const slots = dates.get(entry.date) ?? new Set();
+    if (slots.has(slot)) throw new Error('Duplicate ' + slot + ' promotion on ' + entry.date);
+    slots.add(slot);
+    dates.set(entry.date, slots);
     if (typeof entry.approved !== 'boolean') throw new Error('Explicit promotion approval is required');
-    seen.add(entry.slug); ids.add(entry.id); dates.set(entry.date,entry.id);
+    seen.add(entry.slug); ids.add(entry.id);
   }
+  for (const [date, slots] of dates) {
+    if (!slots.has('neutral')) throw new Error('Extra promotion requires a neutral story on ' + date);
+  }
+}
+
+// A later extra story stays beside the daily lead. Each release has its own gate.
+export function comparePromotions(a, b) {
+  return (b?.date ?? '').localeCompare(a?.date ?? '') ||
+    Number(a?.slot === 'extra') - Number(b?.slot === 'extra');
+}
+
+export function latestPromotions(plan, now = new Date()) {
+  const day = copenhagenDate(now);
+  const due = plan.entries.filter(e => promotionIsDue(e, plan, now, day)).sort(comparePromotions);
+  return due.filter(e => e.date === due[0].date);
 }
 
 export function promotionLanguages(entry) { return entry.languages ?? ['da', 'en', 'de']; }
@@ -48,8 +65,6 @@ export function selectPromotedStories(stories, plan, today, now = new Date()) {
   });
   // Latest promoted story leads the homepage. Keep the existing archive order otherwise.
   return visible.map((story, index) => ({ story, index })).sort((a, b) => {
-    const left = entries.get(a.story.slug)?.date ?? '';
-    const right = entries.get(b.story.slug)?.date ?? '';
-    return right.localeCompare(left) || a.index - b.index;
+    return comparePromotions(entries.get(a.story.slug), entries.get(b.story.slug)) || a.index - b.index;
   }).map(({ story }) => story);
 }

@@ -506,6 +506,7 @@
     },
     {
       "id": "hist-000123",
+      "slot": "extra",
       "slug": "conconi-testen-moser",
       "date": "2026-12-30",
       "approved": true,
@@ -578,6 +579,7 @@
     },
     {
       "id": "hist-000450",
+      "slot": "neutral",
       "slug": "louis-westrus-friesland-1970",
       "date": "2027-01-05",
       "approved": true,
@@ -698,6 +700,7 @@
     },
     {
       "id": "hist-000541",
+      "slot": "neutral",
       "slug": "rammeopretning-staalramme",
       "date": "2026-12-30",
       "approved": true,
@@ -710,6 +713,7 @@
     },
     {
       "id": "hist-000693",
+      "slot": "extra",
       "slug": "saesonstart-down-under-2027",
       "date": "2027-01-05",
       "approved": true,
@@ -726,6 +730,97 @@
       "date": "2027-01-02",
       "approved": true,
       "publishAt": "2027-01-02T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000519",
+      "slug": "mike-melton-ol-cykler-1984",
+      "date": "2027-01-06",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-06T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000382",
+      "slug": "thaddaeus-robl-friedenau",
+      "date": "2027-01-07",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-07T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000424",
+      "slug": "giro-faerrest-point-1909",
+      "date": "2027-01-08",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-08T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000454",
+      "slug": "chris-scharmin-oostnieuwkerke-1986",
+      "date": "2027-01-09",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-09T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000520",
+      "slug": "mills-vaeltepeter-sikkerhedscykel",
+      "date": "2027-01-10",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-10T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000694",
+      "slug": "uae-tour-jebel-hafeet-2027",
+      "date": "2027-01-10",
+      "slot": "extra",
+      "approved": true,
+      "publishAt": "2027-01-10T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000383",
+      "slug": "walter-ruett-joe-fogler",
+      "date": "2027-01-11",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-11T09:00:00+01:00",
       "languages": [
         "da",
         "en",

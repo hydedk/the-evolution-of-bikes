@@ -3,6 +3,15 @@ import {readFile} from 'node:fs/promises';
 import {promotionIsDue, selectPromotedStories} from '../src/data/storyPromotion.mjs';
 const plan=JSON.parse(await readFile(new URL('../src/data/storyPromotions.json',import.meta.url)));
 const stories=plan.entries.map(({slug})=>({slug}));
+// Explicit slots are open to future dates. Keep the frozen legacy batches below.
+for (const e of plan.entries.filter(entry=>entry.slot !== undefined)) {
+  assert.deepEqual(e.languages,['da','en','de']);
+  assert.match(e.publishAt,/T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/);
+  const exact = new Date(e.publishAt);
+  assert(!promotionIsDue(e,plan,new Date(+exact-1)));
+  assert.equal(promotionIsDue(e,plan,exact),plan.enabled && e.approved);
+  assert(!promotionIsDue({...e,approved:false},plan,exact));
+}
 const scheduled=plan.entries.filter(e=>e.date>='2026-11-06' && !e.publishAt);
 assert.equal(scheduled.length,14);
 for(const entry of scheduled){const before=new Date(Date.parse(entry.date)-86400000).toISOString().slice(0,10);assert(!selectPromotedStories(stories,plan,before).some(s=>s.slug===entry.slug));assert(selectPromotedStories(stories,plan,entry.date).some(s=>s.slug===entry.slug));}
@@ -20,7 +29,7 @@ console.log('Approved story schedule: fourteen date boundaries, unapproved exclu
 
 // Preserve the previous batch. Balsamo's separately approved date,
 // timestamp and three-language boundary are checked in test-scheduled-story-languages.
-const timed = plan.entries.filter(entry => !currentIds.includes(entry.id) && entry.publishAt && entry.id !== 'hist-001139');
+const timed = plan.entries.filter(entry => !entry.slot && !currentIds.includes(entry.id) && entry.publishAt && entry.id !== 'hist-001139');
 assert.deepEqual(timed.map(({id,publishAt})=>[id,publishAt]), [
   ['hist-000273','2026-11-22T09:00:00+01:00'],
   ['hist-000134','2026-11-23T09:00:00+01:00'],
@@ -74,3 +83,33 @@ assert(promotionIsDue(willard,plan,release));
 assert(selectPromotedStories(stories,plan,willard.date,release).some(s=>s.slug===willard.slug));
 assert(!promotionIsDue({...willard,approved:false},plan,new Date('2050-01-01')));
 console.log('Willard DA/EN/DE and its German period are approved only from 22 December 2026, 09:00 Europe/Copenhagen.');
+
+const january = new Date('2027-01-05T09:00:00+01:00');
+const januarySlugs = ['louis-westrus-friesland-1970','saesonstart-down-under-2027'];
+const januaryOrder = at => selectPromotedStories([...stories].reverse(),plan,undefined,at).map(s=>s.slug);
+assert(!januaryOrder(new Date(+january-1)).some(slug=>januarySlugs.includes(slug)));
+assert.deepEqual(januaryOrder(january).slice(0,2),januarySlugs);
+console.log('5 January: both stories appear together, with the neutral story first.');
+
+// January 2027. Simulate approval in memory, independently of the stored switches.
+const weekIds = ['hist-000519','hist-000382','hist-000424','hist-000454','hist-000520','hist-000694','hist-000383'];
+const week = weekIds.map(id=>plan.entries.find(e=>e.id===id));
+for (const [i,e] of week.entries()) {
+  const day = '2027-01-' + String([6,7,8,9,10,10,11][i]).padStart(2,'0');
+  assert.equal(e.date,day);
+  assert.equal(e.slot,i===5?'extra':'neutral');
+  assert.equal(e.publishAt,day+'T09:00:00+01:00');
+  assert.deepEqual(e.languages,['da','en','de']);
+  const t = Date.parse(day+'T08:00:00Z');
+  assert(!promotionIsDue({...e,approved:true},plan,new Date(t-1)));
+  assert(promotionIsDue({...e,approved:true},plan,new Date(t)));
+  assert(!promotionIsDue({...e,approved:false},plan,new Date(t+86400000)));
+}
+for (const mask of [0,1,2,3]) {
+  const pair=week.slice(4,6);
+  const allow=e=>Boolean(mask & (1<<pair.indexOf(e)));
+  const copy={...plan,entries:plan.entries.map(e=>pair.includes(e)?{...e,approved:allow(e)}:e)};
+  const order=selectPromotedStories([...stories].reverse(),copy,undefined,new Date('2027-01-10T08:00:00Z'));
+  assert.deepEqual(order.filter(s=>pair.some(e=>e.slug===s.slug)).map(s=>s.slug),pair.filter(allow).map(e=>e.slug));
+}
+console.log('6–11 January: seven time boundaries and all four approval combinations passed.');

@@ -82,3 +82,33 @@ await withTemporaryDirectory('teob-deployment-', async temporary => {
   assert.equal(await readFile(output, 'utf8'), 'required=true\n');
 });
 console.log('Deployment checks passed: recovery triggers, marker and live DA/EN/DE content, timing, approval, DST and CLI failure recovery.');
+
+const companion = {id:'hist-999998',slug:'companion',slot:'extra',date:stamp.date,approved:true,publishAt:'2026-12-01T10:00:00+01:00'};
+const pair = {...plan, entries:[companion,...plan.entries]};
+assert.equal(expectedPublication(pair,now).slug,'today');
+const beforeExtra = new Date(+now-1);
+const early = [];
+assert((await inspectDeployment(stamp,pair,{now:beforeExtra,fetcher:fetcher({},early)})).current);
+assert(!early.some(path=>path.includes('companion')));
+assert(!(await inspectDeployment(stamp,pair,options())).current,'A missing companion link must trigger recovery');
+const both = {};
+for (const [language,archive] of Object.entries(paths)) {
+  for (const path of [language==='da'?'/':'/'+language+'/',archive]) {
+    both[path]={ok:true,text:async()=>'<html lang="'+language+'"><a href="'+archive+'today/">A</a><a href="'+archive+'companion/">B</a></html>'};
+  }
+}
+const requests=[];
+assert((await inspectDeployment(stamp,pair,{now,fetcher:fetcher(both,requests)})).current);
+assert.equal(requests.length,13,'One marker, six shared lists and six articles');
+for(const archive of Object.values(paths)){
+  for(const name of ['today','companion']){
+    const path=archive+name+'/';
+    assert(requests.includes(path));
+    assert(!(await inspectDeployment(stamp,pair,options({...both,[path]:{ok:false,status:404}}))).current,path);
+  }
+}
+for(const path of Object.keys(both)){
+  const withoutExtra={...both};delete withoutExtra[path];
+  assert(!(await inspectDeployment(stamp,pair,options(withoutExtra))).current,path);
+}
+console.log('Double issue verified on three homepages, three archives and six article URLs.');

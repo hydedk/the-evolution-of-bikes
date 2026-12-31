@@ -2,7 +2,7 @@ import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
-import { copenhagenDate, promotionIsDue, promotionLanguages } from '../src/data/storyPromotion.mjs';
+import { copenhagenDate, latestPromotions, promotionLanguages } from '../src/data/storyPromotion.mjs';
 
 const origin = 'https://teob.dk';
 const routes = {
@@ -12,8 +12,7 @@ const routes = {
 };
 
 export function expectedPublication(plan, now = new Date()) {
-  return plan.entries.filter(entry => promotionIsDue(entry, plan, now))
-    .sort((a, b) => b.date.localeCompare(a.date))[0];
+  return latestPromotions(plan, now)[0];
 }
 
 export async function inspectDeployment(stamp, plan, { now = new Date(), fetcher = fetch } = {}) {
@@ -27,23 +26,30 @@ export async function inspectDeployment(stamp, plan, { now = new Date(), fetcher
   try {
     const live = await (await get('/promotion-deployment.json')).json();
     if (live.date !== stamp.date || live.sha !== stamp.sha) return { current: false, reason: 'Deployment date or commit is stale' };
-    const entry = expectedPublication(plan, now);
-    if (!entry) return { current: true, reason: 'Current deployment; no approved publication is due' };
-    if (!/^[a-z0-9][a-z0-9-]*$/.test(entry.slug)) throw new Error('Invalid publication slug');
-    await Promise.all(promotionLanguages(entry).map(async language => {
-      const route = routes[language];
-      if (!route) throw new Error('Invalid publication language');
-      const storyPath = `${route.story}${entry.slug}/`;
-      const link = new RegExp(`<a\\b[^>]*\\bhref=["']${storyPath}["']`, 'i');
-      await Promise.all([route.home, route.archive, storyPath].map(async path => {
-        const html = await (await get(path)).text();
-        if (!new RegExp(`<html\\b[^>]*\\blang=["']${language}["']`, 'i').test(html)) throw new Error(`${path}: wrong page language`);
-        if (path === storyPath) {
-          if (!/<main\b/i.test(html) || !/<h1\b/i.test(html)) throw new Error(`${path}: missing article`);
-        } else if (!link.test(html)) throw new Error(`${path}: missing link to ${entry.slug}`);
+    const entries = latestPromotions(plan, now);
+    if (!entries.length) return { current: true, reason: 'Current deployment; no approved publication is due' };
+    const pages = new Map();
+    const page = path => {
+      if (!pages.has(path)) pages.set(path, get(path).then(response => response.text()));
+      return pages.get(path);
+    };
+    await Promise.all(entries.map(async entry => {
+      if (!/^[a-z0-9][a-z0-9-]*$/.test(entry.slug)) throw new Error('Invalid publication slug');
+      await Promise.all(promotionLanguages(entry).map(async language => {
+        const route = routes[language];
+        if (!route) throw new Error('Invalid publication language');
+        const storyPath = `${route.story}${entry.slug}/`;
+        const link = new RegExp(`<a\\b[^>]*\\bhref=["']${storyPath}["']`, 'i');
+        await Promise.all([route.home, route.archive, storyPath].map(async path => {
+          const html = await page(path);
+          if (!new RegExp(`<html\\b[^>]*\\blang=["']${language}["']`, 'i').test(html)) throw new Error(`${path}: wrong page language`);
+          if (path === storyPath) {
+            if (!/<main\b/i.test(html) || !/<h1\b/i.test(html)) throw new Error(`${path}: missing article`);
+          } else if (!link.test(html)) throw new Error(`${path}: missing link to ${entry.slug}`);
+        }));
       }));
     }));
-    return { current: true, reason: `Approved publication is live in ${promotionLanguages(entry).join('/')}: ${entry.slug}` };
+    return { current: true, reason: `Verified: ${entries.map(e => e.slug + ' (' + promotionLanguages(e).join('/') + ')').join(', ')}` };
   } catch (error) {
     // Missing content, invalid markers and network failures require recovery.
     return { current: false, reason: error.message };

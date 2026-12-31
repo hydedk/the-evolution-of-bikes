@@ -39,6 +39,13 @@ type Classification = { period: string; primary: ThemeId; secondary?: ThemeId[] 
 
 const storyClassifications: Record<string, Classification> = {
   'to-gange-par-nummer-7': { period: '2020-2029', primary: 'cykelkultur' },
+  'mike-melton-ol-cykler-1984': { period: '1980-1989', primary: 'teknik' },
+  'thaddaeus-robl-friedenau': { period: '1900-1920', primary: 'ryttere' },
+  'giro-faerrest-point-1909': { period: '1900-1920', primary: 'loeb-og-store-oejeblikke' },
+  'chris-scharmin-oostnieuwkerke-1986': { period: '1980-1989', primary: 'loeb-og-store-oejeblikke' },
+  'mills-vaeltepeter-sikkerhedscykel': { period: '1800-1899', primary: 'teknik' },
+  'uae-tour-jebel-hafeet-2027': { period: '2020-2029', primary: 'loeb-og-store-oejeblikke' },
+  'walter-ruett-joe-fogler': { period: '1900-1920', primary: 'ryttere' },
   'milano-torino-1876': { period: '1800-1899', primary: 'loeb-og-store-oejeblikke' },
   'conconi-testen-moser': { period: '1980-1989', primary: 'kost-traening-og-videnskab' },
   'zilioli-merckx-angers-1970': { period: '1970-1979', primary: 'ryttere' },

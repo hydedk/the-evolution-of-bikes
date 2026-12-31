@@ -2,6 +2,9 @@ name: Deploy to GitHub Pages
 run-name: "Pages · ${{ inputs.automatic && 'supabase-cron' || github.event_name }} · ${{ github.sha }}"
 
 on:
+  # 09:00 CET, 6-11 January 2027. Supabase remains the recovery clock.
+  schedule:
+    - cron: '0 8 6-11 1 *'
   push:
     branches: [main]
   workflow_dispatch:
@@ -41,7 +44,12 @@ jobs:
           node-version: 24
       - name: Check live deployment
         id: live
-        run: node scripts/promotion-deployment.mjs check
+        run: |
+          if [ "$PROMOTION_EVENT" = schedule ] && [ "$(date -u +%Y)" != 2027 ]; then
+            echo "required=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          node scripts/promotion-deployment.mjs check
         env:
           PROMOTION_EVENT: ${{ github.event_name }}
           PROMOTION_SCHEDULE: ${{ github.event.schedule }}

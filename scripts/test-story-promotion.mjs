@@ -23,3 +23,20 @@ for (const bad of [
   [entries[0],{...entries[1],date:entries[0].date}],
 ]) assert.throws(()=>slugs({enabled:true,entries:bad},'2026-10-25'));
 console.log('Promotion checks passed: dates, approval, pause, order, DST and invalid plans.');
+
+const neutral = { ...entries[0], slot:'neutral', date:'2027-07-14', publishAt:'2027-07-14T09:00:00+02:00' };
+const extra = { ...entries[1], slot:'extra', date:neutral.date, approved:true, publishAt:'2027-07-14T14:00:00+02:00' };
+const at = (list, time) => selectPromotedStories([...stories].reverse(), {enabled:true,entries:list}, undefined,
+  new Date('2027-07-14T'+time+'+02:00')).map(s=>s.slug);
+assert.deepEqual(at([extra,neutral],'08:59:59'),['old']);
+assert.deepEqual(at([extra,neutral],'09:00:00'),['next','old']);
+assert.deepEqual(at([extra,neutral],'14:00:00'),['next','later','old']);
+assert.deepEqual(at([neutral,{...extra,publishAt:neutral.publishAt}],'09:00:00'),['next','later','old']);
+assert.deepEqual(at([neutral,{...extra,approved:false}],'14:00:00'),['next','old']);
+assert.deepEqual(at([{...neutral,approved:false},extra],'14:00:00'),['later','old']);
+assert.throws(()=>at([extra],'14:00:00'),/requires a neutral/);
+assert.throws(()=>at([neutral,{...extra,slot:'race'}],'14:00:00'),/Invalid promotion slot/);
+for (const slot of ['neutral','extra']) {
+  assert.throws(()=>at([extra,neutral,{...extra,slug:'old',id:'hist-000003',slot}],'14:00:00'),/Duplicate/);
+}
+console.log('Daily and extra slots passed: ordering, separate approval, simultaneous and staggered publication.');

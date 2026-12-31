@@ -1,3 +1,10 @@
+import photo20_0 from '../assets/stories/mike-melton-ol-cykler-1984/hist-000519-v001.png';
+import photo21_0 from '../assets/stories/thaddaeus-robl-friedenau/image-0.jpg';
+import photo22_0 from '../assets/stories/giro-faerrest-point-1909/image-0.jpg';
+import photo23_0 from '../assets/stories/chris-scharmin-oostnieuwkerke-1986/hist-000454-v001.png';
+import photo24_0 from '../assets/stories/mills-vaeltepeter-sikkerhedscykel/george-pilkington-mills.jpg';
+import photo25_0 from '../assets/stories/uae-tour-jebel-hafeet-2027/elisa-longo-borghini.jpg';
+import photo26_0 from '../assets/stories/walter-ruett-joe-fogler/image-0.jpg';
 import photo19_0 from '../assets/stories/to-gange-par-nummer-7/jesper-moerkoev-graf-bremen-2014.jpg';
 import photo19_1 from '../assets/stories/to-gange-par-nummer-7/aarhus-1954.jpg';
 import photo19_2 from '../assets/stories/to-gange-par-nummer-7/ballerup-2008.jpg';
@@ -6192,6 +6199,1500 @@ export const approvedStories20261230 = {
       "creditDe": "…some guy (Flowizm), Wikimedia Commons",
       "captionDe": "Jesper Mørkøv (links) löst Andreas Graf 2014 beim Bremer Sechstagerennen ab. Den Schleudergriff nutzt auch die Sieben in Ballerup.",
       "altDe": "Zwei Bahnfahrer beim Schleudergriff aus der Vogelperspektive."
+    }
+  },
+  "mike-melton-ol-cykler-1984": {
+    "id": "hist-000519",
+    "slug": "mike-melton-ol-cykler-1984",
+    "date": "2027-01-06",
+    "year": "1984",
+    "period": "1980-1989",
+    "periods": [
+      "1980-1989"
+    ],
+    "track": "mechanics",
+    "images": [],
+    "da": {
+      "title": "Det styr kom aldrig med til OL",
+      "year": "1984",
+      "description": "På Mike Meltons prototype er der lige plads til hænderne og bremsegrebene. Da USA vandt bronze i holdløbet ved OL i 1984, kørte alle fire mand med et andet styr.",
+      "deck": "På Mike Meltons prototype er der lige plads til hænderne og bremsegrebene. Da USA vandt bronze i holdløbet ved OL i 1984, kørte alle fire mand med et andet styr.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "På Bainbridge Island kan man se prototypen hos Classic Cycle. Prøv at følge styret fra frempinden og ud til hver side."
+        },
+        {
+          "heading": false,
+          "text": "Styret ender i to korte horn. Her har rytteren hænderne, når han ligger på hjul, og her må de blive."
+        },
+        {
+          "heading": false,
+          "text": "På et almindeligt racerstyr kan man flytte hænderne op på tværstykket, ud på grebene og ned i bukningen. Det er rart på en lang landevejsetape. Her kendte rammebyggeren på forhånd den stilling, rytteren helst skulle blive i."
+        },
+        {
+          "heading": true,
+          "text": "Fire mand på motorvejen"
+        },
+        {
+          "heading": false,
+          "text": "Søndag den 5. august 1984 skulle Ron Kiefel, Roy Knickman, Davis Phinney og Andrew Weaver køre 100 kilometer holdløb ved OL i Los Angeles. De fik et stykke af Artesia Freeway til rådighed."
+        },
+        {
+          "heading": false,
+          "text": "Den forreste tager vinden. Når han slår ud, kommer den næste frem, og den afløste skal finde ind bag den sidste mand. Det var også her, helt henne ved baghjulet af en holdkammerat, at Melton og folkene omkring ham havde fundet nogle centimeter at gøre godt med."
+        },
+        {
+          "heading": false,
+          "text": "Forhjulet målte kun 24 tommer. Med mindre hjul foran knæene kunne rytteren komme lidt tættere på manden foran, inden de to hjul rørte hinanden. Det var en af de gevinster, folkene bag projektet regnede med. Når fire mand kører på række, er der tre mellemrum at hente noget i."
+        },
+        {
+          "heading": false,
+          "text": "Melton byggede i stål. Rørene havde dråbeformet tværsnit, og bag kronrøret udfyldte et trekantet stykke noget af mellemrummet mellem rørene. Blandt dem, der arbejdede med projektet, var det amerikanske cykelforbunds Ed Burke og aerodynamikeren Chester Kyle."
+        },
+        {
+          "heading": true,
+          "text": "Hvor skal kablet hen?"
+        },
+        {
+          "heading": false,
+          "text": "Tilbage ved styret er der et lille problem med at fjerne alt det overflødige. Man skal stadig kunne trække i bremsen. På samlingens cykel løber kablerne den uvante vej gennem grebene, og den forreste Campagnolo-bremse vender omvendt."
+        },
+        {
+          "heading": false,
+          "text": "Ifølge Classic Cycle nåede hverken det styr, den frempind eller den forgaffel med på de fire OL-cykler. Den enklere udgave gav også plads til at trække bremsekablerne indvendigt. Så slap man for at have dem hængende ude i vinden."
+        },
+        {
+          "heading": false,
+          "text": "Italien vandt i 1.58.28. Schweiz kørte på 2.02.38 og USA på 2.02.46. Efter 100 kilometer var der otte sekunder mellem sølv og bronze."
+        },
+        {
+          "heading": false,
+          "text": "Da Classic Cycle fik prototypen, manglede der dele. Selv hvis man fandt et 24-tommers forhjul til et lukket ringdæk, var det langtfra sikkert, at det passede. Mellem gaffelenderne var der 70 millimeter til navet. Et almindeligt fornav til en landevejscykel fylder 100."
+        }
+      ]
+    },
+    "en": {
+      "title": "The handlebars that missed the Olympics",
+      "year": "1984",
+      "description": "Mike Melton’s prototype had just enough handlebar for two hands and a pair of brake levers. All four Americans rode with different bars when they won Olympic bronze in 1984.",
+      "deck": "Mike Melton’s prototype had just enough handlebar for two hands and a pair of brake levers. All four Americans rode with different bars when they won Olympic bronze in 1984.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "At Classic Cycle on Bainbridge Island you can take a close look at the prototype. Start at the stem and follow the bars out on either side."
+        },
+        {
+          "heading": false,
+          "text": "The bars end in two short horns. That’s where you put your hands when you’re following a wheel, and that’s where they stay."
+        },
+        {
+          "heading": false,
+          "text": "On conventional road bars you can move your hands from the tops to the hoods and down into the drops. That is a relief on a long road stage. Here the framebuilder knew in advance which position he wanted the rider to hold."
+        },
+        {
+          "heading": true,
+          "text": "Four men on the freeway"
+        },
+        {
+          "heading": false,
+          "text": "On Sunday 5 August 1984, Ron Kiefel, Roy Knickman, Davis Phinney and Andrew Weaver lined up for the 100 km team time trial at the Los Angeles Olympics. They had a stretch of the Artesia Freeway to themselves."
+        },
+        {
+          "heading": false,
+          "text": "The leader takes the wind. As he swings off, the next man comes through and the rider who has finished his turn has to tuck in behind the last man. It was here, right up against a team-mate’s rear wheel, that Melton and his colleagues had found a few centimetres to spare."
+        },
+        {
+          "heading": false,
+          "text": "The front wheel measured just 24 inches. With a smaller wheel ahead of his knees, a rider could get a little closer to the man in front before their wheels touched. That was one of the gains the designers hoped to make. With four men in line there were three gaps to close."
+        },
+        {
+          "heading": false,
+          "text": "Melton built in steel. The tubing had a teardrop cross-section and a triangular gusset filled part of the gap behind the head tube. Among those working on the project were Ed Burke of the US cycling federation and aerodynamicist Chester Kyle."
+        },
+        {
+          "heading": true,
+          "text": "Where does the cable go?"
+        },
+        {
+          "heading": false,
+          "text": "Back at the bars there is a small snag with stripping away everything superfluous. The brakes still have to work. On the museum bike the cables run the wrong way through the levers and the front Campagnolo brake is fitted back to front."
+        },
+        {
+          "heading": false,
+          "text": "According to Classic Cycle, neither those bars nor the stem or fork made it onto the four Olympic bikes. The simpler version also allowed the brake cables to run inside, out of the wind."
+        },
+        {
+          "heading": false,
+          "text": "Italy won in 1:58:28. Switzerland clocked 2:02:38 and the United States 2:02:46. After 100 kilometres, eight seconds separated silver and bronze."
+        },
+        {
+          "heading": false,
+          "text": "Parts were missing when the prototype arrived at Classic Cycle. Even a 24-inch front wheel for a tubular tyre might not fit. There was just 70 mm between the fork ends. A standard road front hub needs 100 mm."
+        }
+      ]
+    },
+    "de": {
+      "title": "Der Lenker, der es nicht zu Olympia schaffte",
+      "year": "1984",
+      "description": "An Mike Meltons Prototyp war am Lenker gerade Platz für zwei Hände und zwei Bremshebel. Als die Amerikaner 1984 Olympiabronze holten, fuhren alle vier mit einem anderen Lenker.",
+      "deck": "An Mike Meltons Prototyp war am Lenker gerade Platz für zwei Hände und zwei Bremshebel. Als die Amerikaner 1984 Olympiabronze holten, fuhren alle vier mit einem anderen Lenker.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Bei Classic Cycle auf Bainbridge Island kann man den Prototyp aus der Nähe betrachten. Vom Vorbau aus lässt sich der Lenker nach beiden Seiten verfolgen."
+        },
+        {
+          "heading": false,
+          "text": "Der Lenker endet in zwei kurzen Hörnern. Dort liegen die Hände, wenn man am Hinterrad des Vordermanns fährt. Und dort bleiben sie."
+        },
+        {
+          "heading": false,
+          "text": "Am Rennlenker kann man vom Oberlenker an die Bremsgriffe und hinunter in den Unterlenker wechseln. Auf einer langen Straßenetappe ist das angenehm. Hier wusste der Rahmenbauer im Voraus, in welcher Haltung der Fahrer möglichst bleiben sollte."
+        },
+        {
+          "heading": true,
+          "text": "Vier Mann auf dem Freeway"
+        },
+        {
+          "heading": false,
+          "text": "Am Sonntag, dem 5. August 1984, traten Ron Kiefel, Roy Knickman, Davis Phinney und Andrew Weaver bei den Olympischen Spielen in Los Angeles zum Mannschaftszeitfahren über 100 Kilometer an. Dafür stand ihnen ein Abschnitt des Artesia Freeway zur Verfügung."
+        },
+        {
+          "heading": false,
+          "text": "Der Erste nimmt den Wind. Schert er aus, rückt der Nächste vor, und der Abgelöste muss sich hinter dem letzten Mann einreihen. Genau hier, dicht am Hinterrad des Mannschaftskollegen, hatten Melton und seine Mitarbeiter ein paar Zentimeter Spielraum entdeckt."
+        },
+        {
+          "heading": false,
+          "text": "Das Vorderrad maß nur 24 Zoll. Mit dem kleineren Rad vor den Knien konnte der Fahrer etwas näher an den Vordermann heranrücken, bevor sich die Räder berührten. Das war einer der Vorteile, die sich die Konstrukteure versprachen. Bei vier Fahrern in einer Reihe gab es drei solche Lücken."
+        },
+        {
+          "heading": false,
+          "text": "Melton baute mit Stahl. Die Rohre hatten einen tropfenförmigen Querschnitt. Hinter dem Steuerrohr füllte ein dreieckiges Blech einen Teil des Zwischenraums aus. Am Projekt arbeiteten unter anderem Ed Burke vom US-Radsportverband und der Aerodynamiker Chester Kyle mit."
+        },
+        {
+          "heading": true,
+          "text": "Wohin mit dem Bremszug?"
+        },
+        {
+          "heading": false,
+          "text": "Am Lenker zeigt sich der Haken, wenn man alles Überflüssige weglässt. Bremsen muss man immer noch können. Beim Museumsrad laufen die Züge verkehrt herum durch die Hebel. Auch die vordere Campagnolo-Bremse ist umgedreht montiert."
+        },
+        {
+          "heading": false,
+          "text": "Laut Classic Cycle kamen Lenker, Vorbau und Gabel in dieser Ausführung an keinem der vier Olympiaräder zum Einsatz. Bei der einfacheren Lösung ließen sich die Bremszüge zudem innen verlegen. Damit waren auch sie aus dem Wind."
+        },
+        {
+          "heading": false,
+          "text": "Italien gewann in 1:58:28 Stunden. Die Schweiz brauchte 2:02:38, die USA 2:02:46. Nach 100 Kilometern lagen acht Sekunden zwischen Silber und Bronze."
+        },
+        {
+          "heading": false,
+          "text": "Als der Prototyp bei Classic Cycle eintraf, fehlten Teile. Selbst ein 24-Zoll-Vorderrad für Schlauchreifen hätte womöglich nicht gepasst. Zwischen den Ausfallenden blieben nur 70 Millimeter für die Nabe. Eine übliche Vorderradnabe am Rennrad braucht 100."
+        }
+      ]
+    },
+    "image": photo20_0,
+    "hero": {
+      "image": photo20_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "AI-genereret illustration inspireret af Mike Meltons styrforsøg i 1984. Styret er vist uden bremsegreb og kabler.",
+      "altDa": "Sølvfarvet styr med to korte, sortomviklede horn foran et arbejdsbord.",
+      "creditEn": "TEOB 10",
+      "captionEn": "AI-generated illustration inspired by Mike Melton’s handlebar experiments in 1984. The bars are shown without brake levers or cables.",
+      "altEn": "Silver handlebars with two short horns wrapped in black tape in front of a workbench.",
+      "creditDe": "TEOB 10",
+      "captionDe": "KI-generierte Illustration, angeregt durch Mike Meltons Lenkerversuche von 1984. Der Lenker ist ohne Bremshebel und Bremszüge dargestellt.",
+      "altDe": "Silberner Lenker mit zwei kurzen, schwarz umwickelten Hörnern vor einer Werkbank."
+    }
+  },
+  "thaddaeus-robl-friedenau": {
+    "id": "hist-000382",
+    "slug": "thaddaeus-robl-friedenau",
+    "date": "2027-01-07",
+    "year": "1901–1910",
+    "period": "1900-1920",
+    "periods": [
+      "1900-1920"
+    ],
+    "track": "people",
+    "images": [],
+    "da": {
+      "title": "VM flyttede til Rom. Robl blev i Berlin",
+      "year": "1901–1910",
+      "description": "Thorvald Ellegaard og Thaddäus Robl blev verdensmestre på samme bane i 1901. Året efter måtte kun den ene til Italien for at forsvare sin titel.",
+      "deck": "Thorvald Ellegaard og Thaddäus Robl blev verdensmestre på samme bane i 1901. Året efter måtte kun den ene til Italien for at forsvare sin titel.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Flieger står der ud for Thorvald Ellegaard i datidens tyske sportsaviser. Ud for Thaddäus Robl står der Steher."
+        },
+        {
+          "heading": false,
+          "text": "Danskeren og tyskeren vandt begge deres første professionelle verdensmesterskab på banen i Friedenau i juli 1901. Ellegaard i sprint. Robl over 100 kilometer med pace."
+        },
+        {
+          "heading": true,
+          "text": "Farten i svingene"
+        },
+        {
+          "heading": false,
+          "text": "En mulig forklaring på, at VM i 1902 blev delt, skal man lede efter i svingene i Rom. De havde kun lidt hældning. Det kunne give problemer ved den fart, rytterne kom rundt med bag en motoriseret pacer."
+        },
+        {
+          "heading": false,
+          "text": "En sprinter kan trække farten helt ud af løbet, hvis han foretrækker at have sin modstander foran sig. På langsiden kan de to næsten holde stille og vente på, hvem der først bliver ked af det."
+        },
+        {
+          "heading": false,
+          "text": "Prøver en pacerytter det samme, forsvinder den mand, han har mest brug for. Foran ham ligger maskinen, der bryder vinden. Hver gang afstanden vokser, får rytteren mere luft imod sig. Skal han tilbage i læ, må han sætte farten op netop dér, hvor det er blevet tungere at træde."
+        },
+        {
+          "heading": false,
+          "text": "På et fotografi af Robl på arbejde sidder der ligefrem to mand på maskinen foran ham. Man skal altså tælle til tre for at nå frem til den rytter, der optræder alene på resultatlisten."
+        },
+        {
+          "heading": true,
+          "text": "Rom fik sprinterne"
+        },
+        {
+          "heading": false,
+          "text": "De to lange mesterskabsløb for amatører og professionelle havnede i Friedenau. Mandag den 23. juni 1902 kunne avislæserne i Hamborg læse om søndagens løb i Berlin. Amatørerne havde lagt ud. Også de skulle køre 100 kilometer."
+        },
+        {
+          "heading": false,
+          "text": "Robl vandt for anden gang, nu foran franskmanden Émile Bouhours. I Rom forsvarede Ellegaard sin titel i sprint."
+        },
+        {
+          "heading": false,
+          "text": "Året efter måtte Robl nøjes med sølv ved VM. Til gengæld vandt han europamesterskabet fire år i træk fra 1901 til 1904 og tog endnu en titel i 1907."
+        },
+        {
+          "heading": false,
+          "text": "Siden fik det gamle ord Flieger en ganske bogstavelig betydning for den mand, der havde tjent til dagen og vejen som Steher. Robl begyndte at flyve. Den 18. juni 1910 omkom han ved et styrt med en dobbeltdækker i Stettin, det nuværende Szczecin. Han blev 32 år."
+        }
+      ]
+    },
+    "en": {
+      "title": "The Worlds moved to Rome. Robl stayed in Berlin",
+      "year": "1901–1910",
+      "description": "Thorvald Ellegaard and Thaddäus Robl won world titles on the same track in 1901. Only one of them had to travel to Italy to defend his title a year later.",
+      "deck": "Thorvald Ellegaard and Thaddäus Robl won world titles on the same track in 1901. Only one of them had to travel to Italy to defend his title a year later.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "In the German sports pages of the day, the word beside Thorvald Ellegaard’s name was Flieger. Beside Thaddäus Robl’s it was Steher."
+        },
+        {
+          "heading": false,
+          "text": "The Dane and the German both won their first professional world titles on the track at Friedenau in July 1901. Ellegaard won the sprint. Robl won the 100 kilometres behind pacers."
+        },
+        {
+          "heading": true,
+          "text": "Speed through the bends"
+        },
+        {
+          "heading": false,
+          "text": "The bends in Rome may help explain why two tracks shared the 1902 championships. There was little banking, a potential problem at the speeds riders reached behind motorised pacers."
+        },
+        {
+          "heading": false,
+          "text": "A sprinter can take all the speed out of a race if he would rather have his opponent in front. On the straight the two can come almost to a standstill and wait to see who tires of it first."
+        },
+        {
+          "heading": false,
+          "text": "If a stayer tries the same trick, the man he needs most disappears up the track. Ahead of him is the machine that takes the wind. Every time the gap opens, the rider meets more air. To get back into shelter he has to accelerate just when the pedalling has become harder."
+        },
+        {
+          "heading": false,
+          "text": "In one photograph of Robl at work there are even two men aboard the machine ahead. You have to count to three to reach the rider whose name stands alone in the results."
+        },
+        {
+          "heading": true,
+          "text": "Rome kept the sprinters"
+        },
+        {
+          "heading": false,
+          "text": "The two long-distance championships, amateur and professional, went to Friedenau. On Monday 23 June 1902, readers in Hamburg could read about Sunday’s racing in Berlin. The amateurs had gone first. They too had to cover 100 kilometres."
+        },
+        {
+          "heading": false,
+          "text": "Robl won his second title ahead of France’s Émile Bouhours. In Rome, Ellegaard retained his sprint title."
+        },
+        {
+          "heading": false,
+          "text": "Robl had to settle for silver at the worlds the following year. He did, however, win four European titles in succession from 1901 to 1904 and another in 1907."
+        },
+        {
+          "heading": false,
+          "text": "The old German word Flieger, a flyer, eventually took on a rather literal meaning for the man who made his living as a stayer. Robl took up flying. On 18 June 1910 he died in a biplane crash in Stettin, now Szczecin. He was 32."
+        }
+      ]
+    },
+    "de": {
+      "title": "Die WM zog nach Rom. Robl blieb in Berlin",
+      "year": "1901–1910",
+      "description": "Thorvald Ellegaard und Thaddäus Robl wurden 1901 auf derselben Bahn Weltmeister. Ein Jahr später musste nur einer von beiden zur Titelverteidigung nach Italien.",
+      "deck": "Thorvald Ellegaard und Thaddäus Robl wurden 1901 auf derselben Bahn Weltmeister. Ein Jahr später musste nur einer von beiden zur Titelverteidigung nach Italien.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "In den Sportzeitungen jener Jahre stand neben dem Namen Thorvald Ellegaard die Bezeichnung Flieger. Bei Thaddäus Robl stand Steher."
+        },
+        {
+          "heading": false,
+          "text": "Der Däne und der Deutsche gewannen im Juli 1901 auf der Bahn in Friedenau ihren jeweils ersten Weltmeistertitel bei den Berufsfahrern. Ellegaard im Sprint, Robl über 100 Kilometer hinter Schrittmachern."
+        },
+        {
+          "heading": true,
+          "text": "Das Tempo in den Kurven"
+        },
+        {
+          "heading": false,
+          "text": "Warum die WM 1902 auf zwei Bahnen verteilt wurde, lässt sich möglicherweise mit den Kurven in Rom erklären. Sie waren nur wenig überhöht. Bei dem Tempo, das die Steher hinter ihren motorisierten Schrittmachern erreichten, konnte das zum Problem werden."
+        },
+        {
+          "heading": false,
+          "text": "Ein Sprinter kann das Tempo völlig aus dem Rennen nehmen, wenn er den Gegner lieber vor sich hätte. Auf der Geraden können beide fast zum Stillstand kommen und abwarten, wem es zuerst zu bunt wird."
+        },
+        {
+          "heading": false,
+          "text": "Versucht ein Steher dasselbe, fährt ihm der Mann davon, den er am dringendsten braucht. Vor ihm läuft die Maschine, die ihm den Wind abhält. Mit jedem Stück, das die Lücke wächst, bekommt er mehr Fahrtwind ab. Um wieder in den Windschatten zu kommen, muss er ausgerechnet dann beschleunigen, wenn das Treten schwerer geworden ist."
+        },
+        {
+          "heading": false,
+          "text": "Auf einem Foto von Robl bei der Arbeit sitzen sogar zwei Männer auf der Maschine vor ihm. Man muss bis drei zählen, ehe man bei dem Fahrer ankommt, der allein in der Ergebnisliste steht."
+        },
+        {
+          "heading": true,
+          "text": "Rom behielt die Flieger"
+        },
+        {
+          "heading": false,
+          "text": "Die beiden Meisterschaften über die lange Strecke für Amateure und Berufsfahrer gingen nach Friedenau. Am Montag, dem 23. Juni 1902, berichtete eine Hamburger Zeitung über die Sonntagsrennen in Berlin. Den Anfang hatten die Amateure gemacht. Auch sie mussten 100 Kilometer zurücklegen."
+        },
+        {
+          "heading": false,
+          "text": "Robl gewann seinen zweiten Titel vor dem Franzosen Émile Bouhours. In Rom verteidigte Ellegaard seinen Titel im Sprint."
+        },
+        {
+          "heading": false,
+          "text": "Im Jahr darauf blieb Robl bei der WM Silber. Dafür wurde er von 1901 bis 1904 viermal in Folge Europameister und holte 1907 einen weiteren Titel."
+        },
+        {
+          "heading": false,
+          "text": "Später wurde aus dem Mann, der sein Geld als Steher verdient hatte, doch noch ein Flieger. Robl wandte sich der Luftfahrt zu. Am 18. Juni 1910 kam er beim Absturz eines Doppeldeckers in Stettin, dem heutigen Szczecin, ums Leben. Er wurde 32 Jahre alt."
+        }
+      ]
+    },
+    "image": photo21_0,
+    "hero": {
+      "image": photo21_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Thadd%C3%A4us_Robl_Portr%C3%A4t.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "creditDa": "Archiv Gronen, Deutsche Sporthochschule Köln / Wikimedia Commons",
+      "captionDa": "Thaddäus Robl omkring 1905. I 1902 forsvarede han sin VM-titel i motorpace på banen i Friedenau i Berlin.",
+      "altDa": "Thaddäus Robl med overskæg, mørk jakke og hvidt halsbind.",
+      "creditEn": "Archiv Gronen, Deutsche Sporthochschule Köln / Wikimedia Commons",
+      "captionEn": "Thaddäus Robl around 1905. In 1902 he defended his world motor-paced title at the Friedenau track in Berlin.",
+      "altEn": "Thaddäus Robl with a moustache, dark jacket and white cravat.",
+      "creditDe": "Archiv Gronen, Deutsche Sporthochschule Köln / Wikimedia Commons",
+      "captionDe": "Thaddäus Robl um 1905. 1902 verteidigte er auf der Bahn in Berlin-Friedenau seinen WM-Titel bei den Stehern.",
+      "altDe": "Thaddäus Robl mit Schnurrbart, dunkler Jacke und weißem Halstuch."
+    }
+  },
+  "giro-faerrest-point-1909": {
+    "id": "hist-000424",
+    "slug": "giro-faerrest-point-1909",
+    "date": "2027-01-08",
+    "year": "1909–2024",
+    "period": "1900-1920",
+    "periods": [
+      "1900-1920"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Da færrest point gav sejr i Giroen",
+      "year": "1909–2024",
+      "description": "Luigi Ganna vandt den første Giro d’Italia med 25 point. Carlo Galetti fik to mere. Han blev nummer to.",
+      "deck": "Luigi Ganna vandt den første Giro d’Italia med 25 point. Carlo Galetti fik to mere. Han blev nummer to.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Klokken var 2.53 om natten, da rytterne den 13. maj 1909 blev sendt af sted fra Loreto i Milano. Tidspunktet for starten på den første Giro d’Italia kender vi altså på minuttet. Slår man op i løbets egen æresliste for at se, hvor lang tid vinderen brugte på turen rundt i Italien, leder man forgæves efter timer og minutter."
+        },
+        {
+          "heading": false,
+          "text": "Ud for Luigi Ganna står der 25 point. Så følger Carlo Galetti med 27 og Giovanni Rossignoli med 40."
+        },
+        {
+          "heading": false,
+          "text": "På hver af de otte etaper fik rytterne i den forreste halvdel af feltet lige så mange point, som deres placering angav. Ét til vinderen, to til nummer to og tre til nummer tre."
+        },
+        {
+          "heading": true,
+          "text": "En halv hjullængde eller flere minutter"
+        },
+        {
+          "heading": false,
+          "text": "Forestil dig to ryttere, som kommer ind sammen. Den ene tager spurten med en halv hjullængde. Næste dag kører han alene hjem med flere minutters forspring, og den anden bliver igen nummer to. I begge tilfælde har vinderen hentet ét point på sin nærmeste konkurrent."
+        },
+        {
+          "heading": false,
+          "text": "For nummer to kunne det til gengæld godt betale sig at vende sig om. Hvis tre mand mere nåede forbi på de sidste meter, kunne den ellers ubetydelige spurt koste mere end en hel dags forgæves jagt på en udbryder."
+        },
+        {
+          "heading": false,
+          "text": "På næstsidste etape skulle man ovenikøbet vide, hvor spurten gjaldt. I Torino frygtede politiet, at man ikke kunne holde de mange tilskuere væk fra vejen. Løbsdirektør Armando Cougnet flyttede i al stilhed målet ud til Beinasco. Inde i Torino skulle rytterne så give en opvisning i, hvordan en etape slutter."
+        },
+        {
+          "heading": false,
+          "text": "En god del af publikum gennemskuede ham og tog til Beinasco. Her fik de set Luigi Ganna vinde sig endnu et point."
+        },
+        {
+          "heading": false,
+          "text": "Året efter fik Galetti sin sejr. Han havde 28 point. Ganna var nu nummer tre med 51. Og i 1912 måtte man lede efter dem begge under et andet navn. Nu vandt holdet Atala, som de begge kørte for."
+        },
+        {
+          "heading": true,
+          "text": "Otte mand i Milano"
+        },
+        {
+          "heading": false,
+          "text": "I 1914 begyndte arrangørerne at lægge rytternes tider fra de enkelte etaper sammen. De valgte et år, hvor der var rigeligt at lægge sammen. Fem af de otte etaper var på over 400 kilometer. Af 81 startende nåede otte frem til Milano."
+        },
+        {
+          "heading": false,
+          "text": "Alfonso Calzolari vandt foran Pierino Albini og Luigi Lucotti. Fra nu af kunne en mand godt vinde en etape med en halv hjullængde uden at komme et sekund nærmere den samlede sejr."
+        },
+        {
+          "heading": false,
+          "text": "Da Jonathan Milan kørte Giroen i 2023 og 2024, var der også point at hente i spurterne undervejs og ved mål. De gjaldt den cyklamenfarvede trøje."
+        },
+        {
+          "heading": false,
+          "text": "Milan vandt trøjen begge år. Han havde samlet flest point."
+        }
+      ]
+    },
+    "en": {
+      "title": "When the fewest points won the Giro",
+      "year": "1909–2024",
+      "description": "Luigi Ganna won the first Giro d’Italia with 25 points. Carlo Galetti scored two more and finished second.",
+      "deck": "Luigi Ganna won the first Giro d’Italia with 25 points. Carlo Galetti scored two more and finished second.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "It was 2.53 in the morning when the riders set off from Loreto in Milan on 13 May 1909. We know the start time of the first Giro d’Italia to the minute. Look up the winner in the race’s own roll of honour to see how long it took him to get round Italy, though, and you will search in vain for hours and minutes."
+        },
+        {
+          "heading": false,
+          "text": "Beside Luigi Ganna’s name are 25 points. Next come Carlo Galetti with 27 and Giovanni Rossignoli with 40."
+        },
+        {
+          "heading": false,
+          "text": "On each of the eight stages, riders in the first half of the field scored according to their finishing position. One point for first, two for second, three for third."
+        },
+        {
+          "heading": true,
+          "text": "Half a wheel or several minutes"
+        },
+        {
+          "heading": false,
+          "text": "Imagine two riders coming in together. One wins the sprint by half a wheel. Next day he comes home alone with several minutes in hand and the other rider again finishes second. On both days the winner has gained a single point on his nearest rival."
+        },
+        {
+          "heading": false,
+          "text": "The runner-up, meanwhile, would do well to look over his shoulder. If three more men got past in the last few metres, a seemingly unimportant sprint could cost him more than a whole day spent chasing a lone breakaway in vain."
+        },
+        {
+          "heading": false,
+          "text": "On the penultimate stage it also helped to know where the sprint counted. In Turin the police feared they could not keep the crowds off the road. Race director Armando Cougnet quietly moved the finish out to Beinasco. The riders would then stage a second finish in Turin for the benefit of the spectators."
+        },
+        {
+          "heading": false,
+          "text": "A good many of them saw through the plan and made their way to Beinasco. There they saw Luigi Ganna win himself another point."
+        },
+        {
+          "heading": false,
+          "text": "Galetti got his win the following year with 28 points. Ganna was now third with 51. In 1912 you had to look for both men under a different name. The winner was Atala, the team they both rode for."
+        },
+        {
+          "heading": true,
+          "text": "Eight men in Milan"
+        },
+        {
+          "heading": false,
+          "text": "In 1914 the organisers began adding up each rider’s times on the individual stages. They picked a year when there was plenty to add up. Five of the eight stages were over 400 kilometres long. Of 81 starters, eight made it to Milan."
+        },
+        {
+          "heading": false,
+          "text": "Alfonso Calzolari won ahead of Pierino Albini and Luigi Lucotti. A rider could now win a stage by half a wheel without getting a second closer to overall victory."
+        },
+        {
+          "heading": false,
+          "text": "When Jonathan Milan rode the Giro in 2023 and 2024, there were points on offer at intermediate sprints and stage finishes. They counted towards the cyclamen jersey."
+        },
+        {
+          "heading": false,
+          "text": "Milan won the jersey both years. He had the most points."
+        }
+      ]
+    },
+    "de": {
+      "title": "Als beim Giro die wenigsten Punkte zählten",
+      "year": "1909–2024",
+      "description": "Luigi Ganna gewann den ersten Giro d’Italia mit 25 Punkten. Carlo Galetti hatte zwei mehr und wurde Zweiter.",
+      "deck": "Luigi Ganna gewann den ersten Giro d’Italia mit 25 Punkten. Carlo Galetti hatte zwei mehr und wurde Zweiter.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Es war 2.53 Uhr in der Nacht, als die Fahrer am 13. Mai 1909 in Mailand am Loreto starteten. Die Startzeit des ersten Giro d’Italia kennen wir also auf die Minute genau. Wer in der offiziellen Siegerliste nachschlägt, wie lange der Gewinner für die Fahrt durch Italien brauchte, sucht allerdings vergeblich nach Stunden und Minuten."
+        },
+        {
+          "heading": false,
+          "text": "Neben Luigi Ganna stehen 25 Punkte. Es folgen Carlo Galetti mit 27 und Giovanni Rossignoli mit 40."
+        },
+        {
+          "heading": false,
+          "text": "Auf jeder der acht Etappen gab es für die Fahrer in der vorderen Hälfte des Feldes so viele Punkte, wie es ihrer Platzierung entsprach. Einen für den Sieger, zwei für den Zweiten, drei für den Dritten."
+        },
+        {
+          "heading": true,
+          "text": "Ein halbes Rad oder mehrere Minuten"
+        },
+        {
+          "heading": false,
+          "text": "Man stelle sich zwei Fahrer vor, die gemeinsam ins Ziel kommen. Einer gewinnt den Sprint mit einem halben Rad Vorsprung. Am nächsten Tag kommt er allein mit mehreren Minuten Vorsprung an. Der andere wird wieder Zweiter. An beiden Tagen hat der Sieger gegenüber seinem nächsten Verfolger genau einen Punkt gutgemacht."
+        },
+        {
+          "heading": false,
+          "text": "Für den Zweiten konnte sich dagegen ein Blick zurück lohnen. Zogen auf den letzten Metern noch drei Mann vorbei, konnte ein scheinbar belangloser Sprint teurer werden als ein ganzer Tag vergeblicher Jagd auf einen Ausreißer."
+        },
+        {
+          "heading": false,
+          "text": "Auf der vorletzten Etappe musste man obendrein wissen, wo der Spurt zählte. In Turin fürchtete die Polizei, die Zuschauermassen könnten die Straße versperren. Rennleiter Armando Cougnet verlegte das Ziel in aller Stille nach Beinasco. In Turin sollten die Fahrer dann für das Publikum einen zweiten Zieleinlauf inszenieren."
+        },
+        {
+          "heading": false,
+          "text": "Ein guter Teil der Zuschauer durchschaute den Plan und machte sich auf nach Beinasco. Dort sahen sie, wie sich Luigi Ganna einen weiteren Punkt holte."
+        },
+        {
+          "heading": false,
+          "text": "Im nächsten Jahr kam Galetti zu seinem Sieg. Er hatte 28 Punkte. Ganna war nun Dritter mit 51. Und 1912 musste man beide unter einem anderen Namen suchen. Es gewann Atala, die Mannschaft, für die beide fuhren."
+        },
+        {
+          "heading": true,
+          "text": "Acht Mann in Mailand"
+        },
+        {
+          "heading": false,
+          "text": "1914 begannen die Veranstalter, die Zeiten der Fahrer auf den einzelnen Etappen zusammenzuzählen. Sie hatten sich ein Jahr ausgesucht, in dem es reichlich zu addieren gab. Fünf der acht Etappen waren über 400 Kilometer lang. Von 81 Startern erreichten acht das Ziel in Mailand."
+        },
+        {
+          "heading": false,
+          "text": "Alfonso Calzolari gewann vor Pierino Albini und Luigi Lucotti. Nun konnte ein Fahrer eine Etappe mit einem halben Rad Vorsprung gewinnen, ohne dem Gesamtsieg auch nur eine Sekunde näher zu kommen."
+        },
+        {
+          "heading": false,
+          "text": "Als Jonathan Milan 2023 und 2024 den Giro fuhr, gab es bei den Zwischensprints und im Ziel Punkte für die Maglia ciclamino, das Trikot des Spitzenreiters der Punktewertung."
+        },
+        {
+          "heading": false,
+          "text": "Milan gewann das Trikot beide Male. Er hatte die meisten Punkte gesammelt."
+        }
+      ]
+    },
+    "image": photo22_0,
+    "hero": {
+      "image": photo22_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:De_Italiaanse_wielrenner_Luigi_Ganna,_winnaar_van_de_derde_Milaan-San_Remo_(1909),_18_juni_1914,_SFA003002663.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "creditDa": "Nationaal Archief (Spaarnestad Photo) / Wikimedia Commons",
+      "captionDa": "Luigi Ganna på sin racercykel i 1914. Fem år tidligere vandt han den første Giro d’Italia med 25 point.",
+      "altDa": "Luigi Ganna i mørk trøje læner sig frem over styret på sin racercykel foran et malet landskab.",
+      "creditEn": "Nationaal Archief (Spaarnestad Photo) / Wikimedia Commons",
+      "captionEn": "Luigi Ganna on his racing bike in 1914. Five years earlier he won the first Giro d’Italia with 25 points.",
+      "altEn": "Luigi Ganna in a dark jersey leans over the handlebars of his racing bike against a painted landscape.",
+      "creditDe": "Nationaal Archief (Spaarnestad Photo) / Wikimedia Commons",
+      "captionDe": "Luigi Ganna 1914 auf seinem Rennrad. Fünf Jahre zuvor gewann er den ersten Giro d’Italia mit 25 Punkten.",
+      "altDe": "Luigi Ganna im dunklen Trikot beugt sich vor einer gemalten Landschaft über den Lenker seines Rennrads."
+    }
+  },
+  "chris-scharmin-oostnieuwkerke-1986": {
+    "id": "hist-000454",
+    "slug": "chris-scharmin-oostnieuwkerke-1986",
+    "date": "2027-01-09",
+    "year": "1986–2000",
+    "period": "1980-1989",
+    "periods": [
+      "1980-1989"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Scharmin vandt først med holdet, så alene",
+      "year": "1986–2000",
+      "description": "Om onsdagen skulle Chris Scharmin sørge for, at kammeraterne fra Torhout kunne følge med. Om søndagen vandt han det belgiske amatørmesterskab med knap et minut.",
+      "deck": "Om onsdagen skulle Chris Scharmin sørge for, at kammeraterne fra Torhout kunne følge med. Om søndagen vandt han det belgiske amatørmesterskab med knap et minut.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Når Chris Scharmin tog en føring i Leke i juli 1986, steg farten med fem kilometer i timen."
+        },
+        {
+          "heading": false,
+          "text": "Sådan fortæller den belgiske cykelskribent Bernard Callens om den dag, W.S.C. Torhout sendte fem mand til det belgiske mesterskab i holdløb."
+        },
+        {
+          "heading": false,
+          "text": "Holdets gennemsnitsfart opgiver Callens med tre decimaler. Den var 47,418 kilometer i timen."
+        },
+        {
+          "heading": true,
+          "text": "De fire andre"
+        },
+        {
+          "heading": false,
+          "text": "Det var den 23. juli. Sammen med Scharmin kørte Marc Assez, Johan Devos, Jan Mattheus og Patrick Vanvyaene. Da det var overstået, var Torhout belgisk mester."
+        },
+        {
+          "heading": false,
+          "text": "For en stærk mand i et holdløb er der en lille hage ved at køre stærkere end de andre. Når han er færdig med sin føring og slår ud, er det en af dem, som lige har haft besvær med at følge ham, der skal holde farten oppe. Det kan være en bedre forretning at blive lidt længere foran."
+        },
+        {
+          "heading": false,
+          "text": "Hvor lange føringer Scharmin tog den onsdag, kan man ikke læse ud af resultatlisten."
+        },
+        {
+          "heading": false,
+          "text": "Fire dage senere var der belgisk mesterskab for amatører på landevej i Oostnieuwkerke. Nu kunne han køre, så stærkt han ville."
+        },
+        {
+          "heading": true,
+          "text": "Et varslet angreb"
+        },
+        {
+          "heading": false,
+          "text": "Ifølge Callens havde Scharmin ligefrem fortalt på forhånd, hvor og hvornår han ville angribe. Det hører med til klubhistorien. I resultatlisten står der blot, hvem der vandt."
+        },
+        {
+          "heading": false,
+          "text": "Det gjorde Chris Scharmin. Knap et minut havde han ifølge Callens til de næste. Året før havde Geert Vandewalle vundet i Roosdaal. Både han og Scharmin kom fra W.S.C. Torhout. Klubben kunne beholde den belgiske trøje, selv om den skiftede skuldre."
+        },
+        {
+          "heading": false,
+          "text": "I 1987 kom Scharmin på det professionelle ADR-hold. Han vandt i Zottegem i 1988, og to år senere var han på podiet i det samme løb igen, denne gang som nummer tre."
+        },
+        {
+          "heading": false,
+          "text": "Man kan godt komme til at lukke resultatbogen dér omkring. Rækken af professionelle hold ud for hans navn slutter i 1991. Men længere nede på siden dukker der en førsteplads op i Gent–Staden i år 2000."
+        },
+        {
+          "heading": false,
+          "text": "Så var Scharmin tilbage i Vestflandern. Oostnieuwkerke, hvor han var kørt fra de andre fjorten år tidligere, hører til Staden kommune."
+        }
+      ]
+    },
+    "en": {
+      "title": "Scharmin won with Torhout, then on his own",
+      "year": "1986–2000",
+      "description": "On Wednesday Chris Scharmin had to make sure his Torhout team-mates could stay with him. On Sunday he won the Belgian amateur road title by just under a minute.",
+      "deck": "On Wednesday Chris Scharmin had to make sure his Torhout team-mates could stay with him. On Sunday he won the Belgian amateur road title by just under a minute.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "When Chris Scharmin came through for a turn in Leke in July 1986, the pace went up by five kilometres an hour."
+        },
+        {
+          "heading": false,
+          "text": "That’s how Belgian cycling writer Bernard Callens tells the story of the day W.S.C. Torhout sent five riders to the Belgian team time trial championship."
+        },
+        {
+          "heading": false,
+          "text": "Callens gives the team’s average speed to three decimal places. It was 47.418 kilometres an hour."
+        },
+        {
+          "heading": true,
+          "text": "The other four"
+        },
+        {
+          "heading": false,
+          "text": "It was 23 July. Riding with Scharmin were Marc Assez, Johan Devos, Jan Mattheus and Patrick Vanvyaene. By the time they were finished Torhout were Belgian champions."
+        },
+        {
+          "heading": false,
+          "text": "There is a small catch to being the strongest man in a team time trial. When he finishes his turn and swings off, the man who has just struggled to hold his wheel has to keep the pace up. A longer turn at the front can be a better bargain."
+        },
+        {
+          "heading": false,
+          "text": "The results give no clue as to how long Scharmin spent on the front each time that Wednesday."
+        },
+        {
+          "heading": false,
+          "text": "Four days later the Belgian amateur road championship took place in Oostnieuwkerke. Now he could go as fast as he liked."
+        },
+        {
+          "heading": true,
+          "text": "An attack announced in advance"
+        },
+        {
+          "heading": false,
+          "text": "According to Callens, Scharmin had even said beforehand where and when he would attack. That part belongs to club lore. The results simply tell us who won."
+        },
+        {
+          "heading": false,
+          "text": "Chris Scharmin did. Callens puts the gap at just under a minute. A year earlier Geert Vandewalle had won in Roosdaal. He too rode for W.S.C. Torhout. The club kept the Belgian jersey even as it changed shoulders."
+        },
+        {
+          "heading": false,
+          "text": "Scharmin joined the professional ADR squad in 1987. He won in Zottegem in 1988 and stood on the podium in the same race two years later, this time in third place."
+        },
+        {
+          "heading": false,
+          "text": "It would be easy to close the record book around there. The list of professional teams beside his name ends in 1991. Further down the page, though, a win in Gent–Staden turns up in 2000."
+        },
+        {
+          "heading": false,
+          "text": "Scharmin was back in West Flanders. Oostnieuwkerke, where he had ridden away from the others fourteen years earlier, is part of the municipality of Staden."
+        }
+      ]
+    },
+    "de": {
+      "title": "Scharmin siegte erst mit der Mannschaft, dann allein",
+      "year": "1986–2000",
+      "description": "Am Mittwoch musste Chris Scharmin darauf achten, dass die Vereinskameraden aus Torhout mitkamen. Am Sonntag gewann er die belgische Straßenmeisterschaft der Amateure mit knapp einer Minute Vorsprung.",
+      "deck": "Am Mittwoch musste Chris Scharmin darauf achten, dass die Vereinskameraden aus Torhout mitkamen. Am Sonntag gewann er die belgische Straßenmeisterschaft der Amateure mit knapp einer Minute Vorsprung.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Wenn Chris Scharmin im Juli 1986 in Leke die Führung übernahm, stieg das Tempo um fünf Stundenkilometer."
+        },
+        {
+          "heading": false,
+          "text": "So erzählt es der belgische Radsportautor Bernard Callens in seinem Bericht über den Tag, an dem der W.S.C. Torhout fünf Fahrer zur belgischen Meisterschaft im Mannschaftszeitfahren schickte."
+        },
+        {
+          "heading": false,
+          "text": "Den Schnitt der Mannschaft gibt Callens auf drei Nachkommastellen genau an. Er betrug 47,418 Kilometer pro Stunde."
+        },
+        {
+          "heading": true,
+          "text": "Die anderen vier"
+        },
+        {
+          "heading": false,
+          "text": "Es war der 23. Juli. Mit Scharmin fuhren Marc Assez, Johan Devos, Jan Mattheus und Patrick Vanvyaene. Als die fünf ihre Arbeit getan hatten, war Torhout belgischer Meister."
+        },
+        {
+          "heading": false,
+          "text": "Für den stärksten Mann im Mannschaftszeitfahren hat es einen kleinen Haken, schneller zu fahren als die anderen. Wenn er ausschert, muss ausgerechnet derjenige das Tempo halten, der eben noch Mühe hatte, an seinem Hinterrad zu bleiben. Da kann es sich eher lohnen, etwas länger vorn zu fahren."
+        },
+        {
+          "heading": false,
+          "text": "Wie lange Scharmin an diesem Mittwoch jeweils im Wind fuhr, geht aus der Ergebnisliste nicht hervor."
+        },
+        {
+          "heading": false,
+          "text": "Vier Tage später fand in Oostnieuwkerke die belgische Straßenmeisterschaft der Amateure statt. Nun durfte er so schnell fahren, wie er wollte."
+        },
+        {
+          "heading": true,
+          "text": "Ein Antritt mit Ansage"
+        },
+        {
+          "heading": false,
+          "text": "Laut Callens hatte Scharmin sogar vorher angekündigt, wo und wann er antreten würde. Das gehört zur Vereinsgeschichte. In der Ergebnisliste steht einfach, wer gewonnen hat."
+        },
+        {
+          "heading": false,
+          "text": "Es war Chris Scharmin. Knapp eine Minute lag er laut Callens vor den Verfolgern. Im Vorjahr hatte Geert Vandewalle in Roosdaal gewonnen. Auch er fuhr für den W.S.C. Torhout. Das belgische Trikot wechselte die Schultern und blieb im Verein."
+        },
+        {
+          "heading": false,
+          "text": "1987 wechselte Scharmin zur Profimannschaft ADR. 1988 gewann er in Zottegem. Zwei Jahre später stand er beim selben Rennen erneut auf dem Podium, diesmal als Dritter."
+        },
+        {
+          "heading": false,
+          "text": "Hier könnte man das Ergebnisbuch leicht zuklappen. Die Liste seiner Profiteams endet 1991. Weiter unten auf der Seite taucht allerdings im Jahr 2000 ein Sieg bei Gent–Staden auf."
+        },
+        {
+          "heading": false,
+          "text": "Scharmin war wieder in Westflandern. Oostnieuwkerke, wo er den anderen vierzehn Jahre zuvor davongefahren war, gehört zur Gemeinde Staden."
+        }
+      ]
+    },
+    "image": photo23_0,
+    "hero": {
+      "image": photo23_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "AI-genereret illustration inspireret af Chris Scharmins solosejr i Vestflandern i 1986. Rytteren er anonym, og landskabet er frit fortolket.",
+      "altDa": "En enlig rytter i gul trøje og hvid kasket kører ad en smal vej mellem marker.",
+      "creditEn": "TEOB 10",
+      "captionEn": "AI-generated illustration inspired by Chris Scharmin’s solo victory in West Flanders in 1986. The rider is anonymous and the landscape is imagined.",
+      "altEn": "A lone cyclist in a yellow jersey and white cap rides along a narrow road between fields.",
+      "creditDe": "TEOB 10",
+      "captionDe": "KI-generierte Illustration nach Chris Scharmins Solosieg in Westflandern 1986. Der Fahrer ist anonym, die Landschaft frei gestaltet.",
+      "altDe": "Ein einzelner Fahrer im gelben Trikot mit weißer Rennmütze fährt auf einer schmalen Straße zwischen Feldern."
+    }
+  },
+  "mills-vaeltepeter-sikkerhedscykel": {
+    "id": "hist-000520",
+    "slug": "mills-vaeltepeter-sikkerhedscykel",
+    "date": "2027-01-10",
+    "year": "1886–1891",
+    "period": "1800-1899",
+    "periods": [
+      "1800-1899"
+    ],
+    "track": "mechanics",
+    "images": [],
+    "da": {
+      "title": "Mills kørte hurtigere og beholdt sin gamle rekord",
+      "year": "1886–1891",
+      "description": "I 1891 kørte George Pilkington Mills fra Land’s End til John o’ Groats 14 timer og 28 minutter hurtigere end i 1886. Hans første tid blev stående i rekordbogen.",
+      "deck": "I 1891 kørte George Pilkington Mills fra Land’s End til John o’ Groats 14 timer og 28 minutter hurtigere end i 1886. Hans første tid blev stående i rekordbogen.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Klokken kvart i to om natten den 10. juli 1886 kom der to cykellygter over den sidste bakketop oven for hotellet i John o’ Groats. Den ene tilhørte Lawrence Fletcher. Den anden sad på den cykel, som hele selskabet havde ventet på."
+        },
+        {
+          "heading": false,
+          "text": "Det er sådan, David Birchall fra Anfield Bicycle Club beskriver afslutningen på klubkammeraten G. P. Mills’ tur gennem Storbritannien. Fletcher var fulgtes med ham det sidste stykke. Ved hotellet stod en lille flok af dem, som havde hjulpet undervejs."
+        },
+        {
+          "heading": false,
+          "text": "I rekordbogen var der kun brug for det ene navn."
+        },
+        {
+          "heading": true,
+          "text": "Nogen måtte kende vejen"
+        },
+        {
+          "heading": false,
+          "text": "Mills var kørt fra Land’s End i Cornwall ved midnat den 5. juli. Under sig havde han en væltepeter af mærket Humber. Forhjulet var på 53 tommer med jernfælg og massivt dæk. Med pedalerne direkte på forakslen kom han godt fire meter frem for hver omgang, han trådte rundt."
+        },
+        {
+          "heading": false,
+          "text": "Det var et pænt langt skridt. Til gengæld skulle han sidde oven over det hjul, der tog de første stød fra hjulspor og huller i vejen. Inde i byerne var der brosten og sporvognsskinner at tage sig i agt for."
+        },
+        {
+          "heading": false,
+          "text": "I Cheshire og Lancashire var Mills selv stedkendt. Andre steder havde klubben sørget for lokale vejvisere på cykel. De fulgtes med ham et stykke og kunne så vende hjem. Mills skulle videre. Andre sørgede for mad og fandt steder, hvor han kunne sove lidt."
+        },
+        {
+          "heading": false,
+          "text": "Nordpå kom han over Shap og videre til Edinburgh. Lokale folk fulgte ham gennem byen. Over Forth måtte han med færgen. Nord for Perth fik han kulde og modvind gennem Grampianbjergene, og selv efter Inverness havde han endnu to færger at nå, ved Kessock og Meikle."
+        },
+        {
+          "heading": false,
+          "text": "Da de to lygter dukkede op ved hotellet, var der gået fem døgn, en time og 45 minutter."
+        },
+        {
+          "heading": true,
+          "text": "Nu trak kæden baghjulet"
+        },
+        {
+          "heading": false,
+          "text": "I 1891 gjorde Mills turen på en anden Humber. På sikkerhedscyklen trak pedalerne baghjulet gennem en kæde. Ved at sætte en stor klinge foran og et mindre tandhjul bagpå kunne man få baghjulet til at dreje flere gange for hver omgang med pedalerne."
+        },
+        {
+          "heading": false,
+          "text": "Så kunne man nå lige så langt på en pedalomdrejning uden at sidde øverst på et 53-tommers hjul."
+        },
+        {
+          "heading": false,
+          "text": "Mills brugte fire døgn, 11 timer og 17 minutter. De 14 timer og 28 minutter, han havde sparet, kan man regne ud på bagsiden af en kuvert. Hvor mange af dem der sad i cyklen, er straks vanskeligere at svare på. Der var fem år mellem turene. Bare en færge, der lige var sejlet, kunne få indflydelse på regnestykket."
+        },
+        {
+          "heading": false,
+          "text": "Da sikkerhedscyklen overtog vejene, lukkede man ifølge Birchall rekordlisten for væltepeterne. Den sidste tid på listen var stadig Mills’ fra den nat, han kom over bakken sammen med Fletcher."
+        }
+      ]
+    },
+    "en": {
+      "title": "Mills went faster and kept his old record",
+      "year": "1886–1891",
+      "description": "In 1891 George Pilkington Mills rode from Land’s End to John o’ Groats 14 hours and 28 minutes faster than in 1886. His old time stayed in the record book.",
+      "deck": "In 1891 George Pilkington Mills rode from Land’s End to John o’ Groats 14 hours and 28 minutes faster than in 1886. His old time stayed in the record book.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "At a quarter to two in the morning on 10 July 1886 two bicycle lamps came over the last rise above the hotel at John o’ Groats. One belonged to Lawrence Fletcher. The other was on the bicycle the whole party had been waiting for."
+        },
+        {
+          "heading": false,
+          "text": "That is how David Birchall of the Anfield Bicycle Club describes the finish of fellow member G. P. Mills’s ride the length of Britain. Fletcher had accompanied him on the last stretch. A small group of those who had helped along the way were waiting at the hotel."
+        },
+        {
+          "heading": false,
+          "text": "The record book needed just one name."
+        },
+        {
+          "heading": true,
+          "text": "Somebody had to know the way"
+        },
+        {
+          "heading": false,
+          "text": "Mills had left Land’s End in Cornwall at midnight on 5 July. He was riding a Humber penny-farthing with a 53-inch front wheel, an iron rim and a solid tyre. With the pedals fixed directly to the front axle he covered a little over four metres with each revolution."
+        },
+        {
+          "heading": false,
+          "text": "It was a handsome stride. The price was a seat directly above the wheel that took the first blow from every rut and pothole. In town there were cobbles and tramlines to watch out for."
+        },
+        {
+          "heading": false,
+          "text": "In Cheshire and Lancashire Mills knew his way around. Elsewhere the club arranged for local cyclists to guide him. After a stretch in his company they could turn for home. Mills had to carry on. Others saw to the food and found places where he could snatch a little sleep."
+        },
+        {
+          "heading": false,
+          "text": "Heading north he climbed Shap and rode on to Edinburgh. Local riders took him through the city. He crossed the Forth by ferry. Beyond Perth he ran into cold and headwinds through the Grampians. Even after Inverness he had two more ferries to catch, at Kessock and Meikle."
+        },
+        {
+          "heading": false,
+          "text": "By the time the two lamps appeared above the hotel, five days, one hour and 45 minutes had elapsed."
+        },
+        {
+          "heading": true,
+          "text": "A chain to drive the rear wheel"
+        },
+        {
+          "heading": false,
+          "text": "In 1891 Mills made the journey on another Humber. On the safety bicycle the pedals drove the rear wheel by means of a chain. A large chainring in front and a smaller sprocket at the back could turn the rear wheel several times for each turn of the pedals."
+        },
+        {
+          "heading": false,
+          "text": "You could cover just as much ground with one turn of the pedals without perching on a 53-inch wheel."
+        },
+        {
+          "heading": false,
+          "text": "Mills took four days, 11 hours and 17 minutes. You can work out the saving of 14 hours and 28 minutes on the back of an envelope. How much of it was down to the machine is rather harder to say. Five years separated the rides. A ferry that had just left could upset the arithmetic all on its own."
+        },
+        {
+          "heading": false,
+          "text": "As the safety took over the roads, Birchall writes, the record book for penny-farthings was closed. The last time on the list was still the one Mills set the night he came over the hill with Fletcher."
+        }
+      ]
+    },
+    "de": {
+      "title": "Mills fuhr schneller und behielt seinen alten Rekord",
+      "year": "1886–1891",
+      "description": "1891 fuhr George Pilkington Mills von Land’s End nach John o’ Groats 14 Stunden und 28 Minuten schneller als 1886. Seine alte Zeit blieb im Rekordbuch.",
+      "deck": "1891 fuhr George Pilkington Mills von Land’s End nach John o’ Groats 14 Stunden und 28 Minuten schneller als 1886. Seine alte Zeit blieb im Rekordbuch.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Am 10. Juli 1886 um Viertel vor zwei in der Nacht erschienen zwei Fahrradlampen auf der letzten Anhöhe über dem Hotel in John o’ Groats. Die eine gehörte Lawrence Fletcher. Die andere saß an dem Rad, auf das die ganze Gesellschaft wartete."
+        },
+        {
+          "heading": false,
+          "text": "So beschreibt David Birchall vom Anfield Bicycle Club das Ende der Fahrt seines Vereinskameraden G. P. Mills durch Großbritannien. Fletcher hatte ihn auf dem letzten Stück begleitet. Am Hotel wartete eine kleine Gruppe von Helfern, die ihn unterwegs unterstützt hatten."
+        },
+        {
+          "heading": false,
+          "text": "Im Rekordbuch war nur ein Name nötig."
+        },
+        {
+          "heading": true,
+          "text": "Einer musste den Weg kennen"
+        },
+        {
+          "heading": false,
+          "text": "Mills war am 5. Juli um Mitternacht in Land’s End in Cornwall aufgebrochen. Er fuhr ein Hochrad von Humber. Das Vorderrad maß 53 Zoll und hatte eine Eisenfelge mit Vollgummireifen. Die Pedale saßen direkt an der Vorderachse. Mit jeder Umdrehung legte Mills gut vier Meter zurück."
+        },
+        {
+          "heading": false,
+          "text": "Das war ein stattlicher Schritt. Dafür saß er unmittelbar über dem Rad, das jeden Schlag aus den Spurrillen und Schlaglöchern zuerst abbekam. In den Städten musste er auf Kopfsteinpflaster und Straßenbahnschienen achten."
+        },
+        {
+          "heading": false,
+          "text": "In Cheshire und Lancashire kannte Mills selbst den Weg. Anderswo hatte der Verein ortskundige Radfahrer gebeten, ihn zu begleiten. Nach einer Weile konnten sie wieder umkehren. Mills musste weiter. Andere kümmerten sich um das Essen und suchten ihm ein Quartier für eine kurze Ruhepause."
+        },
+        {
+          "heading": false,
+          "text": "Über Shap ging es nach Edinburgh. Einheimische Fahrer lotsten ihn durch die Stadt. Über den Forth nahm er die Fähre. Nördlich von Perth machten ihm in den Grampians Kälte und Gegenwind zu schaffen. Selbst hinter Inverness musste er noch zwei Fähren erreichen, bei Kessock und bei Meikle."
+        },
+        {
+          "heading": false,
+          "text": "Als die beiden Lampen oberhalb des Hotels auftauchten, waren fünf Tage, eine Stunde und 45 Minuten vergangen."
+        },
+        {
+          "heading": true,
+          "text": "Eine Kette fürs Hinterrad"
+        },
+        {
+          "heading": false,
+          "text": "1891 fuhr Mills die Strecke auf einem anderen Humber. Beim Sicherheitsniederrad trieben die Pedale über eine Kette das Hinterrad an. Mit einem großen Kettenblatt vorn und einem kleineren Ritzel hinten konnte sich das Hinterrad bei jeder Kurbelumdrehung mehrmals drehen."
+        },
+        {
+          "heading": false,
+          "text": "So kam man mit einer Kurbelumdrehung ebenso weit, ohne oben auf einem 53-Zoll-Rad sitzen zu müssen."
+        },
+        {
+          "heading": false,
+          "text": "Mills brauchte vier Tage, elf Stunden und 17 Minuten. Die Ersparnis von 14 Stunden und 28 Minuten lässt sich auf einem Briefumschlag ausrechnen. Welchen Anteil das Rad daran hatte, ist schwerer zu sagen. Zwischen den Fahrten lagen fünf Jahre. Schon eine Fähre, die gerade abgelegt hatte, konnte die Rechnung durcheinanderbringen."
+        },
+        {
+          "heading": false,
+          "text": "Als sich das Niederrad durchsetzte, wurde laut Birchall die Rekordliste der Hochräder geschlossen. Ganz oben stand immer noch die Zeit aus jener Nacht, in der Mills mit Fletcher über die Kuppe gekommen war."
+        }
+      ]
+    },
+    "image": photo24_0,
+    "hero": {
+      "image": photo24_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:George_Pilkington_Mills,_Winner_of_Bordeaux-Paris_1891,_Le_Petit_Journal_25_Mai.png",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "creditDa": "Le Petit Journal / Wikimedia Commons",
+      "captionDa": "George Pilkington Mills i Le Petit Journal i 1891. Det år slog han sin tid fra 1886 på en sikkerhedscykel.",
+      "altDa": "Avistegning af Mills i profil med en lille kasket på hovedet.",
+      "creditEn": "Le Petit Journal / Wikimedia Commons",
+      "captionEn": "George Pilkington Mills in Le Petit Journal in 1891, the year he beat his 1886 time on a safety bicycle.",
+      "altEn": "Newspaper drawing of Mills in profile wearing a small cap.",
+      "creditDe": "Le Petit Journal / Wikimedia Commons",
+      "captionDe": "George Pilkington Mills in Le Petit Journal von 1891. In diesem Jahr unterbot er auf einem Niederrad seine Zeit von 1886.",
+      "altDe": "Zeitungszeichnung von Mills im Profil mit einer kleinen Schirmmütze."
+    }
+  },
+  "uae-tour-jebel-hafeet-2027": {
+    "id": "hist-000694",
+    "slug": "uae-tour-jebel-hafeet-2027",
+    "date": "2027-01-10",
+    "year": "2026–2027",
+    "period": "2020-2029",
+    "periods": [
+      "2020-2029"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Tolv sekunder på det samme bjerg",
+      "year": "2026–2027",
+      "description": "Elisa Longo Borghini og Isaac del Toro vandt hver sin etape på Jebel Hafeet i 2026 med samme forspring. For Longo Borghini var løbet forbi. Del Toro havde 149 kilometer igen.",
+      "deck": "Elisa Longo Borghini og Isaac del Toro vandt hver sin etape på Jebel Hafeet i 2026 med samme forspring. For Longo Borghini var løbet forbi. Del Toro havde 149 kilometer igen.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Da Monica Trinca Colonel kom op over målstregen på Jebel Hafeet søndag den 8. februar, var der gået 12 sekunder, siden en anden italiener havde passeret den."
+        },
+        {
+          "heading": false,
+          "text": "Tretten dage senere nåede australieren Luke Plapp frem til samme sted. Også han var 12 sekunder for sent på den."
+        },
+        {
+          "heading": false,
+          "text": "Trinca Colonel blev nummer to både på etapen og i UAE Tour. Plapp blev nummer to på etapen og nummer tre samlet. Imellem ham og vinderen stod en mand, der slet ikke var blandt de tre første på etapen."
+        },
+        {
+          "heading": true,
+          "text": "Først kvinderne"
+        },
+        {
+          "heading": false,
+          "text": "I UCI’s kalender for 2027 står kvindernes UAE Tour til 3.–6. februar og mændenes til 15.–21. februar. Også i 2026 kørte kvinderne fire dage og mændene syv."
+        },
+        {
+          "heading": false,
+          "text": "Kvindernes fjerde og sidste etape var på 156 kilometer. Oppe på Jebel Hafeet tog Elisa Longo Borghini både etapen og løbet. Trinca Colonel fulgte efter, og to sekunder senere kom nederlandske Femke de Vries."
+        },
+        {
+          "heading": false,
+          "text": "På sejrsskamlen stod de tre i samme rækkefølge to gange. Men da man gjorde tiderne op for alle fire dage, var afstanden mellem nummer to og tre skrumpet til ét sekund. Trinca Colonel var 16 sekunder efter Longo Borghini, De Vries 17."
+        },
+        {
+          "heading": true,
+          "text": "Manden i den røde trøje"
+        },
+        {
+          "heading": false,
+          "text": "Da mændene nåede til foden af samme bjerg, havde italienske Antonio Tiberi den røde førertrøje. Mexicaneren Isaac del Toro havde ved etapens start 21 sekunder at hente på ham."
+        },
+        {
+          "heading": false,
+          "text": "På de sidste 10,8 kilometer stiger vejen i gennemsnit 6,6 procent. Del Toro fortalte bagefter, at det første forsøg på at komme fri af Tiberi ikke var lykkedes. Så måtte han prøve igen."
+        },
+        {
+          "heading": false,
+          "text": "Han vandt. Efter de 12 sekunder til Plapp gik der yderligere ni, inden østrigeren Felix Gall kom ind som nummer tre. Dermed var der gået præcis de 21 sekunder, som Tiberi havde haft i banken om morgenen. Og italieneren var endnu ikke i mål."
+        },
+        {
+          "heading": false,
+          "text": "Da tider og bonussekunder var gjort op, førte Del Toro med 20 sekunder foran Tiberi. Plapp var nummer tre."
+        },
+        {
+          "heading": false,
+          "text": "Longo Borghini havde sikret sig den samlede sejr på toppen af Jebel Hafeet. Del Toro måtte forsvare sin i yderligere 149 kilometer. Først da Jonathan Milan vandt spurten i Abu Dhabi dagen efter, var Del Toros samlede sejr i hus."
+        }
+      ]
+    },
+    "en": {
+      "title": "Twelve seconds on the same mountain",
+      "year": "2026–2027",
+      "description": "Elisa Longo Borghini and Isaac del Toro won stages on Jebel Hafeet by the same margin in 2026. Longo Borghini’s race was over. Del Toro had 149 kilometres left to ride.",
+      "deck": "Elisa Longo Borghini and Isaac del Toro won stages on Jebel Hafeet by the same margin in 2026. Longo Borghini’s race was over. Del Toro had 149 kilometres left to ride.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "When Monica Trinca Colonel crossed the line on Jebel Hafeet on Sunday 8 February, another Italian had been there for 12 seconds."
+        },
+        {
+          "heading": false,
+          "text": "Thirteen days later Australia’s Luke Plapp reached the same spot. He too was 12 seconds late."
+        },
+        {
+          "heading": false,
+          "text": "Trinca Colonel finished second on the stage and second overall in the UAE Tour. Plapp was second on the stage and third overall. The man between him and the winner had missed out on the stage podium altogether."
+        },
+        {
+          "heading": true,
+          "text": "The women go first"
+        },
+        {
+          "heading": false,
+          "text": "The UCI calendar lists the 2027 UAE Tour Women for 3–6 February and the men’s race for 15–21 February. In 2026, too, the women raced for four days and the men for seven."
+        },
+        {
+          "heading": false,
+          "text": "The women’s fourth and final stage covered 156 kilometres. On Jebel Hafeet Elisa Longo Borghini won both the stage and the race. Trinca Colonel followed and two seconds later came Dutch rider Femke de Vries."
+        },
+        {
+          "heading": false,
+          "text": "The three stood on the podium in the same order twice. Yet once the times for all four days had been added up, the gap between second and third had shrunk to one second. Trinca Colonel was 16 seconds behind Longo Borghini, De Vries 17."
+        },
+        {
+          "heading": true,
+          "text": "The man in red"
+        },
+        {
+          "heading": false,
+          "text": "When the men reached the foot of the same mountain, Italy’s Antonio Tiberi was wearing the red leader’s jersey. Mexico’s Isaac del Toro had started the stage with 21 seconds to make up on him."
+        },
+        {
+          "heading": false,
+          "text": "The final 10.8 kilometres rise at an average of 6.6 per cent. Del Toro explained afterwards that his first attempt to shake off Tiberi had failed. He had to try again."
+        },
+        {
+          "heading": false,
+          "text": "He won. After the 12 seconds to Plapp, another nine went by before Austria’s Felix Gall took third. Exactly 21 seconds had now elapsed, the entire advantage Tiberi had held that morning. The Italian had yet to finish."
+        },
+        {
+          "heading": false,
+          "text": "Once times and bonuses were counted, Del Toro led Tiberi by 20 seconds. Plapp was third."
+        },
+        {
+          "heading": false,
+          "text": "Longo Borghini had secured overall victory at the summit. Del Toro had to defend his jersey for another 149 kilometres. His race ended the next day in Abu Dhabi, with Jonathan Milan winning the sprint and Del Toro the UAE Tour."
+        }
+      ]
+    },
+    "de": {
+      "title": "Zwölf Sekunden am selben Berg",
+      "year": "2026–2027",
+      "description": "Elisa Longo Borghini und Isaac del Toro gewannen 2026 am Jebel Hafeet mit demselben Vorsprung. Für Longo Borghini war die Rundfahrt zu Ende. Del Toro hatte noch 149 Kilometer vor sich.",
+      "deck": "Elisa Longo Borghini und Isaac del Toro gewannen 2026 am Jebel Hafeet mit demselben Vorsprung. Für Longo Borghini war die Rundfahrt zu Ende. Del Toro hatte noch 149 Kilometer vor sich.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Als Monica Trinca Colonel am Sonntag, dem 8. Februar, auf dem Jebel Hafeet über die Ziellinie fuhr, war eine andere Italienerin schon seit zwölf Sekunden im Ziel."
+        },
+        {
+          "heading": false,
+          "text": "Dreizehn Tage später erreichte der Australier Luke Plapp dieselbe Stelle. Auch er kam zwölf Sekunden zu spät."
+        },
+        {
+          "heading": false,
+          "text": "Trinca Colonel wurde Etappenzweite und Zweite der UAE Tour. Plapp belegte auf der Etappe Platz zwei und in der Gesamtwertung Platz drei. Zwischen ihm und dem Sieger lag ein Fahrer, der am Berg gar nicht auf dem Etappenpodium gestanden hatte."
+        },
+        {
+          "heading": true,
+          "text": "Die Frauen fahren zuerst"
+        },
+        {
+          "heading": false,
+          "text": "Im UCI-Kalender 2027 ist die UAE Tour Women vom 3. bis 6. Februar angesetzt, das Rennen der Männer vom 15. bis 21. Februar. Auch 2026 fuhren die Frauen vier Tage und die Männer sieben."
+        },
+        {
+          "heading": false,
+          "text": "Die vierte und letzte Etappe der Frauen war 156 Kilometer lang. Auf dem Jebel Hafeet gewann Elisa Longo Borghini die Etappe und die Rundfahrt. Trinca Colonel folgte, zwei Sekunden später kam die Niederländerin Femke de Vries."
+        },
+        {
+          "heading": false,
+          "text": "Zweimal standen die drei in derselben Reihenfolge auf dem Podium. Als man die Zeiten aller vier Tage zusammenzählte, war der Abstand zwischen Platz zwei und drei allerdings auf eine Sekunde geschrumpft. Trinca Colonel lag 16 Sekunden hinter Longo Borghini, De Vries 17."
+        },
+        {
+          "heading": true,
+          "text": "Der Mann im Roten Trikot"
+        },
+        {
+          "heading": false,
+          "text": "Als die Männer den Fuß desselben Berges erreichten, trug der Italiener Antonio Tiberi das Rote Trikot. Der Mexikaner Isaac del Toro hatte zu Beginn der Etappe 21 Sekunden Rückstand auf ihn."
+        },
+        {
+          "heading": false,
+          "text": "Die letzten 10,8 Kilometer steigen im Schnitt um 6,6 Prozent an. Del Toro erzählte hinterher, dass er Tiberi beim ersten Antritt nicht hatte abschütteln können. Also musste er es noch einmal versuchen."
+        },
+        {
+          "heading": false,
+          "text": "Er gewann. Nach den zwölf Sekunden bis zu Plapps Ankunft vergingen weitere neun, bis der Österreicher Felix Gall als Dritter ins Ziel kam. Damit waren genau die 21 Sekunden verstrichen, die Tiberi am Morgen Vorsprung gehabt hatte. Der Italiener war noch unterwegs."
+        },
+        {
+          "heading": false,
+          "text": "Als die Zeiten und Bonifikationen verrechnet waren, führte Del Toro mit 20 Sekunden vor Tiberi. Plapp lag an dritter Stelle."
+        },
+        {
+          "heading": false,
+          "text": "Longo Borghinis Gesamtsieg hatte auf dem Gipfel festgestanden. Del Toro musste sein Trikot noch 149 Kilometer verteidigen. Am nächsten Tag in Abu Dhabi gewann Jonathan Milan den Sprint und Del Toro die Rundfahrt."
+        }
+      ]
+    },
+    "image": photo25_0,
+    "hero": {
+      "image": photo25_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:2021_AGR_finish_Elisa_Longo_Borghini4.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creditDa": "Hoebele / Wikimedia Commons",
+      "captionDa": "Elisa Longo Borghini efter Amstel Gold Race i 2021. Fem år senere vandt hun på Jebel Hafeet med 12 sekunder.",
+      "altDa": "Elisa Longo Borghini står ved sin cykel med en flaske i hånden og solbriller på.",
+      "creditEn": "Hoebele / Wikimedia Commons",
+      "captionEn": "Elisa Longo Borghini after the 2021 Amstel Gold Race. Five years later she won on Jebel Hafeet by 12 seconds.",
+      "altEn": "Elisa Longo Borghini wearing sunglasses and holding a bottle beside her bike.",
+      "creditDe": "Hoebele / Wikimedia Commons",
+      "captionDe": "Elisa Longo Borghini nach dem Amstel Gold Race 2021. Fünf Jahre später gewann sie am Jebel Hafeet mit zwölf Sekunden Vorsprung.",
+      "altDe": "Elisa Longo Borghini mit Sonnenbrille und einer Flasche in der Hand neben ihrem Rad."
+    }
+  },
+  "walter-ruett-joe-fogler": {
+    "id": "hist-000383",
+    "slug": "walter-ruett-joe-fogler",
+    "date": "2027-01-11",
+    "year": "1907–1964",
+    "period": "1900-1920",
+    "periods": [
+      "1900-1920"
+    ],
+    "track": "people",
+    "images": [],
+    "da": {
+      "title": "Først slog Rütt Fogler, så vandt de sammen",
+      "year": "1907–1964",
+      "description": "I 1907 tabte Joe Fogler fra Brooklyn den sidste spurt i New York til Walter Rütt. Fem år senere vandt tyskeren igen. Denne gang kunne Fogler køre med på æresrunden.",
+      "deck": "I 1907 tabte Joe Fogler fra Brooklyn den sidste spurt i New York til Walter Rütt. Fem år senere vandt tyskeren igen. Denne gang kunne Fogler køre med på æresrunden.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Klokken var lidt over elleve lørdag aften den 14. december 1907. Efter seks dages cykelløb i Madison Square Garden lå de to mænd side om side."
+        },
+        {
+          "heading": false,
+          "text": "Sådan lå de endnu, da spurten begyndte, skrev The New York Times dagen efter. På stregen var tyskeren først."
+        },
+        {
+          "heading": false,
+          "text": "Der var en mand mere, der havde vundet. Hollænderen John Stol havde kørt med Rütt hele ugen. De to havde prøvet sig på banen i New York allerede året før. Nu vandt de sammen for første gang."
+        },
+        {
+          "heading": true,
+          "text": "En engelsk mile"
+        },
+        {
+          "heading": false,
+          "text": "I 1909 vandt Rütt i New York med australieren Jackie Clark. I december 1912 hed makkeren Joe Fogler."
+        },
+        {
+          "heading": false,
+          "text": "Denne gang gjaldt det en engelsk mile til sidst. Fogler havde allerede gjort sin del af arbejdet. Nu kunne han overlade det til Rütt at skaffe dem begge to førstepræmien."
+        },
+        {
+          "heading": false,
+          "text": "Rütt vandt spurten. I avisen East Oregonian står Rütt og Fogler øverst på resultatlisten. Rütts tidligere makker Clark blev nummer tre med Hill. På ottendepladsen finder man Perchicot og Egg."
+        },
+        {
+          "heading": false,
+          "text": "Franskmanden André Perchicot skulle Rütt få mere med at gøre den følgende sommer. Denne gang havde ingen af dem en makker."
+        },
+        {
+          "heading": true,
+          "text": "Ellegaard åbner"
+        },
+        {
+          "heading": false,
+          "text": "I august 1913 blev der kørt VM i sprint på banen i Lindenau i Leipzig. Rütt havde i løbet af sæsonen vundet de store sprinterløb i Paris, København og Berlin. Alligevel var der én i finalen, som vidste betydeligt mere om at blive verdensmester end han selv."
+        },
+        {
+          "heading": false,
+          "text": "Thorvald Ellegaard havde prøvet det seks gange. Den tredje mand i finalen var Perchicot."
+        },
+        {
+          "heading": false,
+          "text": "De måtte starte to gange. Ifølge den tyske beretning om Rütt var der gået et dæk på Ellegaards cykel. Da de endelig kom til afgørelsen, var det danskeren, der åbnede spurten med 300 meter igen. Rütt hentede ham og gik forbi. Ellegaard fik sølv og Perchicot bronze."
+        },
+        {
+          "heading": false,
+          "text": "Guldmedaljen kom nu alligevel til Danmark. Det tog lidt tid. Efter Walter Rütts begravelse i 1964 fik hans søn Orla medaljen i sin varetægt. Han tog den med hjem til det land, hvor han havde bosat sig."
+        }
+      ]
+    },
+    "en": {
+      "title": "Rütt beat Fogler, then they won together",
+      "year": "1907–1964",
+      "description": "In 1907 Brooklyn’s Joe Fogler lost the last sprint of the New York Six to Walter Rütt. Five years later the German won again. This time Fogler could join him on the lap of honour.",
+      "deck": "In 1907 Brooklyn’s Joe Fogler lost the last sprint of the New York Six to Walter Rütt. Five years later the German won again. This time Fogler could join him on the lap of honour.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "It was just after eleven on Saturday night, 14 December 1907. After six days of racing at Madison Square Garden the two men were riding shoulder to shoulder."
+        },
+        {
+          "heading": false,
+          "text": "They were still level as the sprint began, according to the following day’s New York Times. At the line the German was ahead."
+        },
+        {
+          "heading": false,
+          "text": "One other man had won. John Stol of the Netherlands had been riding with Rütt all week. The two had already tried their luck on the New York track the previous year. Now they had their first win there together."
+        },
+        {
+          "heading": true,
+          "text": "One last mile"
+        },
+        {
+          "heading": false,
+          "text": "In 1909 Rütt won in New York with Australia’s Jackie Clark. In December 1912 his partner was Joe Fogler."
+        },
+        {
+          "heading": false,
+          "text": "This time the race came down to a final mile. Fogler had done his share of the work. He could now leave it to Rütt to secure first prize for both of them."
+        },
+        {
+          "heading": false,
+          "text": "Rütt won the sprint. The results in the East Oregonian put Rütt and Fogler first. Rütt’s former partner Clark was third with Hill. In eighth place were Perchicot and Egg."
+        },
+        {
+          "heading": false,
+          "text": "Rütt would see more of the Frenchman André Perchicot the following summer. This time neither had a partner."
+        },
+        {
+          "heading": true,
+          "text": "Ellegaard goes first"
+        },
+        {
+          "heading": false,
+          "text": "In August 1913 the world sprint championship took place on the track at Lindenau in Leipzig. Rütt had already won the big sprints in Paris, Copenhagen and Berlin that season. Even so, one man in the final knew considerably more about becoming world champion than he did."
+        },
+        {
+          "heading": false,
+          "text": "Thorvald Ellegaard had done it six times. The third man in the final was Perchicot."
+        },
+        {
+          "heading": false,
+          "text": "They had to start twice. The German account of Rütt’s career puts the restart down to a puncture on Ellegaard’s machine. When it finally came to the sprint, the Dane opened up with 300 metres to go. Rütt caught him and went past. Ellegaard took silver and Perchicot bronze."
+        },
+        {
+          "heading": false,
+          "text": "The gold medal made its way to Denmark after all. It took a while. After Walter Rütt’s funeral in 1964 the medal was entrusted to his son Orla. He took it home to the country where he had settled."
+        }
+      ]
+    },
+    "de": {
+      "title": "Erst schlug Rütt Fogler, dann gewannen sie zusammen",
+      "year": "1907–1964",
+      "description": "1907 verlor Joe Fogler aus Brooklyn den Schlussspurt beim New Yorker Sechstagerennen gegen Walter Rütt. Fünf Jahre später gewann der Deutsche wieder. Diesmal durfte Fogler mit auf die Ehrenrunde.",
+      "deck": "1907 verlor Joe Fogler aus Brooklyn den Schlussspurt beim New Yorker Sechstagerennen gegen Walter Rütt. Fünf Jahre später gewann der Deutsche wieder. Diesmal durfte Fogler mit auf die Ehrenrunde.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Es war kurz nach elf am Samstagabend, dem 14. Dezember 1907. Nach sechs Tagen im Madison Square Garden fuhren die beiden Seite an Seite."
+        },
+        {
+          "heading": false,
+          "text": "Noch zu Beginn des Sprints lagen sie gleichauf, berichtete die New York Times am nächsten Tag. Auf der Ziellinie lag der Deutsche vorn."
+        },
+        {
+          "heading": false,
+          "text": "Ein weiterer Mann hatte gewonnen. Der Niederländer John Stol war die ganze Woche mit Rütt gefahren. Schon im Vorjahr hatten die beiden auf der New Yorker Bahn ihr Glück versucht. Jetzt gelang ihnen dort der erste gemeinsame Sieg."
+        },
+        {
+          "heading": true,
+          "text": "Eine letzte Meile"
+        },
+        {
+          "heading": false,
+          "text": "1909 gewann Rütt in New York mit dem Australier Jackie Clark. Im Dezember 1912 hieß sein Partner Joe Fogler."
+        },
+        {
+          "heading": false,
+          "text": "Diesmal ging es zum Schluss über eine englische Meile. Fogler hatte seinen Teil der Arbeit getan. Jetzt konnte er es Rütt überlassen, den ersten Preis für beide zu holen."
+        },
+        {
+          "heading": false,
+          "text": "Rütt gewann den Spurt. In der Ergebnisliste des East Oregonian stehen Rütt und Fogler ganz oben. Rütts früherer Partner Clark wurde mit Hill Dritter. Auf Platz acht folgen Perchicot und Egg."
+        },
+        {
+          "heading": false,
+          "text": "Mit dem Franzosen André Perchicot sollte Rütt im nächsten Sommer noch einmal zu tun bekommen. Diesmal hatten beide keinen Partner."
+        },
+        {
+          "heading": true,
+          "text": "Ellegaard tritt an"
+        },
+        {
+          "heading": false,
+          "text": "Im August 1913 wurde auf der Bahn in Leipzig-Lindenau die Weltmeisterschaft der Flieger ausgetragen. Rütt hatte in dieser Saison die Großen Preise von Paris, Kopenhagen und Berlin gewonnen. Trotzdem kannte sich einer im Endlauf mit dem Gewinn einer Weltmeisterschaft erheblich besser aus als er."
+        },
+        {
+          "heading": false,
+          "text": "Thorvald Ellegaard hatte es schon sechsmal geschafft. Der dritte Mann im Endlauf war Perchicot."
+        },
+        {
+          "heading": false,
+          "text": "Zweimal mussten sie an den Start. Laut Rütts deutscher Biografie hatte Ellegaard einen Reifenschaden. Als es schließlich zur Entscheidung kam, eröffnete der Däne 300 Meter vor dem Ziel den Spurt. Rütt holte ihn ein und zog vorbei. Ellegaard gewann Silber, Perchicot Bronze."
+        },
+        {
+          "heading": false,
+          "text": "Die Goldmedaille kam schließlich doch nach Dänemark. Es dauerte nur ein wenig. Nach Walter Rütts Beerdigung im Jahr 1964 wurde die Medaille seinem Sohn Orla anvertraut. Er nahm sie mit in seine Wahlheimat."
+        }
+      ]
+    },
+    "image": photo26_0,
+    "hero": {
+      "image": photo26_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Walter_R%C3%BCtt.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "creditDa": "Bain News Service / Library of Congress / Wikimedia Commons",
+      "captionDa": "Walter Rütt den 7. december 1912. Det år vandt han seksdagesløbet i New York sammen med Joe Fogler.",
+      "altDa": "Walter Rütt i en tyk trøje med høj, knappet krave.",
+      "creditEn": "Bain News Service / Library of Congress / Wikimedia Commons",
+      "captionEn": "Walter Rütt on 7 December 1912. That year he won the New York Six with Joe Fogler.",
+      "altEn": "Walter Rütt in a thick jersey with a high, buttoned collar.",
+      "creditDe": "Bain News Service / Library of Congress / Wikimedia Commons",
+      "captionDe": "Walter Rütt am 7. Dezember 1912. In diesem Jahr gewann er mit Joe Fogler das New Yorker Sechstagerennen.",
+      "altDe": "Walter Rütt in einem dicken Pullover mit hohem, geknöpftem Kragen."
     }
   }
 };

@@ -56,7 +56,12 @@ await inspectDeployment(stamp, plan, { now, fetcher: fetcher({}, seen) });
 assert(!seen.some(path => /tomorrow|unapproved/.test(path)), 'Never probe unreleased articles');
 
 const workflow = await readFile(new URL('../.github/workflows/deploy.yml', import.meta.url), 'utf8');
-assert(!/\n  schedule:/.test(workflow), 'The independent scheduler replaces GitHub cron');
+// Supabase remains the daily scheduler. The only extra start is 09:00 CET, 6–11 January 2027.
+assert.deepEqual(workflow.match(/^  schedule:.*$/gm), ['  schedule:']);
+assert.deepEqual(workflow.match(/^\s*-\s*cron:.*$/gm)?.map(line=>line.trim()), ["- cron: '0 8 6-11 1 *'"]);
+assert.match(workflow,/if \[ "\$PROMOTION_EVENT" = schedule \] && \[ "\$\(date -u \+%Y\)" != 2027 \]; then\s+echo "required=false" >> "\$GITHUB_OUTPUT"\s+exit 0\s+fi\s+node scripts\/promotion-deployment\.mjs check/);
+assert(workflow.includes("github.event_name != 'schedule' &&"));
+assert(workflow.includes("PROMOTION_EVENT: $"+"{{ github.event_name }}"));
 assert.match(workflow, /workflow_dispatch:\s+inputs:\s+automatic:/);
 assert.match(workflow, /automatic:[\s\S]*?type: boolean[\s\S]*?default: false/);
 assert(workflow.includes("github.event_name != 'workflow_dispatch' || !inputs.automatic"), 'Automatic dispatch retains the recovery gate; manual dispatch and push still build');

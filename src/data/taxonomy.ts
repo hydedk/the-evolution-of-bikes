@@ -38,6 +38,16 @@ export const periods = [
 type Classification = { period: string; primary: ThemeId; secondary?: ThemeId[] };
 
 const storyClassifications: Record<string, Classification> = {
+  'cochise-paa-vej-ned-til-pregonero': { period: '1960-1969', primary: 'loeb-og-store-oejeblikke' },
+  'piet-tog-hjem-gennem-klitterne': { period: '1990-1999', primary: 'loeb-og-store-oejeblikke' },
+  'rene-herse-krankleje-1938': { period: '1930-1939', primary: 'menneskene-bag' },
+  'john-olsen-adelaide-grand-prix': { period: '1990-1999', primary: 'loeb-og-store-oejeblikke' },
+  'mike-turtur-adelaide-1999': { period: '1990-1999', primary: 'loeb-og-store-oejeblikke' },
+  'stuart-ogrady-roger-legeay-adelaide': { period: '1990-1999', primary: 'loeb-og-store-oejeblikke' },
+  'omloop-muren-vollering-van-der-poel': { period: '2020-2029', primary: 'loeb-og-store-oejeblikke' },
+  'erik-zabel-varmen-adelaide': { period: '1990-1999', primary: 'loeb-og-store-oejeblikke' },
+  'tour-down-under-protour-greipel-davis': { period: '2000-2009', primary: 'loeb-og-store-oejeblikke' },
+  'jay-vine-tour-down-under-2026': { period: '2020-2029', primary: 'loeb-og-store-oejeblikke' },
   'to-gange-par-nummer-7': { period: '2020-2029', primary: 'cykelkultur' },
   'mike-melton-ol-cykler-1984': { period: '1980-1989', primary: 'teknik' },
   'thaddaeus-robl-friedenau': { period: '1900-1920', primary: 'ryttere' },

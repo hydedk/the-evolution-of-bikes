@@ -1,3 +1,13 @@
+import photo27_0 from '../assets/stories/cochise-paa-vej-ned-til-pregonero/c3205748ca51ae5a.webp';
+import photo28_0 from '../assets/stories/piet-tog-hjem-gennem-klitterne/egmond-strandsamler-teob10.png';
+import photo29_0 from '../assets/stories/rene-herse-krankleje-1938/hist-000471-v002.png';
+import photo30_0 from '../assets/stories/john-olsen-adelaide-grand-prix/hist-000603-v002.png';
+import photo31_0 from '../assets/stories/mike-turtur-adelaide-1999/hist-000604-v002.png';
+import photo32_0 from '../assets/stories/stuart-ogrady-roger-legeay-adelaide/stuart-ogrady.jpg';
+import photo33_0 from '../assets/stories/omloop-muren-vollering-van-der-poel/hist-000695-v002.png';
+import photo34_0 from '../assets/stories/erik-zabel-varmen-adelaide/erik-zabel.jpg';
+import photo35_0 from '../assets/stories/tour-down-under-protour-greipel-davis/andre-greipel.jpg';
+import photo36_0 from '../assets/stories/jay-vine-tour-down-under-2026/jay-vine-itzulia-2024.jpg';
 import photo20_0 from '../assets/stories/mike-melton-ol-cykler-1984/hist-000519-v001.png';
 import photo21_0 from '../assets/stories/thaddaeus-robl-friedenau/image-0.jpg';
 import photo22_0 from '../assets/stories/giro-faerrest-point-1909/image-0.jpg';
@@ -7693,6 +7703,2875 @@ export const approvedStories20261230 = {
       "creditDe": "Bain News Service / Library of Congress / Wikimedia Commons",
       "captionDe": "Walter Rütt am 7. Dezember 1912. In diesem Jahr gewann er mit Joe Fogler das New Yorker Sechstagerennen.",
       "altDe": "Walter Rütt in einem dicken Pullover mit hohem, geknöpftem Kragen."
+    }
+  },
+  "cochise-paa-vej-ned-til-pregonero": {
+    "id": "hist-002416",
+    "slug": "cochise-paa-vej-ned-til-pregonero",
+    "date": "2027-01-08",
+    "year": "1966",
+    "period": "1960-1969",
+    "periods": [
+      "1960-1969"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Vuelta al Táchira: Cochise tabte seks minutter på vej ned og vandt nitten dagen efter",
+      "year": "1966",
+      "description": "Álvaro Pachón og Martín Emilio Rodríguez fulgtes ad over toppen. I La Grita var der mere end seks minutter imellem dem. Næste morgen skulle de videre fra samme by.",
+      "deck": "Álvaro Pachón og Martín Emilio Rodríguez fulgtes ad over toppen. I La Grita var der mere end seks minutter imellem dem. Næste morgen skulle de videre fra samme by.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "De to colombianere havde en landsmand at hente. Hernando Gómez var kørt fra de andre efter ni kilometer, og da han nåede toppen af El Zumbador, havde han stadig hele feltet bag sig."
+        },
+        {
+          "heading": false,
+          "text": "Det var den 26. januar 1966. Vuelta al Táchira i det vestlige Venezuela havde fået sin første bjergetape."
+        },
+        {
+          "heading": false,
+          "text": "Løbet var begyndt dagen før."
+        },
+        {
+          "heading": true,
+          "text": "Sytten gange rundt i byen"
+        },
+        {
+          "heading": false,
+          "text": "I San Cristóbal havde man fundet plads til fem dages cykelløb i programmet for byens San Sebastián-fest. På første etape kunne man få et ganske godt indtryk af styrkeforholdet uden at flytte sig fra sit gadehjørne."
+        },
+        {
+          "heading": false,
+          "text": "Rytterne skulle forbi 17 gange."
+        },
+        {
+          "heading": false,
+          "text": "To hold var kommet over grænsen fra Colombia. På holdet fra Antioquia havde man den 23-årige Martín Emilio Rodríguez, som de fleste kendte under navnet Cochise. Han havde allerede vundet Colombia Rundt to gange. På holdet fra Cundinamarca kørte Álvaro Pachón."
+        },
+        {
+          "heading": false,
+          "text": "Mens de to holdt øje med hinanden, kørte Luis Emilio Vélez fra dem begge. Også han kom fra Antioquia. Man skulle helt ned på 15.-pladsen i resultatlisten for at finde den første venezuelaner, Gregorio Carrizales."
+        },
+        {
+          "heading": false,
+          "text": "Næste dag fik tilskuerne i San Cristóbal kun fornøjelsen af starten. Der var 85 kilometer til målet i La Grita."
+        },
+        {
+          "heading": true,
+          "text": "En punktering på vej ned"
+        },
+        {
+          "heading": false,
+          "text": "Godt halvvejs lå El Zumbador. Her satte Pachón og Cochise efter Gómez, der nu havde kørt alene i spidsen i over 30 kilometer."
+        },
+        {
+          "heading": false,
+          "text": "På nedkørslen punkterede Cochise."
+        },
+        {
+          "heading": false,
+          "text": "Pachón fik fat i Gómez, kørte forbi ham og vandt etapen. Gómez blev nummer ti. For Cochise var der den lille trøst, at han næste morgen havde 117 kilometer til at hente det forsømte på."
+        },
+        {
+          "heading": false,
+          "text": "Deraf en hel del ned ad bakke."
+        },
+        {
+          "heading": false,
+          "text": "Fra La Grita gik det ad jord- og grusveje til Pregonero. Undervejs skulle rytterne over Páramo La Negra i mere end 3.000 meters højde. Denne gang kom Cochise alene over toppen."
+        },
+        {
+          "heading": false,
+          "text": "På nedkørslen havde han igen besvær med at holde luft i dækkene. Det kunne man dårligt læse ud af resultatlisten. Da Pachón kom i mål som nummer to i Pregonero, var der gået over 19 minutter, siden Cochise havde vundet."
+        },
+        {
+          "heading": false,
+          "text": "Pachón måtte af med den blå førertrøje."
+        },
+        {
+          "heading": true,
+          "text": "Samme bjerg en gang til"
+        },
+        {
+          "heading": false,
+          "text": "Den næste morgen skulle de op over La Negra igen. Gómez kom først over toppen, og på nedkørslen fik Cochise følgeskab af Glicerio Penagos. Det kostede Pachón yderligere knap fem minutter."
+        },
+        {
+          "heading": false,
+          "text": "Penagos vandt etapen. Den sidste etape i San Cristóbal vandt Cochise og dermed også den første Vuelta al Táchira."
+        },
+        {
+          "heading": false,
+          "text": "Inden da havde Pachón gjort et sidste forsøg. Et godt stykke af vejen tilbage til San Cristóbal havde han kørt alene i spidsen."
+        },
+        {
+          "heading": false,
+          "text": "Denne gang hjalp holdkammeraterne fra Antioquia Cochise med at hente Pachón. Tidstabet på vej ned til La Grita havde Cochise for længst indhentet på egen hånd."
+        }
+      ]
+    },
+    "en": {
+      "title": "Vuelta al Táchira: Cochise lost six minutes on the descent and gained nineteen the next day",
+      "year": "1966",
+      "description": "Álvaro Pachón and Martín Emilio Rodríguez went over the summit together. By the time they reached La Grita, more than six minutes separated them. The next morning they were to set off from the same town.",
+      "deck": "Álvaro Pachón and Martín Emilio Rodríguez went over the summit together. By the time they reached La Grita, more than six minutes separated them. The next morning they were to set off from the same town.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "The two Colombians had a compatriot to catch. Hernando Gómez had broken away after nine kilometres and still had the whole field behind him at the top of El Zumbador."
+        },
+        {
+          "heading": false,
+          "text": "It was 26 January 1966. The Vuelta al Táchira in western Venezuela had reached its first mountain stage."
+        },
+        {
+          "heading": false,
+          "text": "The race was a day old."
+        },
+        {
+          "heading": true,
+          "text": "Seventeen laps of the city"
+        },
+        {
+          "heading": false,
+          "text": "In San Cristóbal the organisers of the San Sebastián festivities had found room in the programme for five days of racing. On the opening stage you could get a pretty good idea of who was strongest without leaving your street corner."
+        },
+        {
+          "heading": false,
+          "text": "The riders would be coming past 17 times."
+        },
+        {
+          "heading": false,
+          "text": "Two teams had crossed the border from Colombia. Antioquia had 23-year-old Martín Emilio Rodríguez, better known as Cochise. He had already won the Tour of Colombia twice. Álvaro Pachón rode for Cundinamarca."
+        },
+        {
+          "heading": false,
+          "text": "While those two watched each other, Luis Emilio Vélez rode away from them both. He too was from Antioquia. You had to go all the way down to 15th place to find the first Venezuelan, Gregorio Carrizales."
+        },
+        {
+          "heading": false,
+          "text": "The next day the people of San Cristóbal saw only the start. The finish was 85 kilometres away in La Grita."
+        },
+        {
+          "heading": true,
+          "text": "A puncture on the descent"
+        },
+        {
+          "heading": false,
+          "text": "Just over halfway came El Zumbador. Here Pachón and Cochise set off after Gómez, who’d been out on his own for more than 30 kilometres."
+        },
+        {
+          "heading": false,
+          "text": "On the descent Cochise punctured."
+        },
+        {
+          "heading": false,
+          "text": "Pachón caught Gómez, passed him and won the stage. Gómez finished tenth. Cochise had the small consolation of knowing he would have 117 kilometres the following morning to make up the lost time."
+        },
+        {
+          "heading": false,
+          "text": "A good many of them downhill."
+        },
+        {
+          "heading": false,
+          "text": "From La Grita the race followed dirt and gravel roads to Pregonero. On the way the riders had to cross the Páramo La Negra at over 3,000 metres. This time Cochise went over the top alone."
+        },
+        {
+          "heading": false,
+          "text": "Once again he had trouble keeping air in his tyres on the descent. You’d hardly have guessed it from the results. By the time Pachón crossed the line in second place in Pregonero, more than 19 minutes had passed since Cochise won the stage."
+        },
+        {
+          "heading": false,
+          "text": "Pachón had to hand over the blue leader’s jersey."
+        },
+        {
+          "heading": true,
+          "text": "The same mountain again"
+        },
+        {
+          "heading": false,
+          "text": "The next morning they had to climb La Negra again. Gómez was first over the top and Glicerio Penagos went with Cochise on the descent. Pachón lost nearly another five minutes."
+        },
+        {
+          "heading": false,
+          "text": "Penagos won the stage. Cochise won the final stage in San Cristóbal and with it the first Vuelta al Táchira."
+        },
+        {
+          "heading": false,
+          "text": "Pachón had made one last attempt. For a good stretch of the road back to San Cristóbal he’d been out in front on his own."
+        },
+        {
+          "heading": false,
+          "text": "This time Cochise had his Antioquia team-mates to help him reel Pachón in. As for the time he’d lost on the descent to La Grita, Cochise had long since made that up on his own."
+        }
+      ]
+    },
+    "de": {
+      "title": "Vuelta al Táchira: Cochise verlor bergab sechs Minuten und gewann am nächsten Tag neunzehn",
+      "year": "1966",
+      "description": "Álvaro Pachón und Martín Emilio Rodríguez fuhren gemeinsam über die Passhöhe. In La Grita lagen mehr als sechs Minuten zwischen ihnen. Am nächsten Morgen gingen sie dort wieder an den Start.",
+      "deck": "Álvaro Pachón und Martín Emilio Rodríguez fuhren gemeinsam über die Passhöhe. In La Grita lagen mehr als sechs Minuten zwischen ihnen. Am nächsten Morgen gingen sie dort wieder an den Start.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Die beiden Kolumbianer hatten einen Landsmann einzuholen. Hernando Gómez war nach neun Kilometern ausgerissen. Auf der Passhöhe des El Zumbador hatte er noch immer das gesamte Feld hinter sich."
+        },
+        {
+          "heading": false,
+          "text": "Es war der 26. Januar 1966. Bei der Vuelta al Táchira im Westen Venezuelas stand die erste Bergetappe der Rundfahrtgeschichte an."
+        },
+        {
+          "heading": false,
+          "text": "Das Rennen hatte am Vortag begonnen."
+        },
+        {
+          "heading": true,
+          "text": "Siebzehn Runden durch die Stadt"
+        },
+        {
+          "heading": false,
+          "text": "In San Cristóbal hatte man im Programm des San-Sebastián-Festes Platz für ein fünftägiges Radrennen gefunden. Wer auf der ersten Etappe wissen wollte, wie die Kräfte verteilt waren, brauchte nur an seiner Straßenecke stehen zu bleiben."
+        },
+        {
+          "heading": false,
+          "text": "Die Fahrer kamen dort 17 Mal vorbei."
+        },
+        {
+          "heading": false,
+          "text": "Zwei Mannschaften waren aus Kolumbien über die Grenze gekommen. Für Antioquia fuhr der 23-jährige Martín Emilio Rodríguez, den die meisten unter dem Namen Cochise kannten. Zweimal hatte er bereits die Kolumbien-Rundfahrt gewonnen. Álvaro Pachón fuhr für Cundinamarca."
+        },
+        {
+          "heading": false,
+          "text": "Während die beiden einander im Auge behielten, fuhr ihnen Luis Emilio Vélez davon. Auch er kam aus Antioquia. Erst auf Platz 15 der Ergebnisliste fand sich mit Gregorio Carrizales der erste Venezolaner."
+        },
+        {
+          "heading": false,
+          "text": "Am nächsten Tag bekamen die Zuschauer in San Cristóbal nur den Start zu sehen. Bis ins Ziel nach La Grita waren es 85 Kilometer."
+        },
+        {
+          "heading": true,
+          "text": "Ein Platten in der Abfahrt"
+        },
+        {
+          "heading": false,
+          "text": "Kurz nach der Hälfte der Strecke kam der El Zumbador. Hier nahmen Pachón und Cochise die Verfolgung von Gómez auf, der schon mehr als 30 Kilometer allein an der Spitze gefahren war."
+        },
+        {
+          "heading": false,
+          "text": "In der Abfahrt hatte Cochise einen Platten."
+        },
+        {
+          "heading": false,
+          "text": "Pachón holte Gómez ein, ließ ihn stehen und gewann die Etappe. Gómez wurde Zehnter. Cochise blieb der kleine Trost, dass er am nächsten Morgen 117 Kilometer Zeit haben würde, den Rückstand wettzumachen."
+        },
+        {
+          "heading": false,
+          "text": "Davon ging es ein gutes Stück bergab."
+        },
+        {
+          "heading": false,
+          "text": "Von La Grita führten Erd- und Schotterstraßen nach Pregonero. Unterwegs mussten die Fahrer über den mehr als 3.000 Meter hohen Páramo La Negra. Diesmal kam Cochise allein oben an."
+        },
+        {
+          "heading": false,
+          "text": "Auf der Abfahrt verloren seine Reifen wieder Luft. Dem Etappenergebnis war das kaum anzusehen. Als Pachón in Pregonero als Zweiter ins Ziel fuhr, lag der Etappensieg von Cochise schon über 19 Minuten zurück."
+        },
+        {
+          "heading": false,
+          "text": "Pachón musste das blaue Führungstrikot abgeben."
+        },
+        {
+          "heading": true,
+          "text": "Noch einmal über denselben Berg"
+        },
+        {
+          "heading": false,
+          "text": "Am nächsten Morgen ging es wieder über La Negra. Gómez war als Erster oben. Diesmal konnte Glicerio Penagos in der Abfahrt mit Cochise mithalten. Pachón verlor weitere knapp fünf Minuten."
+        },
+        {
+          "heading": false,
+          "text": "Penagos gewann die Etappe. Cochise holte sich in San Cristóbal den Sieg auf der Schlussetappe und damit auch den Gesamtsieg bei der ersten Vuelta al Táchira."
+        },
+        {
+          "heading": false,
+          "text": "Zuvor hatte Pachón noch einen letzten Versuch unternommen. Ein gutes Stück auf dem Rückweg nach San Cristóbal war er allein an der Spitze gefahren."
+        },
+        {
+          "heading": false,
+          "text": "Diesmal halfen die Mannschaftskameraden aus Antioquia Cochise, Pachón wieder einzuholen. Die Zeit, die er auf der Abfahrt nach La Grita verloren hatte, hatte Cochise längst allein wettgemacht."
+        }
+      ]
+    },
+    "image": photo27_0,
+    "hero": {
+      "image": photo27_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:1-VAT_2017_-_Etapa_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creditDa": "Mansoncc / Wikimedia Commons",
+      "captionDa": "Feltet på anden etape af Vuelta al Táchira i 2017. Arkivfoto. Nedskaleret uden yderligere beskæring.",
+      "altDa": "Rytterne i feltet under Vuelta al Táchira i 2017.",
+      "creditEn": "Mansoncc / Wikimedia Commons",
+      "captionEn": "The peloton on stage two of the 2017 Vuelta al Táchira. Archive photograph. Resized without additional cropping.",
+      "altEn": "Riders in the peloton during the 2017 Vuelta al Táchira.",
+      "creditDe": "Mansoncc / Wikimedia Commons",
+      "captionDe": "Das Feld auf der zweiten Etappe der Vuelta al Táchira 2017. Archivfoto. Verkleinert, nicht zusätzlich beschnitten.",
+      "altDe": "Die Fahrer im Hauptfeld der Vuelta al Táchira 2017."
+    }
+  },
+  "piet-tog-hjem-gennem-klitterne": {
+    "id": "hist-002655",
+    "slug": "piet-tog-hjem-gennem-klitterne",
+    "date": "2027-01-09",
+    "year": "1930–2026",
+    "period": "1990-1999",
+    "periods": [
+      "1990-1999"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "GP Groot Egmond-Pier-Egmond: Piet tog hjem gennem klitterne",
+      "year": "1930–2026",
+      "description": "Når vinden var rigtig, cyklede Piet Tervoort sydpå langs stranden fra Egmond til molen ved IJmuiden. På hjemvejen var cyklen læsset. Den del af turen har arrangørerne af strandløbet lavet lidt om på.",
+      "deck": "Når vinden var rigtig, cyklede Piet Tervoort sydpå langs stranden fra Egmond til molen ved IJmuiden. På hjemvejen var cyklen læsset. Den del af turen har arrangørerne af strandløbet lavet lidt om på.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Det kunne godt betale sig at holde øje med vejret i Egmond-Binnen i januar. Havde det stormet, var der en chance for, at noget brugbart var drevet i land."
+        },
+        {
+          "heading": false,
+          "text": "Når Piet Tervoort tog ud for at se efter, kørte han på en ombygget militærcykel fra 1930’erne."
+        },
+        {
+          "heading": false,
+          "text": "Han arbejdede i gartneriet, og når der var for lidt at tjene i blomstermarkerne, kunne han blandt andet male huse, klippe hår og reparere cykler. Ifølge folkene bag strandløbet i Egmond var det dog som strandsamler, han befandt sig allerbedst."
+        },
+        {
+          "heading": false,
+          "text": "På en god dag nåede han helt ned til foden af den nordlige mole ved IJmuiden. Så vendte han om og fandt læ i klitterne på vejen hjem med dagens fangst."
+        },
+        {
+          "heading": true,
+          "text": "Et par billeder på loftet"
+        },
+        {
+          "heading": false,
+          "text": "Mange år senere fandt et af Piets oldebørn nogle fotografier på loftet. Ifølge arrangøren Le Champion var billederne med til at give folk i Egmond den idé at sende en hel flok mountainbikeryttere ned til molen."
+        },
+        {
+          "heading": false,
+          "text": "Der var bare det med hjemvejen. Den skulle også foregå på stranden."
+        },
+        {
+          "heading": false,
+          "text": "Da man i 1998 indbød til det første løb, kom der over tusind ryttere. Jan Weevers var tilbage efter en time, 16 minutter og 26 sekunder."
+        },
+        {
+          "heading": false,
+          "text": "Hvor lang tid turen tager, har en hel del at gøre med, hvilken vej det blæser. I 2023 havde rytterne en strid sydvestenvind i ansigtet på vej til molen. Der var meget få, der havde lyst til at prøve at køre fra de andre."
+        },
+        {
+          "heading": false,
+          "text": "Det hjalp gevaldigt at komme rundt om vendepunktet."
+        },
+        {
+          "heading": false,
+          "text": "På hjemvejen kørte Stijn Appel fra de andre på stranden og kom alene ind på boulevarden i Egmond aan Zee."
+        },
+        {
+          "heading": true,
+          "text": "Med cyklen over halmballerne"
+        },
+        {
+          "heading": false,
+          "text": "Man kan godt tabe et strandløb på vej væk fra stranden."
+        },
+        {
+          "heading": false,
+          "text": "Ved Castricum aan Zee skulle rytterne i januar 2026 op fra sandet og forbi en række halmballer. Belgieren Jonas Rickaert styrtede og mistede kontakten. Den 21-årige Pepijn Veenings sprang over halmballerne med cyklen under sig."
+        },
+        {
+          "heading": false,
+          "text": "Så snart han landede, lagde han sig ned over styret og kørte enkeltstart resten af vejen. Bag ham holdt holdkammeraten Rick van Breda øje med de andre."
+        },
+        {
+          "heading": false,
+          "text": "På boulevarden standsede uret på 59 minutter og 59 sekunder."
+        },
+        {
+          "heading": false,
+          "text": "Hos kvinderne kom hele den forreste gruppe samlet ind på boulevarden. Her vandt Nina Kessler spurten foran Meis Poland og Silje Bader."
+        },
+        {
+          "heading": false,
+          "text": "Rick van Breda havde før set på nærmeste hold, hvad det var værd at kunne springe over halmballerne i Castricum."
+        },
+        {
+          "heading": false,
+          "text": "I 2018 var det Van Breda, der lå alene i spidsen. Ved halmballerne sprang Jasper Ockeloen sig op til ham. Først på boulevarden i Egmond kom Ockeloen forbi."
+        },
+        {
+          "heading": false,
+          "text": "Van Breda blev nummer to, 2,3 sekunder efter Ockeloen."
+        }
+      ]
+    },
+    "en": {
+      "title": "GP Groot Egmond-Pier-Egmond: Piet rode home through the dunes",
+      "year": "1930–2026",
+      "description": "When the wind was right, Piet Tervoort rode south along the beach from Egmond to the pier at IJmuiden. He rode home with a laden bike. The beach race organisers have made one small change to the return journey.",
+      "deck": "When the wind was right, Piet Tervoort rode south along the beach from Egmond to the pier at IJmuiden. He rode home with a laden bike. The beach race organisers have made one small change to the return journey.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "It paid to keep an eye on the weather in Egmond-Binnen in January. After a storm there was a chance that something useful had washed ashore."
+        },
+        {
+          "heading": false,
+          "text": "When Piet Tervoort went to look, he rode a converted army bicycle from the 1930s."
+        },
+        {
+          "heading": false,
+          "text": "He worked in a market garden. When there was too little money to be made in the bulb fields, he could turn his hand to painting houses, cutting hair or repairing bicycles. According to the people behind the Egmond beach race, though, he was happiest out beachcombing."
+        },
+        {
+          "heading": false,
+          "text": "On a good day he would get as far as the foot of the North Pier at IJmuiden. Then he would turn inland and ride home through the shelter of the dunes with the day’s haul."
+        },
+        {
+          "heading": true,
+          "text": "A few photographs in the attic"
+        },
+        {
+          "heading": false,
+          "text": "Many years later one of Piet’s great-grandchildren found some photographs in the attic. According to race organiser Le Champion, the pictures helped give the people of Egmond the idea of sending a whole bunch of mountain bikers down to the pier."
+        },
+        {
+          "heading": false,
+          "text": "There was just the small matter of the ride home. That would be along the beach too."
+        },
+        {
+          "heading": false,
+          "text": "More than a thousand riders turned up for the first race in 1998. Jan Weevers was back in an hour, 16 minutes and 26 seconds."
+        },
+        {
+          "heading": false,
+          "text": "How long it takes has a great deal to do with which way the wind blows. In 2023 the riders faced a stiff south-westerly on the way to the pier. Very few fancied trying to get away."
+        },
+        {
+          "heading": false,
+          "text": "It made quite a difference to have the wind behind them."
+        },
+        {
+          "heading": false,
+          "text": "On the way back Stijn Appel rode clear on the beach and turned onto the boulevard in Egmond aan Zee alone."
+        },
+        {
+          "heading": true,
+          "text": "Over the straw bales on a bike"
+        },
+        {
+          "heading": false,
+          "text": "You can lose a beach race on the way off the beach."
+        },
+        {
+          "heading": false,
+          "text": "At Castricum aan Zee in January 2026 the riders had to come off the sand and negotiate a row of straw bales. Belgium’s Jonas Rickaert crashed and lost contact. Pepijn Veenings, aged 21, jumped the bales without getting off his bike."
+        },
+        {
+          "heading": false,
+          "text": "As soon as he landed he tucked low over the bars and time-trialled the rest of the way. Behind him his team-mate Rick van Breda kept an eye on the others."
+        },
+        {
+          "heading": false,
+          "text": "On the boulevard the clock stopped at 59 minutes and 59 seconds."
+        },
+        {
+          "heading": false,
+          "text": "In the women’s race the entire leading group turned onto the boulevard together. Nina Kessler won the sprint ahead of Meis Poland and Silje Bader."
+        },
+        {
+          "heading": false,
+          "text": "Rick van Breda had seen at close quarters once before how much it paid to be able to jump the bales at Castricum."
+        },
+        {
+          "heading": false,
+          "text": "In 2018 it was Van Breda who was out on his own. Jasper Ockeloen drew level with a jump over the bales. It took him until the boulevard in Egmond to get past."
+        },
+        {
+          "heading": false,
+          "text": "Van Breda finished second, 2.3 seconds behind Ockeloen."
+        }
+      ]
+    },
+    "de": {
+      "title": "GP Groot Egmond-Pier-Egmond: Piet fuhr durch die Dünen nach Hause",
+      "year": "1930–2026",
+      "description": "Bei günstigem Wind fuhr Piet Tervoort von Egmond am Strand entlang nach Süden bis zur Mole von IJmuiden. Auf dem Rückweg war das Rad beladen. An diesem Teil der Fahrt haben die Veranstalter des Strandrennens eine Kleinigkeit geändert.",
+      "deck": "Bei günstigem Wind fuhr Piet Tervoort von Egmond am Strand entlang nach Süden bis zur Mole von IJmuiden. Auf dem Rückweg war das Rad beladen. An diesem Teil der Fahrt haben die Veranstalter des Strandrennens eine Kleinigkeit geändert.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Im Januar lohnte es sich in Egmond-Binnen, das Wetter im Auge zu behalten. Nach einem Sturm konnte es gut sein, dass etwas Brauchbares angespült worden war."
+        },
+        {
+          "heading": false,
+          "text": "Wenn Piet Tervoort nach Strandgut Ausschau hielt, war er auf einem umgebauten Militärfahrrad aus den 1930er-Jahren unterwegs."
+        },
+        {
+          "heading": false,
+          "text": "Er arbeitete in einer Gärtnerei. Wenn auf den Blumenzwiebelfeldern zu wenig zu verdienen war, konnte er unter anderem Häuser streichen, Haare schneiden und Fahrräder reparieren. Am liebsten aber suchte er nach Strandgut, erzählen die Veranstalter des Strandrennens in Egmond."
+        },
+        {
+          "heading": false,
+          "text": "An guten Tagen kam er bis zum Fuß der Nordmole von IJmuiden. Dann kehrte er um und fuhr mit seiner Ausbeute im Windschatten der Dünen nach Hause."
+        },
+        {
+          "heading": true,
+          "text": "Ein paar Fotos auf dem Dachboden"
+        },
+        {
+          "heading": false,
+          "text": "Viele Jahre später fand eines von Piets Urenkelkindern auf dem Dachboden ein paar Fotos. Laut Veranstalter Le Champion trugen die Bilder dazu bei, dass man in Egmond auf die Idee kam, eine ganze Schar Mountainbiker zur Mole zu schicken."
+        },
+        {
+          "heading": false,
+          "text": "Blieb noch die Frage des Rückwegs. Auch der sollte am Strand entlangführen."
+        },
+        {
+          "heading": false,
+          "text": "Zum ersten Rennen 1998 kamen mehr als tausend Fahrer. Jan Weevers war nach einer Stunde, 16 Minuten und 26 Sekunden zurück."
+        },
+        {
+          "heading": false,
+          "text": "Wie lange die Fahrt dauert, hängt erheblich von der Windrichtung ab. 2023 blies den Fahrern auf dem Weg zur Mole ein kräftiger Südwestwind ins Gesicht. Nur wenige verspürten Lust, einen Ausreißversuch zu wagen."
+        },
+        {
+          "heading": false,
+          "text": "Mit dem Wind im Rücken sah die Sache gleich anders aus."
+        },
+        {
+          "heading": false,
+          "text": "Auf dem Rückweg setzte sich Stijn Appel am Strand ab und bog allein auf den Boulevard in Egmond aan Zee ein."
+        },
+        {
+          "heading": true,
+          "text": "Mit dem Rad über die Strohballen"
+        },
+        {
+          "heading": false,
+          "text": "Ein Strandrennen kann man auch verlieren, wenn man gerade den Strand verlässt."
+        },
+        {
+          "heading": false,
+          "text": "In Castricum aan Zee mussten die Fahrer im Januar 2026 vom Sand hinauf und über eine Reihe Strohballen. Der Belgier Jonas Rickaert stürzte und verlor den Anschluss. Der 21-jährige Pepijn Veenings sprang mitsamt seinem Rad über die Ballen."
+        },
+        {
+          "heading": false,
+          "text": "Kaum war er gelandet, machte er sich über dem Lenker klein und fuhr den Rest der Strecke wie ein Zeitfahren. Hinter ihm behielt sein Teamkollege Rick van Breda die anderen im Auge."
+        },
+        {
+          "heading": false,
+          "text": "Auf dem Boulevard blieb die Uhr bei 59 Minuten und 59 Sekunden stehen."
+        },
+        {
+          "heading": false,
+          "text": "Bei den Frauen bog die gesamte Spitzengruppe gemeinsam auf den Boulevard ein. Nina Kessler gewann den Sprint vor Meis Poland und Silje Bader."
+        },
+        {
+          "heading": false,
+          "text": "Rick van Breda hatte schon einmal aus nächster Nähe erlebt, wie viel es wert war, in Castricum über die Strohballen springen zu können."
+        },
+        {
+          "heading": false,
+          "text": "2018 lag Van Breda selbst allein in Führung. Mit einem Sprung über die Ballen schloss Jasper Ockeloen zu ihm auf. Erst auf dem Boulevard in Egmond zog Ockeloen vorbei."
+        },
+        {
+          "heading": false,
+          "text": "Van Breda wurde Zweiter, 2,3 Sekunden hinter Ockeloen."
+        }
+      ]
+    },
+    "image": photo28_0,
+    "hero": {
+      "image": photo28_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "En strandsamler på cykel ved havet i 1930’erne. AI-genereret illustration i sort-hvid. Fri fortolkning, ikke et arkivfoto.",
+      "altDa": "Sort-hvid AI-illustration af en strandsamler, der cykler langs vandet.",
+      "creditEn": "TEOB 10",
+      "captionEn": "A beachcomber on a bicycle by the sea in the 1930s. This black-and-white AI illustration is an imagined scene, not an archive photograph.",
+      "altEn": "Black-and-white AI illustration of a beachcomber cycling along the shore.",
+      "creditDe": "TEOB 10",
+      "captionDe": "Ein Strandgutsammler mit dem Fahrrad am Meer in den 1930er-Jahren. KI-generierte Schwarz-Weiß-Illustration in freier Interpretation, kein Archivfoto.",
+      "altDe": "KI-Illustration in Schwarz-Weiß. Ein Strandgutsammler fährt am Meer entlang Rad."
+    }
+  },
+  "rene-herse-krankleje-1938": {
+    "id": "hist-000471",
+    "slug": "rene-herse-krankleje-1938",
+    "date": "2027-01-12",
+    "year": "1934–1947",
+    "period": "1930-1939",
+    "periods": [
+      "1930-1939",
+      "1940-1949"
+    ],
+    "track": "people",
+    "images": [],
+    "da": {
+      "title": "Lidt slør kostede René Herse sejren",
+      "year": "1934–1947",
+      "description": "René Herse havde lavet sine egne pedalarme, bremser, pedaler og frempind. Efter første etape i 1938 fandt kontrollørerne en fejl i en af de få dele, han ikke havde ændret.",
+      "deck": "René Herse havde lavet sine egne pedalarme, bremser, pedaler og frempind. Efter første etape i 1938 fandt kontrollørerne en fejl i en af de få dele, han ikke havde ændret.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Tag fat i den ene pedalarm, mens cyklen står stille. Træk den ud mod dig selv, og skub den ind igen. Det er en beskeden bevægelse, vi er ude efter. Helst skal den slet ikke være der."
+        },
+        {
+          "heading": false,
+          "text": "På René Herses cykel var der slør i kranklejet."
+        },
+        {
+          "heading": false,
+          "text": "Det krævede blot en justering at få sløret væk. Herse havde bare meldt cyklen til en konkurrence, hvor man skrev den slags ned. Og det hjalp ham ikke spor i regnskabet, at fejlen var nem at rette."
+        },
+        {
+          "heading": true,
+          "text": "Pumpen skulle med på vægten"
+        },
+        {
+          "heading": false,
+          "text": "Fire år tidligere havde en flok parisiske cykelturister fra Groupe Montagnard Parisien fået en idé. De ville have en rigtig let cykel til deres ture i bjergene. Den skulle have brede dæk, plads til bagage og gear nok til, at man kunne komme op ad stigningerne med bagagen."
+        },
+        {
+          "heading": false,
+          "text": "Rammebyggerne kunne for så vidt godt have sendt en mand hen til klubben med en cykel under armen. Så kunne medlemmerne på skift have løftet den lidt op fra gulvet og givet deres besyv med."
+        },
+        {
+          "heading": false,
+          "text": "Parisernes prøve kom til at vare tre dage. I 1934 sendte de cyklerne ud på 460 kilometer i de franske bjerge. Efter hver etape så man blandt andet efter, om hjulene stadig løb lige, og om rytteren kunne få kæden ud på alle tandhjulene."
+        },
+        {
+          "heading": false,
+          "text": "Den vindende cykel fra Barra vejede 10,35 kilo med udstyr."
+        },
+        {
+          "heading": false,
+          "text": "Da Herse stillede op i 1938, havde han sammen med sin ven, rammebyggeren Narcisse, fået vægten ned på 7,94 kilo. Så var der gjort regnskab for skærme, lygter, bagagebærer og de brede dæk. Selv pumpen var med."
+        },
+        {
+          "heading": false,
+          "text": "Pumpen er ellers et af de letteste steder at spare på vægten. Man skal bare være nogenlunde sikker på, at ham, man følges med, har husket sin."
+        },
+        {
+          "heading": true,
+          "text": "Fire etaper på grus"
+        },
+        {
+          "heading": false,
+          "text": "René Herse kom fra flyfabrikken Breguet. Der havde han fremstillet dele til forsøgsfly, blandt andet til det fly, der i 1930 klarede turen fra Paris til New York uden mellemlanding."
+        },
+        {
+          "heading": false,
+          "text": "På cyklen kunne han selv sætte sig i sadlen og prøve sit arbejde af. Han havde øvelse i at køre langt. Sammen med sin kone Marcelle havde han sat rekorder på tandem."
+        },
+        {
+          "heading": false,
+          "text": "I 1938 var prøven, Concours de Machines, vokset til 680 kilometer fordelt på fire etaper. Det meste gik ad stejle grusveje i bjergene. Herse kom igennem med et gennemsnit på 21,2 kilometer i timen, oplyser firmaet i sin beretning om de første år."
+        },
+        {
+          "heading": false,
+          "text": "Så var der lige det med kranklejet."
+        },
+        {
+          "heading": false,
+          "text": "Det sidder gemt inde i stellet, hvor skrårør, sadelrør og de to kædestag mødes. På hver sin side sidder en af de pedalarme, som Herse havde gjort sig så megen umage med. Imellem dem sad den købte del, der kostede ham sejren på strafpoint."
+        },
+        {
+          "heading": false,
+          "text": "Også den kom han til at lave selv. Han valgte en løsning, hvor lejerne blev presset på plads."
+        },
+        {
+          "heading": false,
+          "text": "I 1947 vandt en cykel fra René Herse prøven i de franske Alper. Denne gang havde kontrollørerne ingen tekniske fejl at notere"
+        }
+      ]
+    },
+    "en": {
+      "title": "A little play cost René Herse first place",
+      "year": "1934–1947",
+      "description": "René Herse made his own cranks, brakes, pedals and handlebar stem. After the first stage in 1938, the inspectors found a fault in one of the few parts he hadn’t modified.",
+      "deck": "René Herse made his own cranks, brakes, pedals and handlebar stem. After the first stage in 1938, the inspectors found a fault in one of the few parts he hadn’t modified.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Take hold of one crank with the bike standing still. Pull it towards you, then push it back in. You’re feeling for the slightest movement. Ideally, there should be none."
+        },
+        {
+          "heading": false,
+          "text": "On René Herse’s bike there was play in the bottom bracket."
+        },
+        {
+          "heading": false,
+          "text": "A small adjustment took care of it. Unfortunately for Herse, he’d entered his bike in a competition where somebody made a note of these things. There was no allowance for how easily you could put them right."
+        },
+        {
+          "heading": true,
+          "text": "Even the pump went on the scales"
+        },
+        {
+          "heading": false,
+          "text": "Four years earlier, a group of Parisian cycle tourists from the Groupe Montagnard Parisien had an idea. They wanted a really light bike for their trips to the mountains. It needed wide tyres, room for luggage and gears low enough to get the luggage up the climbs."
+        },
+        {
+          "heading": false,
+          "text": "The framebuilders might have sent someone round to the club with a bicycle under his arm. The members could have taken turns lifting it off the floor and giving their verdict."
+        },
+        {
+          "heading": false,
+          "text": "The Parisians’ test took three days. In 1934 they sent the bikes over a 460-kilometre course through the mountains of France. After each stage the inspectors checked, among other things, that the wheels still ran true and the rider could still get the chain onto every sprocket."
+        },
+        {
+          "heading": false,
+          "text": "The winning bike, built by Barra, weighed 10.35 kg fully equipped."
+        },
+        {
+          "heading": false,
+          "text": "By the time Herse entered in 1938, he and his friend Narcisse, a framebuilder, had brought the weight of their bike down to 7.94 kg. That included mudguards, lights, a luggage rack and wide tyres. Even the pump was on board."
+        },
+        {
+          "heading": false,
+          "text": "The pump is one of the easiest places to save weight on a bicycle. You just need to be reasonably sure your riding companion has remembered to bring his."
+        },
+        {
+          "heading": true,
+          "text": "Four stages on gravel"
+        },
+        {
+          "heading": false,
+          "text": "Herse had worked at the Breguet aircraft factory, making parts for experimental aircraft. Among them was the plane that flew non-stop from Paris to New York in 1930."
+        },
+        {
+          "heading": false,
+          "text": "With a bicycle he could get in the saddle and try out his own work. He knew a thing or two about riding long distances. He and his wife Marcelle had set records on a tandem."
+        },
+        {
+          "heading": false,
+          "text": "By 1938 the Concours de Machines covered 680 kilometres in four stages, mostly on steep gravel roads in the mountains. According to the firm’s account of its early years, Herse averaged 21.2 kilometres an hour."
+        },
+        {
+          "heading": false,
+          "text": "There was still the matter of the bottom bracket."
+        },
+        {
+          "heading": false,
+          "text": "It’s tucked away inside the frame where the down tube, seat tube and two chainstays meet. On either side sat one of the cranks Herse had taken such pains to make. Between them was the bought-in part that cost him first place on penalty points."
+        },
+        {
+          "heading": false,
+          "text": "In time he made that himself too, with bearings pressed into place."
+        },
+        {
+          "heading": false,
+          "text": "In 1947 a René Herse bicycle won the Concours in the French Alps. This time the inspectors had no mechanical faults to record."
+        }
+      ]
+    },
+    "de": {
+      "title": "Ein wenig Spiel kostete René Herse den Sieg",
+      "year": "1934–1947",
+      "description": "Kurbeln, Bremsen, Pedale und Vorbau hatte René Herse selbst gefertigt. Nach der ersten Etappe 1938 fanden die Prüfer an einem der wenigen Teile, die er nicht verändert hatte, einen Mangel.",
+      "deck": "Kurbeln, Bremsen, Pedale und Vorbau hatte René Herse selbst gefertigt. Nach der ersten Etappe 1938 fanden die Prüfer an einem der wenigen Teile, die er nicht verändert hatte, einen Mangel.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Man fasst bei stehendem Rad eine Kurbel, zieht sie zu sich heran und drückt sie wieder zurück. Es geht um eine winzige Bewegung. Am besten spürt man gar nichts."
+        },
+        {
+          "heading": false,
+          "text": "Bei René Herse hatte das Tretlager Spiel."
+        },
+        {
+          "heading": false,
+          "text": "Einmal nachstellen, und die Sache war erledigt. Nun hatte Herse sein Rad allerdings zu einem Wettbewerb gemeldet, bei dem man sich so etwas aufschrieb. Wie leicht sich der Fehler beheben ließ, spielte bei der Wertung keine Rolle."
+        },
+        {
+          "heading": true,
+          "text": "Auch die Pumpe kam auf die Waage"
+        },
+        {
+          "heading": false,
+          "text": "Vier Jahre zuvor hatten einige Pariser Radwanderer vom Groupe Montagnard Parisien eine Idee. Für ihre Bergtouren wollten sie ein richtig leichtes Rad. Breite Reifen sollte es haben, Platz fürs Gepäck und eine Übersetzung, mit der man das Gepäck auch den Berg hinaufbekam."
+        },
+        {
+          "heading": false,
+          "text": "Die Rahmenbauer hätten jemanden mit einem Rad unterm Arm zum Verein schicken können. Dann hätte jedes Mitglied das Rad einmal kurz vom Boden gehoben und sein Urteil abgegeben."
+        },
+        {
+          "heading": false,
+          "text": "Die Prüfung der Pariser dauerte drei Tage. 1934 schickten sie die Räder über 460 Kilometer durch die französischen Berge. Nach jeder Etappe prüften sie unter anderem, ob die Laufräder noch rund liefen und sich die Kette noch auf jedes Ritzel schalten ließ."
+        },
+        {
+          "heading": false,
+          "text": "Das Siegerrad von Barra wog mit kompletter Ausrüstung 10,35 Kilogramm."
+        },
+        {
+          "heading": false,
+          "text": "Als Herse 1938 antrat, hatten er und sein Freund Narcisse, ein Rahmenbauer, das Gewicht ihres Rades auf 7,94 Kilogramm gebracht. Schutzbleche, Beleuchtung, Gepäckträger und breite Reifen waren eingerechnet. Sogar die Luftpumpe war dabei."
+        },
+        {
+          "heading": false,
+          "text": "An der Pumpe lässt sich besonders leicht Gewicht sparen. Man muss nur einigermaßen sicher sein, dass der Mann, mit dem man unterwegs ist, seine mitgebracht hat."
+        },
+        {
+          "heading": true,
+          "text": "Vier Etappen auf Schotter"
+        },
+        {
+          "heading": false,
+          "text": "Herse kam aus den Breguet-Flugzeugwerken. Dort hatte er Teile für Versuchsflugzeuge gefertigt, unter anderem für die Maschine, die 1930 ohne Zwischenlandung von Paris nach New York flog."
+        },
+        {
+          "heading": false,
+          "text": "Beim Fahrrad konnte er sich selbst in den Sattel setzen und seine Arbeit erproben. Lange Strecken war er gewohnt. Mit seiner Frau Marcelle hatte er auf dem Tandem Rekorde aufgestellt."
+        },
+        {
+          "heading": false,
+          "text": "1938 führte der Concours de Machines in vier Etappen über 680 Kilometer, meist auf steilen Schotterstraßen im Gebirge. Wie die Firma in ihrem Rückblick auf die Anfangsjahre berichtet, fuhr Herse einen Schnitt von 21,2 Kilometern pro Stunde."
+        },
+        {
+          "heading": false,
+          "text": "Da war noch die Sache mit dem Tretlager."
+        },
+        {
+          "heading": false,
+          "text": "Es sitzt im Rahmen, wo Unterrohr, Sitzrohr und die beiden Kettenstreben zusammentreffen. Rechts und links saßen die Kurbeln, mit denen sich Herse so viel Mühe gegeben hatte. Dazwischen steckte das zugekaufte Teil, das ihm die entscheidenden Strafpunkte einbrachte."
+        },
+        {
+          "heading": false,
+          "text": "Später fertigte er auch das Tretlager selbst. Er entschied sich für eingepresste Lager."
+        },
+        {
+          "heading": false,
+          "text": "1947 gewann ein Rad von René Herse den Concours in den französischen Alpen. Diesmal hatten die Prüfer keinen einzigen technischen Mangel zu vermerken."
+        }
+      ]
+    },
+    "image": photo29_0,
+    "hero": {
+      "image": photo29_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "AI-genereret illustration. Et fransk cykelværksted omkring 1938, frit fortolket med inspiration fra René Herses arbejde med lette komponenter.",
+      "altDa": "En klinge med pedalarm ligger på et arbejdsbord ved en fil, en stikpasser og en skruestik.",
+      "creditEn": "TEOB 10",
+      "captionEn": "AI-generated illustration. An imagined French bicycle workshop around 1938, inspired by René Herse’s work on lightweight components.",
+      "altEn": "A chainring and crank arm lie on a workbench beside a file, dividers and a vice.",
+      "creditDe": "TEOB 10",
+      "captionDe": "KI-generierte Illustration. Eine französische Fahrradwerkstatt um 1938, frei nachempfunden nach René Herses Arbeit an leichten Bauteilen.",
+      "altDe": "Ein Kettenblatt mit Kurbelarm liegt neben Feile, Stechzirkel und Schraubstock auf der Werkbank."
+    }
+  },
+  "john-olsen-adelaide-grand-prix": {
+    "id": "hist-000603",
+    "slug": "john-olsen-adelaide-grand-prix",
+    "date": "2027-01-13",
+    "year": "1995–1999",
+    "period": "1990-1999",
+    "periods": [
+      "1990-1999"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Tour Down Under afløser Formel 1!",
+      "year": "1995–1999",
+      "description": "John Olsen skulle finde noget at sætte i stedet for Adelaides Formel 1-løb. Da forslaget om et cykelløb kom på bordet, ville han gerne vide, hvem der skulle være tilskuere.",
+      "deck": "John Olsen skulle finde noget at sætte i stedet for Adelaides Formel 1-løb. Da forslaget om et cykelløb kom på bordet, ville han gerne vide, hvem der skulle være tilskuere.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Det var i telefonen, John Olsen efter eget udsagn fik at vide, at Melbourne havde taget Australiens Grand Prix fra Adelaide. I den anden ende var Jeff Kennett, regeringschefen i nabostaten Victoria."
+        },
+        {
+          "heading": false,
+          "text": "Det var i Victoria, man havde tænkt sig at køre løbet fremover."
+        },
+        {
+          "heading": false,
+          "text": "Olsen fortalte den australske tv- og radiostation ABC om samtalen i 2015. Der var gået godt et par årtier, og han kunne stadig huske, hvor svært han havde haft ved at tro på det, Kennett fortalte ham. Der var endnu nogle dage til, at resten af Australien skulle have besked."
+        },
+        {
+          "heading": true,
+          "text": "Fire måneder fra Adelaide til Melbourne"
+        },
+        {
+          "heading": false,
+          "text": "I november 1995 kørte Formel 1-feltet for sidste gang i Adelaides gader. Allerede i marts 1996 kørte det i Albert Park i Melbourne. Så hurtigt kunne det gå, når det ene løb lå sidst i sæsonen og det næste først."
+        },
+        {
+          "heading": false,
+          "text": "For en australsk tilskuer, der havde råd og lejlighed til at rejse efter bilerne, var ventetiden blevet ganske kort. I South Australia måtte man se sig om efter noget andet."
+        },
+        {
+          "heading": false,
+          "text": "Opgaven med at skaffe nye begivenheder til delstaten tilfaldt blandt andre de to politikere, der afløste hinanden som regeringschef, Dean Brown og John Olsen."
+        },
+        {
+          "heading": false,
+          "text": "De kunne stadig bruge en del af gaderne til det, de havde været brugt til før. I 1999 rykkede de australske V8-racerbiler ind på en udgave af den gamle bybane. Løbet blev siden kendt som Clipsal 500."
+        },
+        {
+          "heading": false,
+          "text": "Inden da havde et andet felt været gennem Adelaide. Tour Down Under havde haft premiere."
+        },
+        {
+          "heading": true,
+          "text": "En plads ved vejen"
+        },
+        {
+          "heading": false,
+          "text": "Det er nemt nok at stille sig op og tælle tilskuerne ved en indgang. Det er straks værre, hvis folk selv må bestemme, om de vil stå ved målstregen, i det første sving eller ude foran deres eget hus."
+        },
+        {
+          "heading": false,
+          "text": "Da Olsen i 2015 skulle forklare sin første indvending mod at bruge adskillige millioner på at få et internationalt cykelløb til South Australia, var det netop publikum, han kom tilbage til. Hvem i alverden tog hen for at se cykelløb?"
+        },
+        {
+          "heading": false,
+          "text": "Der skulle også gerne være noget at se på. Løbsdirektøren Mike Turtur ville have de europæiske professionelle hold til Australien. Og han skulle helst have dem til at rejse så tilfredse hjem igen, at de kunne finde på at tage turen en gang til."
+        },
+        {
+          "heading": false,
+          "text": "Det fik betydning for, hvor i South Australia folk kom til at se løbet. Holdene kunne blive boende i Adelaide, mens starten og målet flyttede rundt fra dag til dag. Turtur fortalte senere, at det gav ham omkring to timers kørsel fra byen at gøre godt med."
+        },
+        {
+          "heading": false,
+          "text": "Et par af de steder, han gerne ville have vist frem, kom dermed til at ligge lovlig langt væk. Det gjaldt blandt andet Flinders Ranges."
+        },
+        {
+          "heading": true,
+          "text": "Endnu et spørgsmål"
+        },
+        {
+          "heading": false,
+          "text": "På åbningsaftenen for Tour Down Under i januar 1999 behøvede tilskuerne nu ikke at tage længere væk end til East End i Adelaides centrum. Dagen efter, da rytterne skulle ud på landevejen, mødte folk igen op i tusindvis."
+        },
+        {
+          "heading": false,
+          "text": "Turtur husker, at Olsen på et tidspunkt i løbet af ugen puffede til ham. Regeringschefen havde et spørgsmål til løbsdirektøren."
+        },
+        {
+          "heading": false,
+          "text": "Om ikke de skulle gøre det en gang til."
+        }
+      ]
+    },
+    "en": {
+      "title": "The Tour Down Under takes over from Formula One!",
+      "year": "1995–1999",
+      "description": "John Olsen needed something to take the place of Adelaide’s Formula One Grand Prix. When someone suggested a bike race, he wanted to know who would come to watch it.",
+      "deck": "John Olsen needed something to take the place of Adelaide’s Formula One Grand Prix. When someone suggested a bike race, he wanted to know who would come to watch it.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "John Olsen remembers learning over the telephone that Melbourne had taken the Australian Grand Prix from Adelaide. On the other end of the line was Jeff Kennett, Premier of the neighbouring state of Victoria."
+        },
+        {
+          "heading": false,
+          "text": "Victoria was where they intended to run the race from then on."
+        },
+        {
+          "heading": false,
+          "text": "Olsen recalled the conversation in an interview with Australia’s ABC in 2015. More than two decades had passed and he could still remember how hard he’d found it to believe what Kennett was telling him. The rest of Australia wouldn’t hear the news for another few days."
+        },
+        {
+          "heading": true,
+          "text": "Four months between Grands Prix"
+        },
+        {
+          "heading": false,
+          "text": "In November 1995 the Formula One field raced through the streets of Adelaide for the last time. By March 1996 the cars were racing at Albert Park in Melbourne. One Grand Prix closed the season, the next opened it."
+        },
+        {
+          "heading": false,
+          "text": "For Australians with the time and money to follow the cars, the wait had been unusually short. South Australia faced a rather longer wait."
+        },
+        {
+          "heading": false,
+          "text": "Among those charged with finding new events for the state were two successive premiers, Dean Brown and John Olsen."
+        },
+        {
+          "heading": false,
+          "text": "Some of the streets could still serve their old purpose. In 1999 Australia’s V8s took to a version of the old street circuit in a race that would become known as the Clipsal 500."
+        },
+        {
+          "heading": false,
+          "text": "By then another field had been through Adelaide. The Tour Down Under had come to town."
+        },
+        {
+          "heading": true,
+          "text": "A spot by the road"
+        },
+        {
+          "heading": false,
+          "text": "It’s easy enough to count spectators as they come through a gate. It gets rather harder when they can choose between the finish line, the first bend and their own front door."
+        },
+        {
+          "heading": false,
+          "text": "Asked in 2015 about his initial reservations over spending several million dollars to bring an international bike race to South Australia, Olsen came back to the spectators. Who on earth went to watch a bike race?"
+        },
+        {
+          "heading": false,
+          "text": "There had to be something worth watching, too. Race director Mike Turtur wanted to bring the European professional teams to Australia. Ideally, they’d go home pleased enough with the trip to make it again."
+        },
+        {
+          "heading": false,
+          "text": "That had a bearing on where South Australians could see the race. The teams could stay in Adelaide while the start and finish moved from day to day. As Turtur explained later, that gave him a radius of about two hours’ drive from the city."
+        },
+        {
+          "heading": false,
+          "text": "A few places he’d have liked to show off were just beyond reach. The Flinders Ranges, for one."
+        },
+        {
+          "heading": true,
+          "text": "One more question"
+        },
+        {
+          "heading": false,
+          "text": "On the opening night of the Tour Down Under in January 1999, spectators had only to make their way to the East End of Adelaide. The next day, when the riders took to the open road, people turned out in their thousands again."
+        },
+        {
+          "heading": false,
+          "text": "Turtur remembers Olsen giving him a nudge later that week. The Premier had a question for the race director."
+        },
+        {
+          "heading": false,
+          "text": "Shouldn’t they do it again?"
+        }
+      ]
+    },
+    "de": {
+      "title": "Die Tour Down Under löst die Formel 1 ab!",
+      "year": "1995–1999",
+      "description": "John Olsen suchte Ersatz für das Formel-1-Rennen in Adelaide. Als ein Radrennen ins Gespräch kam, wollte er wissen, wer da zuschauen würde.",
+      "deck": "John Olsen suchte Ersatz für das Formel-1-Rennen in Adelaide. Als ein Radrennen ins Gespräch kam, wollte er wissen, wer da zuschauen würde.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Dass Melbourne Adelaide den Großen Preis von Australien weggeschnappt hatte, erfuhr John Olsen nach eigener Erinnerung am Telefon. Am anderen Ende der Leitung war Jeff Kennett, der Regierungschef des Nachbarstaats Victoria."
+        },
+        {
+          "heading": false,
+          "text": "In Victoria wollte man das Rennen künftig austragen."
+        },
+        {
+          "heading": false,
+          "text": "2015 erzählte Olsen dem australischen Sender ABC von dem Gespräch. Gut zwei Jahrzehnte waren vergangen, und er wusste noch genau, wie schwer es ihm gefallen war, Kennett zu glauben. Der Rest Australiens sollte erst einige Tage später davon erfahren."
+        },
+        {
+          "heading": true,
+          "text": "Vier Monate zwischen zwei Grand Prix"
+        },
+        {
+          "heading": false,
+          "text": "Im November 1995 fuhr die Formel 1 zum letzten Mal durch die Straßen von Adelaide. Schon im März 1996 drehten die Wagen im Albert Park in Melbourne ihre Runden. Das eine Rennen hatte die Saison beschlossen, das andere eröffnete die nächste."
+        },
+        {
+          "heading": false,
+          "text": "Wer in Australien Zeit und Geld hatte, den Rennwagen hinterherzureisen, hatte diesmal ungewöhnlich kurz warten müssen. Für den Bundesstaat South Australia sah das anders aus."
+        },
+        {
+          "heading": false,
+          "text": "Neue Veranstaltungen für den Bundesstaat zu finden, war unter anderem Aufgabe von Dean Brown und John Olsen, die nacheinander an der Spitze der Regierung standen."
+        },
+        {
+          "heading": false,
+          "text": "Ein Teil der Straßen ließ sich weiter für Autorennen nutzen. 1999 fuhren dort die australischen V8-Tourenwagen auf einer Variante des alten Stadtkurses. Das Rennen wurde später als Clipsal 500 bekannt."
+        },
+        {
+          "heading": false,
+          "text": "Da war schon ein anderes Feld durch Adelaide gefahren. Die Tour Down Under hatte Premiere gefeiert."
+        },
+        {
+          "heading": true,
+          "text": "Ein Platz an der Straße"
+        },
+        {
+          "heading": false,
+          "text": "An einem Eingang lassen sich die Zuschauer recht einfach zählen. Schwieriger wird es, wenn jeder selbst entscheiden kann, ob er an der Ziellinie steht, in der ersten Kurve oder vor der eigenen Haustür."
+        },
+        {
+          "heading": false,
+          "text": "Als Olsen 2015 erzählte, warum er anfangs Bedenken hatte, mehrere Millionen Dollar für ein internationales Radrennen in South Australia auszugeben, kam er wieder auf die Zuschauer zu sprechen. Wer ging denn bloß hin, um sich ein Radrennen anzusehen?"
+        },
+        {
+          "heading": false,
+          "text": "Den Zuschauern wollte man auch etwas bieten. Rennleiter Mike Turtur wollte die europäischen Profiteams nach Australien holen. Und sie sollten so zufrieden nach Hause fahren, dass sie die weite Reise ein zweites Mal auf sich nehmen würden."
+        },
+        {
+          "heading": false,
+          "text": "Davon hing auch ab, wo in South Australia man die Fahrer zu sehen bekam. Die Mannschaften konnten in Adelaide wohnen bleiben, während Start und Ziel von Tag zu Tag wechselten. Wie Turtur später erklärte, durfte die Fahrt von Adelaide aus etwa zwei Stunden dauern."
+        },
+        {
+          "heading": false,
+          "text": "Einige Gegenden, die er gern gezeigt hätte, lagen damit etwas zu weit weg. Dazu gehörten die Flinders Ranges."
+        },
+        {
+          "heading": true,
+          "text": "Noch eine Frage"
+        },
+        {
+          "heading": false,
+          "text": "Am ersten Abend der Tour Down Under im Januar 1999 brauchten die Zuschauer nur ins East End von Adelaide zu kommen. Als die Fahrer am nächsten Tag die erste Straßenetappe in Angriff nahmen, kamen die Leute wieder zu Tausenden."
+        },
+        {
+          "heading": false,
+          "text": "Turtur erinnert sich, wie Olsen ihn im Laufe der Woche anstupste. Der Regierungschef hatte eine Frage an den Rennleiter."
+        },
+        {
+          "heading": false,
+          "text": "Ob sie das nicht noch einmal machen sollten."
+        }
+      ]
+    },
+    "image": photo30_0,
+    "hero": {
+      "image": photo30_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "AI-genereret illustration. Da Formel 1 forlod Adelaide. Fri fortolkning af et sving på bybanen i 1990’erne.",
+      "altDa": "Træer kaster lange skygger over et tomt asfaltsving med rød og hvid kant. Byen ses i baggrunden.",
+      "creditEn": "TEOB 10",
+      "captionEn": "AI-generated illustration. After Formula One left Adelaide. An imagined bend on the street circuit in the 1990s.",
+      "altEn": "Trees cast long shadows across an empty bend with a red and white kerb. City buildings rise in the distance.",
+      "creditDe": "TEOB 10",
+      "captionDe": "KI-generierte Illustration. Adelaide nach dem Abschied der Formel 1. Frei gestaltete Kurve des Stadtkurses in den 1990er-Jahren.",
+      "altDe": "Lange Baumschatten fallen auf eine leere Asphaltkurve mit rot-weißem Randstein. Im Hintergrund liegt die Stadt."
+    }
+  },
+  "mike-turtur-adelaide-1999": {
+    "id": "hist-000604",
+    "slug": "mike-turtur-adelaide-1999",
+    "date": "2027-01-14",
+    "year": "1999",
+    "period": "1990-1999",
+    "periods": [
+      "1990-1999"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Mike Turtur manglede hegn",
+      "year": "1999",
+      "description": "På plakaten måtte arrangørerne forklare, at Tour Down Under var et cykelløb. Da feltet skulle køre den første aften i Adelaide, havde flere end ventet forstået beskeden.",
+      "deck": "På plakaten måtte arrangørerne forklare, at Tour Down Under var et cykelløb. Da feltet skulle køre den første aften i Adelaide, havde flere end ventet forstået beskeden.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Øverst på plakaten stod der med store bogstaver, hvad det nye løb hed. Nedenunder havde Mike Turtur og hans folk fundet det klogest at tilføje tre ord på engelsk."
+        },
+        {
+          "heading": false,
+          "text": "International cycle race."
+        },
+        {
+          "heading": false,
+          "text": "Mange år senere kunne Turtur more sig over, at der skulle en brugsanvisning til navnet Tour Down Under. Den 19. januar 1999 havde han lidt andet at se til."
+        },
+        {
+          "heading": false,
+          "text": "Det var tirsdag aften i East End i Adelaide. De professionelle skulle køre på en rundstrækning inde i byen, og langs ruten havde arrangørerne sat hegn op og sørget for folk til at holde styr på tilskuerne."
+        },
+        {
+          "heading": false,
+          "text": "Der manglede både hegn og folk."
+        },
+        {
+          "heading": true,
+          "text": "Hvor mange kommer der?"
+        },
+        {
+          "heading": false,
+          "text": "Turtur har et par gange fortalt om, hvor mange mennesker han havde regnet med at se den aften. I et interview med Cyclingnews i 2018 satte han tallet til mellem 10.000 og 15.000. Da det australske cykelblad Bicycling Australia senere spurgte ham, holdt han sig til de 10.000."
+        },
+        {
+          "heading": false,
+          "text": "Politiet anslog ifølge Turtur, at der var kommet flere end 40.000."
+        },
+        {
+          "heading": false,
+          "text": "Selv hvis vi lader løbsdirektøren få de sidste 5.000 med, var der stadig en hel del mennesker, han ikke havde regnet med."
+        },
+        {
+          "heading": false,
+          "text": "På en almindelig landevejsetape kan man være så heldig, at de tilskuere, der står tæt ved starten, er på vej hjem, længe inden de første ryttere når frem til målet. På en rundstrækning i en by er der god grund til at blive stående. Har man endelig fundet en plads, hvor man kan se, så kommer hele selskabet jo forbi igen."
+        },
+        {
+          "heading": true,
+          "text": "En dansker i gult"
+        },
+        {
+          "heading": false,
+          "text": "Tour Down Under begyndte med 42,5 kilometer. Den, der fik mest ud af dem, var Nicolaj Bo Larsen."
+        },
+        {
+          "heading": false,
+          "text": "Danskeren brugte en time, syv minutter og 35 sekunder på at blive den første etapevinder i løbets historie. Da han bagefter fik førertrøjen på, var den gul."
+        },
+        {
+          "heading": false,
+          "text": "Så var danskeren også til at få øje på næste dag. Nu skulle feltet fra North Adelaide til Strathalbyn, og denne gang var der 138,5 kilometer at gøre godt med. Ude ved vejen stod der igen tusindvis af mennesker, fortæller Turtur."
+        },
+        {
+          "heading": false,
+          "text": "Det var efterhånden et ganske omfattende arbejde at være løbsdirektør. Turtur tog sig i de første år også af tv, forsikring, sponsorer og markedsføring. Der gik efter hans eget skøn omkring ti år, før de for alvor fik delt opgaverne ud på flere hænder."
+        },
+        {
+          "heading": true,
+          "text": "Tilbage i Adelaide"
+        },
+        {
+          "heading": false,
+          "text": "Søndag var feltet tilbage på en rundstrækning i Adelaide. Denne gang skulle de køre 120 kilometer. Newzealænderen Graeme Miller vandt sidste etape. Den samlede vinder kom fra South Australia."
+        },
+        {
+          "heading": false,
+          "text": "Stuart O’Grady havde 21 sekunder at give af."
+        },
+        {
+          "heading": false,
+          "text": "Den første aften havde en dansker stået øverst på podiet. På løbets sidste dag stod der igen en dansker oppe ved siden af vinderen. Nu var det Jesper Skibby."
+        }
+      ]
+    },
+    "en": {
+      "title": "Mike Turtur ran short of barriers",
+      "year": "1999",
+      "description": "The organisers had to explain on the poster that the Tour Down Under was a bike race. By the time the riders lined up in Adelaide, rather more people than expected had got the message.",
+      "deck": "The organisers had to explain on the poster that the Tour Down Under was a bike race. By the time the riders lined up in Adelaide, rather more people than expected had got the message.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "The name of the new race appeared in large letters at the top of the poster. Underneath, Mike Turtur and his colleagues had thought it wise to add three words."
+        },
+        {
+          "heading": false,
+          "text": "International cycle race."
+        },
+        {
+          "heading": false,
+          "text": "Years later Turtur could laugh about having to explain what the Tour Down Under was. On 19 January 1999 he had other things on his mind."
+        },
+        {
+          "heading": false,
+          "text": "It was Tuesday evening in Adelaide’s East End. The professionals were to race on a city centre circuit. The organisers had put up barriers along the course and brought in stewards to look after the crowd."
+        },
+        {
+          "heading": false,
+          "text": "They were short of both."
+        },
+        {
+          "heading": true,
+          "text": "How many would turn up?"
+        },
+        {
+          "heading": false,
+          "text": "Turtur has given a couple of accounts of the crowd he expected that evening. In a 2018 interview with Cyclingnews he put the figure at between 10,000 and 15,000. When Bicycling Australia asked him later, he said 10,000."
+        },
+        {
+          "heading": false,
+          "text": "According to Turtur, the police put the crowd at more than 40,000."
+        },
+        {
+          "heading": false,
+          "text": "Even allowing the race director the extra 5,000 in his original estimate, that still left quite a few people he hadn’t bargained for."
+        },
+        {
+          "heading": false,
+          "text": "On a road stage, the crowd at the start may be on the way home long before the first riders reach the finish. On a city circuit there’s every reason to stay put. Once you’ve found a spot with a decent view, the whole lot will be coming past again."
+        },
+        {
+          "heading": true,
+          "text": "A Dane in yellow"
+        },
+        {
+          "heading": false,
+          "text": "The Tour Down Under opened with 42.5 kilometres of racing. The man who made the most of them was Nicolaj Bo Larsen."
+        },
+        {
+          "heading": false,
+          "text": "It took the Dane an hour, seven minutes and 35 seconds to become the first stage winner in the history of the race. The leader’s jersey he pulled on afterwards was yellow."
+        },
+        {
+          "heading": false,
+          "text": "That made him easy to pick out the following day. The field had 138.5 kilometres to ride from North Adelaide to Strathalbyn. Once again, Turtur recalls, spectators lined the road in their thousands."
+        },
+        {
+          "heading": false,
+          "text": "Running the race was turning into quite a job. In the early years Turtur also looked after television, insurance, sponsorship and marketing. By his reckoning it took about ten years to share the work out properly."
+        },
+        {
+          "heading": true,
+          "text": "Back in Adelaide"
+        },
+        {
+          "heading": false,
+          "text": "On Sunday the riders were back on a circuit in Adelaide, this time for 120 kilometres. New Zealand’s Graeme Miller won the final stage. The overall winner came from South Australia."
+        },
+        {
+          "heading": false,
+          "text": "Stuart O’Grady had 21 seconds to spare."
+        },
+        {
+          "heading": false,
+          "text": "On the opening night a Dane had stood on the top step of the podium. On the last day there was a Dane on the step beside the winner. This time it was Jesper Skibby."
+        }
+      ]
+    },
+    "de": {
+      "title": "Mike Turtur hatte zu wenige Absperrgitter",
+      "year": "1999",
+      "description": "Auf dem Plakat erklärten die Veranstalter eigens, dass die Tour Down Under ein Radrennen war. Als die Fahrer am ersten Abend in Adelaide an den Start gingen, hatten mehr Leute als erwartet den Hinweis verstanden.",
+      "deck": "Auf dem Plakat erklärten die Veranstalter eigens, dass die Tour Down Under ein Radrennen war. Als die Fahrer am ersten Abend in Adelaide an den Start gingen, hatten mehr Leute als erwartet den Hinweis verstanden.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Ganz oben auf dem Plakat stand in großen Buchstaben der Name des neuen Rennens. Mike Turtur und seine Leute hatten es für ratsam gehalten, darunter noch drei englische Wörter zu setzen."
+        },
+        {
+          "heading": false,
+          "text": "International cycle race."
+        },
+        {
+          "heading": false,
+          "text": "Viele Jahre später konnte Turtur darüber lachen, dass der Name Tour Down Under einer Erklärung bedurft hatte. Am 19. Januar 1999 hatte er anderes zu tun."
+        },
+        {
+          "heading": false,
+          "text": "Es war Dienstagabend im East End von Adelaide. Die Profis sollten auf einem Rundkurs in der Innenstadt fahren. Entlang der Strecke hatten die Veranstalter Absperrgitter aufgestellt und für Ordner gesorgt, die sich um die Zuschauer kümmern sollten."
+        },
+        {
+          "heading": false,
+          "text": "Von beidem gab es zu wenig."
+        },
+        {
+          "heading": true,
+          "text": "Wie viele würden kommen?"
+        },
+        {
+          "heading": false,
+          "text": "Turtur hat mehrmals erzählt, mit wie vielen Zuschauern er an jenem Abend gerechnet hatte. In einem Interview mit Cyclingnews nannte er 2018 eine Zahl zwischen 10.000 und 15.000. Als ihn später die Zeitschrift Bicycling Australia fragte, sprach er von 10.000."
+        },
+        {
+          "heading": false,
+          "text": "Die Polizei schätzte die Zahl der Zuschauer laut Turtur auf über 40.000."
+        },
+        {
+          "heading": false,
+          "text": "Selbst wenn man dem Rennleiter die zusätzlichen 5.000 zugutehält, blieben noch allerhand Leute übrig, mit denen er nicht gerechnet hatte."
+        },
+        {
+          "heading": false,
+          "text": "Bei einer Straßenetappe sind die Zuschauer am Start mitunter längst auf dem Heimweg, wenn die ersten Fahrer das Ziel erreichen. Auf einem Stadtrundkurs hat man allen Grund, stehen zu bleiben. Hat man erst einmal einen Platz mit guter Sicht gefunden, kommt das ganze Feld noch einmal vorbei."
+        },
+        {
+          "heading": true,
+          "text": "Ein Däne in Gelb"
+        },
+        {
+          "heading": false,
+          "text": "Zum Auftakt der Tour Down Under waren 42,5 Kilometer zu fahren. Für Nicolaj Bo Larsen lohnten sich diese 42,5 Kilometer besonders."
+        },
+        {
+          "heading": false,
+          "text": "Nach einer Stunde, sieben Minuten und 35 Sekunden stand der Däne als erster Etappensieger in der Geschichte der Rundfahrt fest. Das Trikot, das er als Spitzenreiter überstreifte, war gelb."
+        },
+        {
+          "heading": false,
+          "text": "So war er auch am nächsten Tag leicht zu erkennen. Von North Adelaide nach Strathalbyn hatte das Feld diesmal 138,5 Kilometer vor sich. Wieder standen Tausende an der Straße, erinnert sich Turtur."
+        },
+        {
+          "heading": false,
+          "text": "Als Rennleiter hatte er mittlerweile allerhand zu tun. In den ersten Jahren kümmerte er sich auch um Fernsehen, Versicherungen, Sponsoren und Vermarktung. Nach seiner Schätzung dauerte es rund zehn Jahre, bis die Arbeit auf genügend Schultern verteilt war."
+        },
+        {
+          "heading": true,
+          "text": "Zurück in Adelaide"
+        },
+        {
+          "heading": false,
+          "text": "Am Sonntag fuhr das Feld wieder auf einem Rundkurs in Adelaide. Diesmal waren es 120 Kilometer. Der Neuseeländer Graeme Miller gewann die Schlussetappe. Der Gesamtsieger kam aus dem Bundesstaat South Australia."
+        },
+        {
+          "heading": false,
+          "text": "Stuart O’Grady hatte 21 Sekunden Vorsprung."
+        },
+        {
+          "heading": false,
+          "text": "Am ersten Abend hatte ein Däne ganz oben auf dem Podium gestanden. Am letzten Tag stand wieder ein Däne dort, diesmal neben dem Sieger. Es war Jesper Skibby."
+        }
+      ]
+    },
+    "image": photo31_0,
+    "hero": {
+      "image": photo31_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "AI-genereret illustration. Tilskuerne står tæt i Adelaides East End. En fortolkning af Tour Down Unders åbningsaften den 19. januar 1999.",
+      "altDa": "Fem ryttere suser gennem aftensolen mellem tætte rækker af tilskuere langs en allé.",
+      "creditEn": "TEOB 10",
+      "captionEn": "AI-generated illustration. Crowds line the streets of Adelaide’s East End. An impression of the opening evening of the Tour Down Under on 19 January 1999.",
+      "altEn": "Five cyclists speed along a tree-lined street between packed rows of spectators in the evening sun.",
+      "creditDe": "TEOB 10",
+      "captionDe": "KI-generierte Illustration. Dichtes Gedränge im East End von Adelaide. Eine Szene zum Auftakt der Tour Down Under am Abend des 19. Januar 1999.",
+      "altDe": "Fünf Rennfahrer fahren in der Abendsonne durch eine von Bäumen und dichten Zuschauerreihen gesäumte Straße."
+    }
+  },
+  "stuart-ogrady-roger-legeay-adelaide": {
+    "id": "hist-000605",
+    "slug": "stuart-ogrady-roger-legeay-adelaide",
+    "date": "2027-01-15",
+    "year": "1998–1999",
+    "period": "1990-1999",
+    "periods": [
+      "1990-1999"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Sådan fik O’Grady sit franske hold til Adelaide",
+      "year": "1998–1999",
+      "description": "Roger Legeay havde en ganske bestemt opfattelse af, hvor hans ryttere skulle træne om vinteren. Stuart O’Grady ville gerne have dem med hjem.",
+      "deck": "Roger Legeay havde en ganske bestemt opfattelse af, hvor hans ryttere skulle træne om vinteren. Stuart O’Grady ville gerne have dem med hjem.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Når Stuart O’Grady kom hjem til Adelaide, kunne han kigge ind til sin gamle træner. Mike Turtur havde trænet ham på South Australian Sports Institute. I 1998 havde O’Grady noget med til ham fra Frankrig."
+        },
+        {
+          "heading": false,
+          "text": "Han smed den gule trøje på Turturs skrivebord."
+        },
+        {
+          "heading": false,
+          "text": "Sådan huskede O’Grady det, da australsk ABC i 2025 bad ham fortælle om de første år med Tour Down Under. Han mente nok, at trøjen havde hjulpet lidt på sagen."
+        },
+        {
+          "heading": false,
+          "text": "På det tidspunkt gik Turtur og forsøgte at få et internationalt etapeløb på benene i South Australia. Der kunne næppe have været et bedre tidspunkt for en lokal rytter at komme hjem med netop den trøje. Man skulle helt tilbage til Phil Anderson i 1982 for at finde den forrige australier, der havde ført Tour de France."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady havde imidlertid et andet ærinde, som han måtte ordne i Frankrig."
+        },
+        {
+          "heading": true,
+          "text": "Vinter i Sydfrankrig"
+        },
+        {
+          "heading": false,
+          "text": "Det franske GAN-hold tog om vinteren på træningslejr i Sydfrankrig. Selv dér kunne vejret være temmelig vinterligt, fortæller O’Grady. Til gengæld kendte man turen. Sådan havde man båret sig ad i al den tid, Roger Legeay havde været med."
+        },
+        {
+          "heading": false,
+          "text": "Det var Legeay, der var chef. Skulle holdet i stedet til Australien i januar, måtte O’Grady have ham med på idéen."
+        },
+        {
+          "heading": false,
+          "text": "Det er én ting at få en australier til at køre cykelløb i Australien. Han har som regel en hel del at ordne derhjemme i forvejen. Noget andet er at få den mand, der lægger vinterens program, til at sende et helt hold om på den anden side af kloden for at køre et løb, ingen endnu havde set."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady har selv givet en ganske jordnær forklaring på, at det lykkedes. Han havde haft et par gode år. Nu ville Legeay gerne gøre ham en personlig tjeneste."
+        },
+        {
+          "heading": false,
+          "text": "Da rytterne kom til start i Adelaide i januar 1999, stod der Crédit Agricole på trøjerne."
+        },
+        {
+          "heading": true,
+          "text": "Det rygtedes i feltet"
+        },
+        {
+          "heading": false,
+          "text": "O’Grady havde også fået arbejde som ambassadør for det nye løb. Meget af det kunne han klare fra sadlen. Når han lå og kørte rundt i Europa sammen med kollegerne, fortalte han dem om vejret hjemme i Australien, og hvor godt man kunne træne der."
+        },
+        {
+          "heading": false,
+          "text": "Arrangørerne hjalp til med gode hoteller og flybilletter på business class. Alligevel var Turtur udmærket klar over, hvor lidt der skulle til for at sætte det hele over styr. Hvis de europæiske hold fik en dårlig oplevelse, kunne det blive svært at få dem til at komme igen."
+        },
+        {
+          "heading": false,
+          "text": "Hjemme i Adelaide fik O’Grady selv temmelig travlt. Han vandt tredje etape fra Glenelg til Victor Harbor og sad efter seks dage øverst i klassementet. Jesper Skibby var nærmest, 21 sekunder efter."
+        },
+        {
+          "heading": false,
+          "text": "Legeay havde fået en samlet sejr ud af sin tjeneste. O’Grady havde fået nogle nye kolleger til arbejdet som ambassadør."
+        },
+        {
+          "heading": false,
+          "text": "Tilbage i Europa gik snakken i feltet om, hvor godt de havde haft det i Australien. Nu kunne han lade de andre fortælle."
+        },
+        {
+          "heading": false,
+          "text": "Mange år senere overtog han Turturs arbejde som løbsdirektør. Da ABC spurgte ham, hvad han var særlig stolt af, kom han ind på den fornøjelse, han havde ved at stå i lufthavnen i Adelaide og tage imod rytterne."
+        }
+      ]
+    },
+    "en": {
+      "title": "How O’Grady brought his French team to Adelaide",
+      "year": "1998–1999",
+      "description": "Roger Legeay had firm ideas about where his riders should train in winter. Stuart O’Grady wanted to take them home with him.",
+      "deck": "Roger Legeay had firm ideas about where his riders should train in winter. Stuart O’Grady wanted to take them home with him.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Whenever Stuart O’Grady came home to Adelaide, there was an old coach he could drop in on. Mike Turtur had coached him at the South Australian Sports Institute. In 1998 O’Grady brought him something from France."
+        },
+        {
+          "heading": false,
+          "text": "He tossed the yellow jersey onto Turtur’s desk."
+        },
+        {
+          "heading": false,
+          "text": "That was how O’Grady remembered it when Australia’s ABC asked him in 2025 about the early days of the Tour Down Under. He thought the jersey had probably helped a bit."
+        },
+        {
+          "heading": false,
+          "text": "Turtur was trying to get an international stage race off the ground in South Australia. A local rider could hardly have picked a better time to come home with that particular jersey. The last Australian to lead the Tour de France had been Phil Anderson in 1982."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady still had a little business to attend to back in France."
+        },
+        {
+          "heading": true,
+          "text": "Winter in the south of France"
+        },
+        {
+          "heading": false,
+          "text": "The French GAN team held its winter training camps in the south of France. Even there the weather could be decidedly wintry, O’Grady recalled. At least everyone knew the routine. They’d been doing it that way for as long as Roger Legeay had been with the team."
+        },
+        {
+          "heading": false,
+          "text": "Legeay was the boss. If the team were to spend January in Australia instead, O’Grady would have to win him over."
+        },
+        {
+          "heading": false,
+          "text": "It’s one thing to persuade an Australian to race in Australia. He usually has plenty to see to at home anyway. It’s quite another to persuade the man who draws up the winter programme to send a whole team halfway round the world for a race nobody has ever seen."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady’s explanation was simple enough. He’d had a couple of good years. Legeay was willing to do him a personal favour."
+        },
+        {
+          "heading": false,
+          "text": "By the time the riders lined up in Adelaide in January 1999, the name on their jerseys was Crédit Agricole."
+        },
+        {
+          "heading": true,
+          "text": "Word got round the bunch"
+        },
+        {
+          "heading": false,
+          "text": "O’Grady had also taken on the job of race ambassador. He could do much of it from the saddle. Riding alongside his fellow professionals in Europe, he’d tell them about the weather back home and how much training they could get in."
+        },
+        {
+          "heading": false,
+          "text": "The organisers helped with good hotels and business-class flights. Turtur knew how easily it could all go wrong. If the European teams had a bad trip, he might struggle to get them back."
+        },
+        {
+          "heading": false,
+          "text": "In Adelaide O’Grady had a busy week himself. He won stage three from Glenelg to Victor Harbor and led the standings after six days. Jesper Skibby was closest, 21 seconds behind."
+        },
+        {
+          "heading": false,
+          "text": "Legeay had an overall victory to show for his favour. O’Grady had some help with his duties as ambassador."
+        },
+        {
+          "heading": false,
+          "text": "Back in Europe the talk in the bunch was of the good time they’d had in Australia. Now he could leave the telling to the others."
+        },
+        {
+          "heading": false,
+          "text": "Years later O’Grady succeeded Turtur as race director. Asked by ABC what made him particularly proud, he spoke of the pleasure of standing at Adelaide Airport welcoming the riders."
+        }
+      ]
+    },
+    "de": {
+      "title": "Wie O’Grady sein französisches Team nach Adelaide holte",
+      "year": "1998–1999",
+      "description": "Roger Legeay hatte genaue Vorstellungen davon, wo seine Fahrer im Winter trainieren sollten. Stuart O’Grady wollte sie mit nach Hause nehmen.",
+      "deck": "Roger Legeay hatte genaue Vorstellungen davon, wo seine Fahrer im Winter trainieren sollten. Stuart O’Grady wollte sie mit nach Hause nehmen.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Wenn Stuart O’Grady nach Adelaide zurückkam, konnte er bei seinem früheren Trainer vorbeischauen. Mike Turtur hatte ihn am South Australian Sports Institute betreut. 1998 brachte ihm O’Grady etwas aus Frankreich mit."
+        },
+        {
+          "heading": false,
+          "text": "Er warf das Gelbe Trikot auf Turturs Schreibtisch."
+        },
+        {
+          "heading": false,
+          "text": "So erinnerte sich O’Grady, als ihn der australische Sender ABC 2025 nach den Anfängen der Tour Down Under fragte. Das Trikot habe wohl ein wenig geholfen, meinte er."
+        },
+        {
+          "heading": false,
+          "text": "Turtur versuchte damals, in South Australia ein internationales Etappenrennen auf die Beine zu stellen. Für einen Fahrer aus Adelaide war es ein denkbar günstiger Zeitpunkt, ausgerechnet mit diesem Trikot heimzukommen. Der letzte Australier an der Spitze der Tour de France war 1982 Phil Anderson gewesen."
+        },
+        {
+          "heading": false,
+          "text": "Eine Sache hatte O’Grady allerdings noch in Frankreich zu erledigen."
+        },
+        {
+          "heading": true,
+          "text": "Winter in Südfrankreich"
+        },
+        {
+          "heading": false,
+          "text": "Die französische Mannschaft GAN hielt ihre Wintertrainingslager in Südfrankreich ab. Selbst dort konnte es ausgesprochen winterlich zugehen, erzählt O’Grady. Immerhin wusste man, was einen erwartete. Seit Roger Legeay bei der Mannschaft war, hatte man es so gehalten."
+        },
+        {
+          "heading": false,
+          "text": "Legeay war der Chef. Sollte die Mannschaft im Januar stattdessen nach Australien reisen, musste O’Grady ihn überzeugen."
+        },
+        {
+          "heading": false,
+          "text": "Einen Australier dazu zu bringen, in Australien Rennen zu fahren, ist die eine Sache. Zu Hause hat er meist ohnehin genug zu erledigen. Den Mann, der das Winterprogramm zusammenstellt, musste man dazu bringen, eine ganze Mannschaft um die halbe Welt zu schicken. Für ein Rennen, das noch niemand gesehen hatte."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady erklärte sich die Zusage ganz einfach. Er hatte ein paar gute Jahre hinter sich. Nun wollte Legeay ihm einen persönlichen Gefallen tun."
+        },
+        {
+          "heading": false,
+          "text": "Als die Fahrer im Januar 1999 in Adelaide am Start standen, stand auf ihren Trikots Crédit Agricole."
+        },
+        {
+          "heading": true,
+          "text": "Im Peloton sprach es sich herum"
+        },
+        {
+          "heading": false,
+          "text": "O’Grady war auch Botschafter des neuen Rennens geworden. Einen guten Teil der Arbeit konnte er im Sattel erledigen. Wenn er in Europa neben seinen Kollegen im Feld fuhr, erzählte er ihnen vom Wetter daheim und davon, wie gut man dort trainieren konnte."
+        },
+        {
+          "heading": false,
+          "text": "Die Veranstalter sorgten für gute Hotels und Flüge in der Businessclass. Turtur wusste, wie leicht alles schiefgehen konnte. Hatten die europäischen Teams die Reise in schlechter Erinnerung, würde es schwer werden, sie ein zweites Mal zu holen."
+        },
+        {
+          "heading": false,
+          "text": "In Adelaide hatte O’Grady selbst alle Hände voll zu tun. Er gewann die dritte Etappe von Glenelg nach Victor Harbor und lag nach sechs Tagen in der Gesamtwertung vorn. Am nächsten kam ihm Jesper Skibby mit 21 Sekunden Rückstand."
+        },
+        {
+          "heading": false,
+          "text": "Für Legeay war bei der Sache ein Gesamtsieg herausgesprungen. O’Grady bekam Unterstützung als Botschafter."
+        },
+        {
+          "heading": false,
+          "text": "Zurück in Europa erzählten die Fahrer im Feld, wie gut es ihnen in Australien gefallen hatte. Jetzt konnte O’Grady die anderen erzählen lassen."
+        },
+        {
+          "heading": false,
+          "text": "Viele Jahre später wurde er Turturs Nachfolger als Rennleiter. Als ihn ABC fragte, worauf er besonders stolz sei, erzählte er, wie gern er am Flughafen von Adelaide die Fahrer in Empfang nimmt."
+        }
+      ]
+    },
+    "image": photo32_0,
+    "hero": {
+      "image": photo32_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Stuart_O%27GRADY.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creditDa": "Eric Houdas / Wikimedia Commons",
+      "captionDa": "Stuart O’Grady i Crédit Agricoles trøje ved Paris–Tours i 2002.",
+      "altDa": "O’Grady med solbriller på skyggen af sin grønne kasket.",
+      "creditEn": "Eric Houdas / Wikimedia Commons",
+      "captionEn": "Stuart O’Grady in Crédit Agricole colours at Paris–Tours in 2002.",
+      "altEn": "O’Grady with sunglasses resting on the peak of his green cap.",
+      "creditDe": "Eric Houdas / Wikimedia Commons",
+      "captionDe": "Stuart O’Grady im Trikot von Crédit Agricole bei Paris–Tours 2002.",
+      "altDe": "O’Grady mit der Sonnenbrille auf dem Schirm seiner grünen Rennmütze."
+    }
+  },
+  "omloop-muren-vollering-van-der-poel": {
+    "id": "hist-000695",
+    "slug": "omloop-muren-vollering-van-der-poel",
+    "date": "2027-01-15",
+    "year": "2026–2027",
+    "period": "2020-2029",
+    "periods": [
+      "2020-2029"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Kun én fulgte Vollering over Muren",
+      "year": "2026–2027",
+      "description": "Mathieu van der Poel kom alene over Muren i Geraardsbergen. Demi Vollering havde selskab. På vej til Ninove i 2026 fik hun god brug for den rytter, hun havde forsøgt at sætte.",
+      "deck": "Mathieu van der Poel kom alene over Muren i Geraardsbergen. Demi Vollering havde selskab. På vej til Ninove i 2026 fik hun god brug for den rytter, hun havde forsøgt at sætte.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Da Kasia Niewiadoma-Phinney nåede op til Demi Vollering, havde hun allerede måttet slide for at lukke et hul på samme bakke. Det værste stykke manglede endnu."
+        },
+        {
+          "heading": false,
+          "text": "De var i Geraardsbergen på den sidste del af kvindernes Omloop Het Nieuwsblad. Nede på Vesten, hvor vejen begynder at stige, havde Vollering sat farten op. Der var kommet huller, og den polske mester var havnet på den gale side af et af dem."
+        },
+        {
+          "heading": false,
+          "text": "Vollering havde til gengæld en holdkammerat lige ved hånden og en anden lidt længere oppe ad vejen."
+        },
+        {
+          "heading": false,
+          "text": "Franziska Koch overtog føringen. Foran sad Elise Chabbey i en gruppe på fire, der nu blev hentet ind. For Niewiadoma-Phinney gjaldt det om at få lukket hullet, inden brostenene for alvor rejste sig."
+        },
+        {
+          "heading": false,
+          "text": "Hun nåede det lige akkurat."
+        },
+        {
+          "heading": false,
+          "text": "Da Vollering angreb på det stejle stykke, var der kun én, der kunne gå med. Hende, der lige havde haft så meget besvær med at komme derop."
+        },
+        {
+          "heading": true,
+          "text": "To bakker med brosten"
+        },
+        {
+          "heading": false,
+          "text": "I mændenes løb havde Mathieu van der Poel også måttet passe på for overhovedet at komme med i det rigtige udbrud."
+        },
+        {
+          "heading": false,
+          "text": "På Molenberg var en rytter styrtet lige foran ham. Van der Poel slap forbi og fik fat i Florian Vermeersch, som havde angrebet. Sammen med Tim van Dijke nåede de op til de tidlige udbrydere."
+        },
+        {
+          "heading": false,
+          "text": "Molenberg og Muren ligger begge i de flamske Ardenner, og begge steder er der brosten. I beretningen om Van der Poels første sejr i Omloop er det værd at holde de to bakker adskilt."
+        },
+        {
+          "heading": false,
+          "text": "På Molenberg fik han selskab af de mænd, han skulle køre væk fra. På Muren gjorde han det."
+        },
+        {
+          "heading": false,
+          "text": "Der var 16 kilometer til mål, da han kørte alene. Over Bosberg og videre til Ninove skulle han selv tage samtlige føringer. Van Dijke blev nummer to, 22 sekunder efter vinderen. Vermeersch tog tredjepladsen."
+        },
+        {
+          "heading": true,
+          "text": "To om arbejdet"
+        },
+        {
+          "heading": false,
+          "text": "For Vollering var der en oplagt fordel ved, at Niewiadoma-Phinney var nået med over Muren. Hver gang den ene slog ud, kunne den anden tage vinden."
+        },
+        {
+          "heading": false,
+          "text": "Bagude sad blandt andre Lorena Wiebes. Hvis de to forreste begyndte at lure på hinanden for tidligt, risikerede de at få en af verdens hurtigste sprintere med til en spurt, som de ellers havde udsigt til at køre alene."
+        },
+        {
+          "heading": false,
+          "text": "De skiftedes til at føre, indtil de var inde på den sidste kilometer. Så fik Niewiadoma-Phinney hollænderen til at køre først ind på opløbsstrækningen."
+        },
+        {
+          "heading": false,
+          "text": "Med 150 meter igen åbnede Vollering spurten. Denne gang kom den polske mester ikke op på siden af hende."
+        },
+        {
+          "heading": false,
+          "text": "Wiebes vandt ganske rigtigt sin spurt i Ninove. Der var gået 21 sekunder, siden Vollering vandt sin."
+        },
+        {
+          "heading": false,
+          "text": "Lørdag den 27. februar 2027 står begge udgaver af Omloop igen i UCI’s kalender. I resultatlisterne fra 2026 er der næsten samme tidsforskel at finde to forskellige steder."
+        },
+        {
+          "heading": false,
+          "text": "Der var 22 sekunder fra herrernes vinder til nummer to. Hos kvinderne skulle man 21 sekunder tilbage for at finde nummer tre."
+        }
+      ]
+    },
+    "en": {
+      "title": "Only one rider followed Vollering over the Muur",
+      "year": "2026–2027",
+      "description": "Mathieu van der Poel crested the Muur van Geraardsbergen alone. Demi Vollering had company. On the way to Ninove in 2026 she had good reason to be grateful for the rider she’d tried to drop.",
+      "deck": "Mathieu van der Poel crested the Muur van Geraardsbergen alone. Demi Vollering had company. On the way to Ninove in 2026 she had good reason to be grateful for the rider she’d tried to drop.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "By the time Kasia Niewiadoma-Phinney drew level with Demi Vollering, she’d already put in one hard effort on the climb. The worst was still to come."
+        },
+        {
+          "heading": false,
+          "text": "They were in Geraardsbergen in the closing stages of the women’s Omloop Het Nieuwsblad. Down on the Vesten, where the road starts to rise, Vollering had lifted the pace. Gaps opened in the bunch and the Polish champion found herself on the wrong side of one."
+        },
+        {
+          "heading": false,
+          "text": "Vollering had one team-mate to hand and another a little further up the road."
+        },
+        {
+          "heading": false,
+          "text": "Franziska Koch took over at the front. Ahead, Elise Chabbey was in a break of four that Koch was bringing back. Niewiadoma-Phinney had to close her own gap before the cobbles pitched up in earnest."
+        },
+        {
+          "heading": false,
+          "text": "She just made it."
+        },
+        {
+          "heading": false,
+          "text": "When Vollering attacked on the steep section, only one rider could follow. The very one who’d had such a job getting there."
+        },
+        {
+          "heading": true,
+          "text": "Two cobbled climbs"
+        },
+        {
+          "heading": false,
+          "text": "In the men’s race Mathieu van der Poel had needed his wits about him just to make the right move."
+        },
+        {
+          "heading": false,
+          "text": "A rider crashed right in front of him on the Molenberg. Van der Poel slipped past and caught Florian Vermeersch, who’d gone on the attack. With Tim van Dijke they caught the early break."
+        },
+        {
+          "heading": false,
+          "text": "The Molenberg and the Muur are both cobbled climbs in the Flemish Ardennes. In the story of Van der Poel’s first Omloop win it’s worth keeping them apart."
+        },
+        {
+          "heading": false,
+          "text": "On the Molenberg he joined the men he needed to drop. On the Muur he dropped them."
+        },
+        {
+          "heading": false,
+          "text": "He went clear with 16 kilometres to go. Over the Bosberg and on to Ninove, every turn on the front was his. Van Dijke took second, 22 seconds down. Vermeersch was third."
+        },
+        {
+          "heading": true,
+          "text": "Sharing the work"
+        },
+        {
+          "heading": false,
+          "text": "For Vollering there was a distinct advantage to having Niewiadoma-Phinney with her over the Muur. Each time one swung off, the other could take the wind."
+        },
+        {
+          "heading": false,
+          "text": "Lorena Wiebes was among the chasers. If the two leaders started watching one another too soon, they might find themselves having to sprint against one of the fastest sprinters in the world."
+        },
+        {
+          "heading": false,
+          "text": "They traded turns into the final kilometre. Then Niewiadoma-Phinney got the Dutchwoman to lead onto the finishing straight."
+        },
+        {
+          "heading": false,
+          "text": "Vollering opened the sprint with 150 metres to go. This time the Polish champion couldn’t draw level."
+        },
+        {
+          "heading": false,
+          "text": "Wiebes duly won her sprint in Ninove. Vollering had won hers 21 seconds earlier."
+        },
+        {
+          "heading": false,
+          "text": "Both editions of the Omloop are on the UCI calendar for Saturday 27 February 2027. In the 2026 results, almost the same gap appears in two different places."
+        },
+        {
+          "heading": false,
+          "text": "In the men’s race, 22 seconds separated first and second. In the women’s race you had to go back 21 seconds to find third."
+        }
+      ]
+    },
+    "de": {
+      "title": "Nur eine folgte Vollering über die Muur",
+      "year": "2026–2027",
+      "description": "Mathieu van der Poel kam allein über die Muur von Geraardsbergen. Demi Vollering hatte Gesellschaft. Auf dem Weg nach Ninove konnte sie 2026 ausgerechnet die Fahrerin gut gebrauchen, die sie hatte abschütteln wollen.",
+      "deck": "Mathieu van der Poel kam allein über die Muur von Geraardsbergen. Demi Vollering hatte Gesellschaft. Auf dem Weg nach Ninove konnte sie 2026 ausgerechnet die Fahrerin gut gebrauchen, die sie hatte abschütteln wollen.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Als Kasia Niewiadoma-Phinney zu Demi Vollering aufschloss, hatte sie sich an diesem Anstieg schon einmal kräftig anstrengen müssen. Das steilste Stück kam erst noch."
+        },
+        {
+          "heading": false,
+          "text": "Die Fahrerinnen hatten im Finale des Omloop Het Nieuwsblad Geraardsbergen erreicht. Unten auf der Vesten, wo die Straße zu steigen beginnt, hatte Vollering das Tempo angezogen. Im Feld taten sich Lücken auf. Die polnische Meisterin saß hinter einer davon."
+        },
+        {
+          "heading": false,
+          "text": "Vollering hatte eine Teamkollegin neben sich und eine weitere etwas weiter vorn."
+        },
+        {
+          "heading": false,
+          "text": "Franziska Koch übernahm die Führung und holte die vierköpfige Spitzengruppe mit Elise Chabbey ein. Niewiadoma-Phinney musste die Lücke zu Vollering schließen, bevor es auf dem Kopfsteinpflaster richtig steil wurde."
+        },
+        {
+          "heading": false,
+          "text": "Sie schaffte es gerade noch."
+        },
+        {
+          "heading": false,
+          "text": "Als Vollering im Steilstück antrat, konnte nur eine mitgehen. Ausgerechnet die Fahrerin, die eben noch solche Mühe gehabt hatte, den Anschluss zu finden."
+        },
+        {
+          "heading": true,
+          "text": "Zwei Anstiege auf Kopfsteinpflaster"
+        },
+        {
+          "heading": false,
+          "text": "Bei den Männern hatte auch Mathieu van der Poel aufpassen müssen, um überhaupt in die richtige Gruppe zu kommen."
+        },
+        {
+          "heading": false,
+          "text": "Am Molenberg stürzte unmittelbar vor ihm ein Fahrer. Van der Poel kam vorbei und schloss zu Florian Vermeersch auf, der angegriffen hatte. Zusammen mit Tim van Dijke holten sie die frühen Ausreißer ein."
+        },
+        {
+          "heading": false,
+          "text": "Molenberg und Muur liegen beide in den Flämischen Ardennen, beide sind gepflastert. Bei Van der Poels erstem Sieg im Omloop lohnt es sich, die beiden Anstiege auseinanderzuhalten."
+        },
+        {
+          "heading": false,
+          "text": "Am Molenberg fand er die Begleiter, die er noch abschütteln musste. An der Muur schüttelte er sie ab."
+        },
+        {
+          "heading": false,
+          "text": "Noch 16 Kilometer waren zu fahren, als er sich absetzte. Über den Bosberg und weiter bis Ninove musste er jede Führung selbst übernehmen. Van Dijke wurde mit 22 Sekunden Rückstand Zweiter, Vermeersch Dritter."
+        },
+        {
+          "heading": true,
+          "text": "Zu zweit im Wind"
+        },
+        {
+          "heading": false,
+          "text": "Für Vollering hatte es einen handfesten Vorteil, dass Niewiadoma-Phinney mit ihr über die Muur gekommen war. Scherte die eine aus, konnte die andere in den Wind gehen."
+        },
+        {
+          "heading": false,
+          "text": "Zu den Verfolgerinnen gehörte Lorena Wiebes. Fingen die beiden vorn zu früh an, einander zu belauern, bekamen sie es womöglich im Sprint noch mit einer der schnellsten Sprinterinnen der Welt zu tun."
+        },
+        {
+          "heading": false,
+          "text": "Bis zum letzten Kilometer wechselten sie sich in der Führung ab. Dann brachte Niewiadoma-Phinney die Niederländerin dazu, als Erste auf die Zielgerade einzubiegen."
+        },
+        {
+          "heading": false,
+          "text": "150 Meter vor dem Ziel eröffnete Vollering den Sprint. Diesmal kam die polnische Meisterin nicht mehr auf ihre Höhe."
+        },
+        {
+          "heading": false,
+          "text": "Wiebes gewann in Ninove tatsächlich ihren Sprint. Vollering hatte ihren 21 Sekunden zuvor gewonnen."
+        },
+        {
+          "heading": false,
+          "text": "Für Samstag, den 27. Februar 2027, stehen beide Rennen des Omloop wieder im UCI-Kalender. In den Ergebnislisten von 2026 findet sich fast derselbe Abstand an zwei verschiedenen Stellen."
+        },
+        {
+          "heading": false,
+          "text": "Bei den Männern lagen 22 Sekunden zwischen Platz eins und zwei. Bei den Frauen musste man 21 Sekunden auf die Dritte warten."
+        }
+      ]
+    },
+    "image": photo33_0,
+    "hero": {
+      "image": photo33_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "",
+      "license": "",
+      "licenseUrl": "",
+      "creditDa": "TEOB 10",
+      "captionDa": "AI-genereret illustration. På de flamske brosten i åbningsweekenden. En scene inspireret af Omloop Het Nieuwsblad.",
+      "altDa": "Tre ryttere i rødt, blåt og gult kører op ad en våd brostensbakke mellem stynede træer.",
+      "creditEn": "TEOB 10",
+      "captionEn": "AI-generated illustration. Opening weekend on the Flemish cobbles. A scene inspired by Omloop Het Nieuwsblad.",
+      "altEn": "Three cyclists in red, blue and yellow climb a wet cobbled hill between pollarded trees.",
+      "creditDe": "TEOB 10",
+      "captionDe": "KI-generierte Illustration. Auftaktwochenende auf flämischem Kopfsteinpflaster. Eine Szene nach dem Vorbild des Omloop Het Nieuwsblad.",
+      "altDe": "Drei Fahrer in Rot, Blau und Gelb fahren zwischen Kopfbäumen über nasses Kopfsteinpflaster bergauf."
+    }
+  },
+  "erik-zabel-varmen-adelaide": {
+    "id": "hist-000606",
+    "slug": "erik-zabel-varmen-adelaide",
+    "date": "2027-01-16",
+    "year": "1999",
+    "period": "1990-1999",
+    "periods": [
+      "1990-1999"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "O’Grady husker Zabels tur til lufthavnen",
+      "year": "1999",
+      "description": "Stuart O’Grady brugte det australske sommervejr til at lokke europæiske cykelryttere til Adelaide. Efter hans eget udsagn var det lige ved at koste løbet en af de bedste.",
+      "deck": "Stuart O’Grady brugte det australske sommervejr til at lokke europæiske cykelryttere til Adelaide. Efter hans eget udsagn var det lige ved at koste løbet en af de bedste.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Hvor langt nåede Erik Zabel egentlig den dag, han ville hjem fra Australien?"
+        },
+        {
+          "heading": false,
+          "text": "Til lufthavnen i Adelaide, sådan som Stuart O’Grady husker det."
+        },
+        {
+          "heading": false,
+          "text": "Den australske rytter fortalte historien til ABC i januar 2025, da han som løbsdirektør så tilbage på det første Tour Down Under i 1999. Det var omkring 40 grader varmt, og tyskeren havde fået nok. Ifølge O’Grady måtte Mike Turtur ud i lufthavnen for at få ham til at vende om."
+        },
+        {
+          "heading": false,
+          "text": "Hvor langt Zabel var nået med rejseforberedelserne, siger O’Grady ikke noget om. Der er heller ingen replik fra hovedpersonen selv i beretningen. Vi må altså lade det stå hen, hvad Turtur i givet fald kunne have sagt til en tysk sprinter, der allerede havde opholdt sig i Adelaide i flere uger og nu havde fået rigeligt ud af den australske sommer."
+        },
+        {
+          "heading": false,
+          "text": "Til gengæld kan vi se, hvor langt Zabel nåede på cykel."
+        },
+        {
+          "heading": true,
+          "text": "En måned i Adelaide"
+        },
+        {
+          "heading": false,
+          "text": "Han og flere af holdkammeraterne fra Telekom var ifølge O’Grady kommet til Adelaide en måned før løbet. De havde god tid til at træne. Det var sådan set meningen med at rejse så langt i januar."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady havde selv kørt vintertræning med sit franske hold i Sydfrankrig. Når han i feltet i Europa skulle forklare, hvad man fik ud af at tage til South Australia i stedet, var det nærliggende at tælle timer."
+        },
+        {
+          "heading": false,
+          "text": "På en god dag i Australien kunne Zabel være ude i syv eller otte timer, mens kollegerne i Europa måske fik to eller tre, som O’Grady gjorde regnestykket op."
+        },
+        {
+          "heading": false,
+          "text": "Og der var grund til at holde øje med, hvad lige netop Erik Zabel foretog sig først på året. Både i 1997 og 1998 havde han vundet Milano–Sanremo i marts. Skulle man selv forsøge at slå ham i Sanremo, kunne det være ganske interessant at vide, hvad han lavede i januar."
+        },
+        {
+          "heading": false,
+          "text": "Nu kunne de, der var taget med til Australien, få lejlighed til at se det på nært hold."
+        },
+        {
+          "heading": true,
+          "text": "Hver anden dag"
+        },
+        {
+          "heading": false,
+          "text": "Den første aften i Adelaide vandt danskeren Nicolaj Bo Larsen. Dagen efter gik turen til Strathalbyn. Her vandt Zabel."
+        },
+        {
+          "heading": false,
+          "text": "På tredje etape nåede feltet ud til kysten ved Victor Harbor. O’Grady vandt på hjemmebane, og på fjerde etape kom turen igen til Zabel. Denne gang i Gawler."
+        },
+        {
+          "heading": false,
+          "text": "Tre linjer på listen over etapevindere sætter O’Gradys lufthavnshistorie i relief. Lige over og lige under fortællerens navn står navnet på den mand, der ifølge O’Grady ville hjem."
+        },
+        {
+          "heading": false,
+          "text": "Da UCI i 2015 præsenterede Tour Down Under, hørte det til beskrivelsen af løbet, at rytterne fra Europa gerne kom i god tid. De skulle træne og vænne sig til varmen."
+        },
+        {
+          "heading": false,
+          "text": "Hvor længe det sidste tager, gav UCI ingen anvisning på."
+        }
+      ]
+    },
+    "en": {
+      "title": "O’Grady recalls Zabel’s trip to Adelaide Airport",
+      "year": "1999",
+      "description": "Stuart O’Grady used the Australian summer to tempt European riders to Adelaide. By his own account, the heat very nearly cost the race one of its best riders.",
+      "deck": "Stuart O’Grady used the Australian summer to tempt European riders to Adelaide. By his own account, the heat very nearly cost the race one of its best riders.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "How far did Erik Zabel get the day he wanted to go home from Australia?"
+        },
+        {
+          "heading": false,
+          "text": "As far as Adelaide Airport, as Stuart O’Grady remembers it."
+        },
+        {
+          "heading": false,
+          "text": "The Australian told the story to ABC in January 2025, looking back as race director on the first Tour Down Under in 1999. It was around 40 degrees and the German had had enough. According to O’Grady, Mike Turtur had to go out to the airport to persuade him to turn back."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady didn’t say how far Zabel had got with his travel arrangements. Nor do we hear from Zabel himself in this account. What Turtur might have said to a German sprinter who’d already spent several weeks in Adelaide and had his fill of the Australian summer is anyone’s guess."
+        },
+        {
+          "heading": false,
+          "text": "We do know how far Zabel got on the bike."
+        },
+        {
+          "heading": true,
+          "text": "A month in Adelaide"
+        },
+        {
+          "heading": false,
+          "text": "Zabel and several of his Telekom team-mates had arrived in Adelaide a month before the race, O’Grady recalled. That left plenty of time to train. That was largely why they’d come all that way in January."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady had spent winters training with his French team in the south of France. When he was riding in the bunch in Europe, one way to explain the attractions of South Australia was to count the hours."
+        },
+        {
+          "heading": false,
+          "text": "On a good day in Australia, O’Grady reckoned, Zabel could be out for seven or eight hours while the riders in Europe might manage two or three."
+        },
+        {
+          "heading": false,
+          "text": "There was good reason to take an interest in how Erik Zabel spent the early part of the year. In both 1997 and 1998 he’d won Milan–San Remo in March. If you had ambitions of beating him in San Remo, it might be useful to know what he did in January."
+        },
+        {
+          "heading": false,
+          "text": "Those who’d made the trip to Australia could see for themselves."
+        },
+        {
+          "heading": true,
+          "text": "Every other day"
+        },
+        {
+          "heading": false,
+          "text": "Denmark’s Nicolaj Bo Larsen won on the opening night in Adelaide. The next day the race went to Strathalbyn. Zabel won there."
+        },
+        {
+          "heading": false,
+          "text": "Stage three took the peloton to the coast at Victor Harbor. O’Grady won on home roads. On stage four it was Zabel’s turn again, this time in Gawler."
+        },
+        {
+          "heading": false,
+          "text": "Three lines in the stage results put O’Grady’s airport story in perspective. The same name appears immediately above and below O’Grady’s. It belongs to the man who, as O’Grady recalls it, wanted to go home."
+        },
+        {
+          "heading": false,
+          "text": "In its 2015 introduction to the Tour Down Under, the UCI noted that riders from Europe liked to arrive early. They came to train and to get used to the heat."
+        },
+        {
+          "heading": false,
+          "text": "The UCI gave no indication of how long the latter might take."
+        }
+      ]
+    },
+    "de": {
+      "title": "O’Grady erinnert sich an Zabels Fahrt zum Flughafen",
+      "year": "1999",
+      "description": "Mit dem australischen Sommer lockte Stuart O’Grady europäische Radprofis nach Adelaide. Seiner Erinnerung nach hätte die Hitze das Rennen beinahe einen der besten Fahrer gekostet.",
+      "deck": "Mit dem australischen Sommer lockte Stuart O’Grady europäische Radprofis nach Adelaide. Seiner Erinnerung nach hätte die Hitze das Rennen beinahe einen der besten Fahrer gekostet.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Wie weit kam Erik Zabel eigentlich an dem Tag, als er aus Australien nach Hause wollte?"
+        },
+        {
+          "heading": false,
+          "text": "Bis zum Flughafen von Adelaide, so erinnert sich Stuart O’Grady."
+        },
+        {
+          "heading": false,
+          "text": "Der Australier erzählte die Geschichte im Januar 2025 dem Sender ABC, als er in seiner Funktion als Rennleiter auf die erste Tour Down Under 1999 zurückblickte. Es war um die 40 Grad heiß, und der Deutsche hatte genug. Laut O’Grady musste Mike Turtur zum Flughafen fahren, um Zabel zur Umkehr zu bewegen."
+        },
+        {
+          "heading": false,
+          "text": "Wie weit Zabel mit seinen Reisevorbereitungen war, ließ O’Grady offen. Zabel selbst kommt in der Erzählung auch nicht zu Wort. Was Turtur einem deutschen Sprinter gesagt haben mag, der schon mehrere Wochen in Adelaide verbracht und vom australischen Sommer genug hatte, wissen wir also nicht."
+        },
+        {
+          "heading": false,
+          "text": "Wie weit Zabel auf dem Rad kam, lässt sich dagegen nachlesen."
+        },
+        {
+          "heading": true,
+          "text": "Ein Monat in Adelaide"
+        },
+        {
+          "heading": false,
+          "text": "Zabel und mehrere seiner Teamkollegen von Telekom waren laut O’Grady schon einen Monat vor dem Rennen in Adelaide eingetroffen. Sie hatten reichlich Zeit zum Trainieren. Dafür nahm man im Januar schließlich die weite Reise auf sich."
+        },
+        {
+          "heading": false,
+          "text": "O’Grady hatte mit seiner französischen Mannschaft im Winter in Südfrankreich trainiert. Wenn er den Kollegen im europäischen Peloton die Vorzüge von South Australia erklären wollte, brauchte er nur die Stunden zu zählen."
+        },
+        {
+          "heading": false,
+          "text": "An einem guten Tag konnte Zabel in Australien sieben oder acht Stunden unterwegs sein. Seine Kollegen in Europa brachten es vielleicht auf zwei oder drei, so rechnete es O’Grady vor."
+        },
+        {
+          "heading": false,
+          "text": "Es gab gute Gründe, gerade Erik Zabel zu Jahresbeginn im Auge zu behalten. 1997 und 1998 hatte er im März Mailand–Sanremo gewonnen. Wer ihn in Sanremo schlagen wollte, hätte wohl gern gewusst, was er im Januar machte."
+        },
+        {
+          "heading": false,
+          "text": "Die Fahrer, die mit nach Australien gereist waren, konnten sich das aus der Nähe ansehen."
+        },
+        {
+          "heading": true,
+          "text": "Jeden zweiten Tag"
+        },
+        {
+          "heading": false,
+          "text": "Am ersten Abend in Adelaide gewann der Däne Nicolaj Bo Larsen. Am nächsten Tag ging es nach Strathalbyn. Dort gewann Zabel."
+        },
+        {
+          "heading": false,
+          "text": "Auf der dritten Etappe erreichte das Feld in Victor Harbor die Küste. O’Grady gewann vor heimischem Publikum. Auf der vierten Etappe war wieder Zabel an der Reihe, diesmal in Gawler."
+        },
+        {
+          "heading": false,
+          "text": "Drei Zeilen aus der Liste der Etappensieger genügen, um O’Gradys Flughafengeschichte einzuordnen. Über und unter dem Namen des Erzählers steht der Name des Mannes, der laut O’Grady nach Hause wollte."
+        },
+        {
+          "heading": false,
+          "text": "Als die UCI 2015 die Tour Down Under vorstellte, erwähnte sie auch, dass die Fahrer aus Europa gern früh anreisten. Sie wollten trainieren und sich an die Hitze gewöhnen."
+        },
+        {
+          "heading": false,
+          "text": "Wie lange Letzteres dauert, ließ die UCI offen."
+        }
+      ]
+    },
+    "image": photo34_0,
+    "hero": {
+      "image": photo34_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Erik_Zabel,_Mendrisio_2009_-_Men_Elite.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creditDa": "Fanny Schertzer / Wikimedia Commons",
+      "captionDa": "Erik Zabel ved VM i Mendrisio i 2009, ti år efter sine to etapesejre i Adelaide og omegn.",
+      "altDa": "Zabel i mørk jakke med akkrediteringskort om halsen ved en blå bus.",
+      "creditEn": "Fanny Schertzer / Wikimedia Commons",
+      "captionEn": "Erik Zabel at the 2009 World Championships in Mendrisio, ten years after his two Tour Down Under stage wins.",
+      "altEn": "Zabel in a dark jacket with a pass around his neck beside a blue bus.",
+      "creditDe": "Fanny Schertzer / Wikimedia Commons",
+      "captionDe": "Erik Zabel bei der WM 2009 in Mendrisio, zehn Jahre nach seinen beiden Etappensiegen bei der Tour Down Under.",
+      "altDe": "Zabel in dunkler Jacke mit einem Ausweis um den Hals neben einem blauen Bus."
+    }
+  },
+  "tour-down-under-protour-greipel-davis": {
+    "id": "hist-000607",
+    "slug": "tour-down-under-protour-greipel-davis",
+    "date": "2027-01-17",
+    "year": "2008",
+    "period": "2000-2009",
+    "periods": [
+      "2000-2009"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "Det nittende hold gav Greipel besvær i Adelaide",
+      "year": "2008",
+      "description": "Da Tour Down Under i 2008 åbnede ProTouren, var det første gang, serien kom uden for Europa. På løbets sidste dag var en australier fra et hold uden for ProTouren tæt på at tage førertrøjen.",
+      "deck": "Da Tour Down Under i 2008 åbnede ProTouren, var det første gang, serien kom uden for Europa. På løbets sidste dag var en australier fra et hold uden for ProTouren tæt på at tage førertrøjen.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Efter fem omgange i Adelaides East End den 27. januar 2008 havde André Greipel allerede tabt tre sekunder til Allan Davis. De kørte stadig i det samme felt."
+        },
+        {
+          "heading": false,
+          "text": "Davis havde vundet den første indlagte spurt. Greipels holdkammerat Greg Henderson var blevet nummer to og Stuart O’Grady nummer tre. Dermed var alle bonussekunderne fordelt."
+        },
+        {
+          "heading": false,
+          "text": "Greipel var startet med syv sekunders forspring til Davis i det samlede klassement. Nu havde han fire."
+        },
+        {
+          "heading": false,
+          "text": "Det var en livlig begyndelse på en søndag, hvor arrangørerne i South Australia sådan set allerede havde fået det, de var gået efter i årevis."
+        },
+        {
+          "heading": true,
+          "text": "En plads i kalenderen"
+        },
+        {
+          "heading": false,
+          "text": "Da Mike Turtur i 1999 fik de første europæiske hold til at stille op i Adelaide, var han meget optaget af, at de skulle få lyst til at komme igen. Det havde sin ganske enkle forklaring. Han skulle ud og bede dem om det."
+        },
+        {
+          "heading": false,
+          "text": "Ved løbets tiende udgave var holdenes deltagelse skrevet ind i den internationale kalender."
+        },
+        {
+          "heading": false,
+          "text": "Den serie, som UCI dengang kaldte ProTouren, havde hidtil holdt sig inden for Europas grænser. Nu havde Tour Down Under fået en licens for fire år. I januar 2008 skulle rytterne til Australien for at køre sæsonens første ProTour-løb."
+        },
+        {
+          "heading": false,
+          "text": "Der lå også en europæisk strid bag invitationen. Da Turtur senere fortalte det australske cykelblad Bicycling Australia om forløbet, hæftede han sig ved uenigheden mellem UCI og Tour de France-arrangøren ASO. De var blandt andet på kant med hinanden om kalenderen og om, hvem der skulle have lov til at invitere hold."
+        },
+        {
+          "heading": false,
+          "text": "Imens var UCI interesseret i at få serien ud i verden. Da forbundet spurgte Turtur, om han kunne tænke sig at være med, skulle han ikke bruge lang tid på svaret."
+        },
+        {
+          "heading": false,
+          "text": "Der fulgte flere hold med. De skulle også have et sted at bo, og Turtur husker udmærket, at udgifterne fulgte med op."
+        },
+        {
+          "heading": true,
+          "text": "Plads til et hold mere"
+        },
+        {
+          "heading": false,
+          "text": "På listen stod de 18 ProTour-hold. Blandt dem var danske CSC og amerikanske High Road, som tyskeren André Greipel kørte for."
+        },
+        {
+          "heading": false,
+          "text": "Men der var også plads til et australsk mandskab under navnet UniSA–Australia. Her kørte Allan Davis og Karl Menzies, som havde trukket spurten op for Davis i Adelaide."
+        },
+        {
+          "heading": false,
+          "text": "Greipel havde haft svært ved at komme forbi Menzies. Det var en ulempe på en rundstrækning, hvor arrangørerne delte bonussekunder ud flere gange i løbet af de 88 kilometer."
+        },
+        {
+          "heading": false,
+          "text": "Hver omgang var på 5,5 kilometer. Rytterne skulle køre 16 af dem. Da Davis havde vundet den første spurt, var der altså 11 omgange tilbage, endnu en indlagt spurt og en hel del at køre om, når de kom forbi for sidste gang."
+        },
+        {
+          "heading": false,
+          "text": "Greipel vandt den næste spurt. Og da det gjaldt etapen, holdt han også Davis bag sig."
+        },
+        {
+          "heading": false,
+          "text": "Det var tyskerens fjerde etapesejr på seks dage. Han vandt dermed det første ProTour-løb uden for Europa. Nærmest ham i det samlede klassement var manden fra det nittende hold."
+        }
+      ]
+    },
+    "en": {
+      "title": "The nineteenth team gave Greipel trouble in Adelaide",
+      "year": "2008",
+      "description": "The 2008 Tour Down Under took the ProTour outside Europe for the first time. On the final day an Australian from the only team outside the series came close to taking the leader’s jersey.",
+      "deck": "The 2008 Tour Down Under took the ProTour outside Europe for the first time. On the final day an Australian from the only team outside the series came close to taking the leader’s jersey.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Five laps into the race in Adelaide’s East End on 27 January 2008, André Greipel had already lost three seconds to Allan Davis. They were still riding in the same bunch."
+        },
+        {
+          "heading": false,
+          "text": "Davis had won the first intermediate sprint. Greipel’s team-mate Greg Henderson had taken second and Stuart O’Grady third. That accounted for all the bonus seconds on offer."
+        },
+        {
+          "heading": false,
+          "text": "Greipel had started the day seven seconds clear of Davis overall. Now he had four."
+        },
+        {
+          "heading": false,
+          "text": "It was a lively start to a Sunday on which the organisers in South Australia already had what they’d been after for years."
+        },
+        {
+          "heading": true,
+          "text": "A place on the calendar"
+        },
+        {
+          "heading": false,
+          "text": "When Mike Turtur persuaded the first European teams to race in Adelaide in 1999, he was particularly keen for them to want to come back. There was a simple reason. He’d have to ask them."
+        },
+        {
+          "heading": false,
+          "text": "By the tenth edition, the arrangement between the race and the teams was written into the international calendar."
+        },
+        {
+          "heading": false,
+          "text": "Until then the series the UCI called the ProTour had been confined to Europe. Now the Tour Down Under had a four-year licence. In January 2008 the riders were due in Australia for the opening round of the ProTour season."
+        },
+        {
+          "heading": false,
+          "text": "A dispute in Europe had a bearing on the invitation. Looking back in an interview with Bicycling Australia, Turtur recalled the disagreements between the UCI and Tour de France organiser ASO. Among the points at issue were the calendar and who had the right to invite teams."
+        },
+        {
+          "heading": false,
+          "text": "Meanwhile the UCI wanted to take the series further afield. When it asked Turtur if he’d like to join, he didn’t need long to think it over."
+        },
+        {
+          "heading": false,
+          "text": "More teams came with the deal. They all needed somewhere to stay and Turtur remembers the extra expense rather well."
+        },
+        {
+          "heading": true,
+          "text": "Room for one more team"
+        },
+        {
+          "heading": false,
+          "text": "All 18 ProTour teams were on the start list, including Denmark’s CSC and High Road, the American team the German sprinter Greipel rode for."
+        },
+        {
+          "heading": false,
+          "text": "There was room too for an Australian team riding as UniSA–Australia. Its riders included Allan Davis and the man who’d led him out for that first sprint in Adelaide, Karl Menzies."
+        },
+        {
+          "heading": false,
+          "text": "Greipel had struggled to get round Menzies. That mattered on a circuit where the organisers were handing out time bonuses at several points over the 88 kilometres."
+        },
+        {
+          "heading": false,
+          "text": "There were 16 laps of 5.5 kilometres each. When Davis won the first sprint there were still 11 laps to go, another intermediate sprint and plenty at stake the last time across the line."
+        },
+        {
+          "heading": false,
+          "text": "Greipel won the next sprint. When it came to the stage win, he kept Davis behind him again."
+        },
+        {
+          "heading": false,
+          "text": "It was the German’s fourth stage win in six days. He’d won the first ProTour race outside Europe. The man closest to him overall rode for the nineteenth team."
+        }
+      ]
+    },
+    "de": {
+      "title": "Das 19. Team machte Greipel in Adelaide zu schaffen",
+      "year": "2008",
+      "description": "Zum Auftakt der Saison 2008 führte die Tour Down Under die ProTour erstmals über Europa hinaus. Am letzten Tag hätte ein Australier aus der einzigen Mannschaft ohne ProTour-Lizenz beinahe das Führungstrikot übernommen.",
+      "deck": "Zum Auftakt der Saison 2008 führte die Tour Down Under die ProTour erstmals über Europa hinaus. Am letzten Tag hätte ein Australier aus der einzigen Mannschaft ohne ProTour-Lizenz beinahe das Führungstrikot übernommen.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Nach fünf Runden im East End von Adelaide hatte André Greipel am 27. Januar 2008 bereits drei Sekunden auf Allan Davis verloren. Dabei fuhren die beiden noch im selben Feld."
+        },
+        {
+          "heading": false,
+          "text": "Davis hatte den ersten Zwischensprint gewonnen. Greipels Teamkollege Greg Henderson war Zweiter geworden, Stuart O’Grady Dritter. Damit waren alle Zeitgutschriften für diesen Sprint vergeben."
+        },
+        {
+          "heading": false,
+          "text": "Am Start hatte Greipel in der Gesamtwertung sieben Sekunden Vorsprung auf Davis gehabt. Jetzt waren es noch vier."
+        },
+        {
+          "heading": false,
+          "text": "Ein lebhafter Auftakt für einen Sonntag, an dem die Veranstalter in South Australia eigentlich schon erreicht hatten, worauf sie jahrelang hingearbeitet hatten."
+        },
+        {
+          "heading": true,
+          "text": "Ein Platz im Kalender"
+        },
+        {
+          "heading": false,
+          "text": "Als Mike Turtur 1999 die ersten europäischen Mannschaften in Adelaide an den Start brachte, lag ihm viel daran, dass sie gern wiederkommen würden. Der Grund war einfach. Er musste sie wieder darum bitten."
+        },
+        {
+          "heading": false,
+          "text": "Bei der zehnten Austragung war die Teilnahme der Mannschaften im internationalen Rennkalender verankert."
+        },
+        {
+          "heading": false,
+          "text": "Die Rennserie, die der Weltverband UCI damals ProTour nannte, hatte sich bis dahin auf Europa beschränkt. Nun hatte die Tour Down Under eine Lizenz für vier Jahre. Im Januar 2008 sollten die Fahrer zum ersten ProTour-Rennen der Saison nach Australien reisen."
+        },
+        {
+          "heading": false,
+          "text": "Bei der Einladung spielte auch ein Streit in Europa eine Rolle. Im Gespräch mit der Zeitschrift Bicycling Australia erinnerte sich Turtur später an die Auseinandersetzungen zwischen der UCI und dem Tourveranstalter ASO. Unter anderem ging es um den Rennkalender und die Frage, wer die Mannschaften einladen durfte."
+        },
+        {
+          "heading": false,
+          "text": "Die UCI wollte die Serie auch außerhalb Europas etablieren. Als der Verband Turtur fragte, ob er dabei sein wolle, brauchte er nicht lange zu überlegen."
+        },
+        {
+          "heading": false,
+          "text": "Nun kamen mehr Mannschaften. Die brauchten alle eine Unterkunft. An die zusätzlichen Kosten erinnert sich Turtur noch gut."
+        },
+        {
+          "heading": true,
+          "text": "Platz für eine weitere Mannschaft"
+        },
+        {
+          "heading": false,
+          "text": "Alle 18 ProTour-Teams standen auf der Startliste. Dazu gehörten das dänische Team CSC und die amerikanische Mannschaft High Road, für die der Deutsche André Greipel fuhr."
+        },
+        {
+          "heading": false,
+          "text": "Platz war auch für eine australische Auswahl unter dem Namen UniSA–Australia. Dort fuhren Allan Davis und Karl Menzies, der in Adelaide den ersten Zwischensprint für Davis angefahren hatte."
+        },
+        {
+          "heading": false,
+          "text": "Greipel hatte Mühe gehabt, an Menzies vorbeizukommen. Auf diesem Rundkurs fiel das ins Gewicht. Über die 88 Kilometer verteilten die Veranstalter mehrmals Zeitgutschriften."
+        },
+        {
+          "heading": false,
+          "text": "Eine Runde maß 5,5 Kilometer, 16 Runden waren zu fahren. Nach dem ersten Sprintsieg von Davis blieben noch elf Runden, ein weiterer Zwischensprint und die Entscheidung bei der letzten Zieldurchfahrt."
+        },
+        {
+          "heading": false,
+          "text": "Greipel gewann den nächsten Sprint. Als es um den Etappensieg ging, hielt er Davis erneut hinter sich."
+        },
+        {
+          "heading": false,
+          "text": "Es war der vierte Etappensieg des Deutschen in sechs Tagen. Damit hatte er das erste ProTour-Rennen außerhalb Europas gewonnen. Am nächsten kam ihm in der Gesamtwertung der Mann aus der 19. Mannschaft."
+        }
+      ]
+    },
+    "image": photo35_0,
+    "hero": {
+      "image": photo35_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Andre_Greipel.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creditDa": "Holger Weinandt on de.wikipedia / Wikimedia Commons",
+      "captionDa": "André Greipel ved Rheinland-Pfalz-Rundfahrt i 2006. To år senere vandt han fire etaper i Australien.",
+      "altDa": "Greipel står ved cyklerne i lyserød T-Mobile-trøje og hjelm.",
+      "creditEn": "Holger Weinandt on de.wikipedia / Wikimedia Commons",
+      "captionEn": "André Greipel at the 2006 Rheinland-Pfalz-Rundfahrt. Two years later he won four stages in Australia.",
+      "altEn": "Greipel stands among the bikes in a pink T-Mobile jersey and helmet.",
+      "creditDe": "Holger Weinandt on de.wikipedia / Wikimedia Commons",
+      "captionDe": "André Greipel bei der Rheinland-Pfalz-Rundfahrt 2006. Zwei Jahre später gewann er in Australien vier Etappen.",
+      "altDe": "Greipel steht im rosa T-Mobile-Trikot und mit Helm zwischen den Rädern."
+    }
+  },
+  "jay-vine-tour-down-under-2026": {
+    "id": "hist-000818",
+    "slug": "jay-vine-tour-down-under-2026",
+    "date": "2027-01-17",
+    "year": "2026",
+    "period": "2020-2029",
+    "periods": [
+      "2020-2029"
+    ],
+    "track": "race",
+    "images": [],
+    "da": {
+      "title": "To cykelskift på Jay Vines vej til sejren",
+      "year": "2026",
+      "description": "Med 95 kilometer igen af Tour Down Under i 2026 måtte Jay Vine låne Ivo Oliveiras cykel. Han fik hurtigt sin egen tilbage. Det tog lidt længere tid at finde ud af, hvad der var sket med venstre håndled.",
+      "deck": "Med 95 kilometer igen af Tour Down Under i 2026 måtte Jay Vine låne Ivo Oliveiras cykel. Han fik hurtigt sin egen tilbage. Det tog lidt længere tid at finde ud af, hvad der var sket med venstre håndled.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Der gik 62 sekunder mellem to meldinger i Cyclingnews’ løbende referat fra Stirling søndag den 25. januar."
+        },
+        {
+          "heading": false,
+          "text": "Den første fortalte, at Jay Vine havde problemer med sin cykel og havde lånt Ivo Oliveiras i stedet. Ved næste melding sad han igen på sin egen."
+        },
+        {
+          "heading": false,
+          "text": "Det er lidt dristigt at tage tid på et cykelskift efter uret på en journalists computer. Men Vines portugisiske holdkammerat skulle i hvert fald ikke undvære sin cykel ret længe."
+        },
+        {
+          "heading": false,
+          "text": "Adam Yates lod sig falde tilbage til de to. Omkring fem minutter efter den første melding om styrtet kunne referenten fortælle, at Vine var tilbage i feltet. Flere af de andre ryttere var henne for at høre, hvordan han havde det."
+        },
+        {
+          "heading": false,
+          "text": "Der var stadig godt 90 kilometer hjem."
+        },
+        {
+          "heading": true,
+          "text": "To mand til at passe på én"
+        },
+        {
+          "heading": false,
+          "text": "Det var efterhånden overladt til Oliveira og Yates at passe på manden i den okkerfarvede førertrøje. Tre dage før havde der været lidt at vælge imellem på UAE Team Emirates-XRG."
+        },
+        {
+          "heading": false,
+          "text": "Om torsdagen skulle rytterne to gange op ad Corkscrew Road. Første gang måtte holdet hjælpe ecuadorianeren Jhonatan Narváez op til feltet efter problemer med cyklen. Anden gang var det de andre hold, der kunne have haft brug for hjælp."
+        },
+        {
+          "heading": false,
+          "text": "Yates satte farten op forrest, og da Vine angreb, fulgte Narváez med. De to holdkammerater kom først til Uraidla i den rækkefølge."
+        },
+        {
+          "heading": false,
+          "text": "Vine havde vundet Tour Down Under i 2023. Nu havde han også for første gang vundet en etape i løbet. I klassementet havde han seks sekunder ned til Narváez, som havde vundet løbet året før. Den nærmeste rytter fra et andet hold, schweizeren Mauro Schmid, var et minut og fem sekunder efter Vine."
+        },
+        {
+          "heading": true,
+          "text": "Til Willunga uden at køre op ad bakken"
+        },
+        {
+          "heading": false,
+          "text": "Lørdag sendte arrangørerne rytterne af sted fra Brighton en time tidligere end planlagt. Vejrudsigten sagde op til 43 grader, og brandfaren i Mount Lofty Ranges var vurderet til at være ekstrem."
+        },
+        {
+          "heading": false,
+          "text": "Man kunne stadig tage til Willunga for at se opløbet. Man skulle bare lade være med at gå op på Willunga Hill. Samtlige ture op ad bakken var strøget, og målet var flyttet ned på High Street i byen. Her havde kvinderne tidligere på måneden afsluttet deres første etape."
+        },
+        {
+          "heading": false,
+          "text": "Da briten Ethan Vernon vandt spurten i Willunga, var både Narváez og nordmanden Vegard Stake Laengen ude af løbet. Narváez var styrtet, inden de havde kørt 20 kilometer."
+        },
+        {
+          "heading": false,
+          "text": "Søndag stillede fem mand fra holdet til start i Stirling. Så sprang to kænguruer ud på vejen."
+        },
+        {
+          "heading": false,
+          "text": "Blandt de ryttere, der røg i asfalten sammen med Vine, var danske Mikkel Bjerg. Han måtte udgå. Senere udgik også Juan Sebastián Molano."
+        },
+        {
+          "heading": false,
+          "text": "Tilbage var Vine og de to, der var fulgtes med ham op til feltet."
+        },
+        {
+          "heading": true,
+          "text": "Det venstre håndled"
+        },
+        {
+          "heading": false,
+          "text": "Matthew Brennan vandt sidste etape. Vine kom i mål i feltet og vandt samlet med et minut og tre sekunder til Schmid. Australieren Harry Sweeny blev nummer tre."
+        },
+        {
+          "heading": false,
+          "text": "Ved målgangen fortalte Vine, at europæerne i feltet tit spurgte ham, hvilket dyr der var det farligste i Australien. Han plejede at svare, at det var kænguruen."
+        },
+        {
+          "heading": false,
+          "text": "Selv mente han, at han var sluppet uskadt."
+        },
+        {
+          "heading": false,
+          "text": "Efter løbet klagede han over smerter i venstre håndled. Undersøgelsen viste, at bådbenet var brækket. Tirsdag morgen blev han opereret."
+        },
+        {
+          "heading": false,
+          "text": "Med det brud havde han kørt godt 90 kilometer på sin egen cykel og en ganske kort tur på Oliveiras."
+        }
+      ]
+    },
+    "en": {
+      "title": "Jay Vine’s two bike changes on the way to victory",
+      "year": "2026",
+      "description": "With 95 kilometres of the 2026 Tour Down Under left, Jay Vine borrowed Ivo Oliveira’s bike. He soon had his own back. It took rather longer to find out what was wrong with his left wrist.",
+      "deck": "With 95 kilometres of the 2026 Tour Down Under left, Jay Vine borrowed Ivo Oliveira’s bike. He soon had his own back. It took rather longer to find out what was wrong with his left wrist.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "Just 62 seconds separated two updates in the Cyclingnews live report from Stirling on Sunday 25 January."
+        },
+        {
+          "heading": false,
+          "text": "The first said that Jay Vine was having trouble with his bike and had taken his team-mate Ivo Oliveira’s. By the next update he was back on his own."
+        },
+        {
+          "heading": false,
+          "text": "Timing a bike change by the clock on a reporter’s computer is a rather uncertain business. At any rate, the Portuguese rider hadn’t been without his bike for long."
+        },
+        {
+          "heading": false,
+          "text": "Adam Yates dropped back to join them. About five minutes after the first report of the crash, Cyclingnews had Vine back in the bunch, with other riders coming over to see how he was."
+        },
+        {
+          "heading": false,
+          "text": "There were still more than 90 kilometres to go."
+        },
+        {
+          "heading": true,
+          "text": "Two men to look after one"
+        },
+        {
+          "heading": false,
+          "text": "By then the job of looking after the man in the ochre jersey was falling to Oliveira and Yates. Three days earlier UAE Team Emirates-XRG had rather more riders to choose from."
+        },
+        {
+          "heading": false,
+          "text": "On Thursday the riders had to climb Corkscrew Road twice. First time up, the team helped Ecuador’s Jhonatan Narváez regain the bunch after a mechanical. Second time up, it was the other teams that could have done with some help."
+        },
+        {
+          "heading": false,
+          "text": "Yates lifted the pace on the front. When Vine attacked, Narváez went with him. The two team-mates finished first and second in Uraidla, in that order."
+        },
+        {
+          "heading": false,
+          "text": "Vine had won the Tour Down Under in 2023. Now he’d won a stage of the race for the first time. He led the defending champion Narváez by six seconds overall. The closest rider from another team, Switzerland’s Mauro Schmid, was a minute and five seconds behind Vine."
+        },
+        {
+          "heading": true,
+          "text": "Willunga without the hill"
+        },
+        {
+          "heading": false,
+          "text": "On Saturday the organisers brought the start in Brighton forward by an hour. Temperatures were forecast to reach 43°C and the fire danger rating for the Mount Lofty Ranges was extreme."
+        },
+        {
+          "heading": false,
+          "text": "You could still go to Willunga to watch the finish. There was little point in walking up Willunga Hill, though. Every ascent had been taken out of the route and the finish moved down to High Street in the town. The women’s opening stage had finished there earlier in the month."
+        },
+        {
+          "heading": false,
+          "text": "By the time Britain’s Ethan Vernon won the sprint in Willunga, both Narváez and Norway’s Vegard Stake Laengen were out of the race. Narváez had crashed less than 20 kilometres into the stage."
+        },
+        {
+          "heading": false,
+          "text": "Five riders from the team lined up in Stirling on Sunday. Then two kangaroos bounded onto the road."
+        },
+        {
+          "heading": false,
+          "text": "Denmark’s Mikkel Bjerg was among the riders who came down with Vine. He had to abandon. Juan Sebastián Molano also pulled out later on."
+        },
+        {
+          "heading": false,
+          "text": "That left Vine and the two men who’d ridden back to the bunch with him."
+        },
+        {
+          "heading": true,
+          "text": "The left wrist"
+        },
+        {
+          "heading": false,
+          "text": "Matthew Brennan won the final stage. Vine finished in the bunch to win the Tour Down Under by a minute and three seconds from Schmid. Australia’s Harry Sweeny was third."
+        },
+        {
+          "heading": false,
+          "text": "At the finish Vine said the Europeans in the peloton often asked him which animal was the most dangerous in Australia. His usual answer was the kangaroo."
+        },
+        {
+          "heading": false,
+          "text": "He thought he’d come through unhurt."
+        },
+        {
+          "heading": false,
+          "text": "After the race he reported pain in his left wrist. An examination revealed a fracture of the scaphoid, one of the small bones in the wrist. He had surgery on Tuesday morning."
+        },
+        {
+          "heading": false,
+          "text": "With that fracture he’d ridden more than 90 kilometres on his own bike and a very short distance on Oliveira’s."
+        }
+      ]
+    },
+    "de": {
+      "title": "Zwei Radwechsel auf Jay Vines Weg zum Sieg",
+      "year": "2026",
+      "description": "95 Kilometer vor Schluss der Tour Down Under 2026 lieh sich Jay Vine Ivo Oliveiras Rad. Sein eigenes hatte er bald wieder. Was mit seinem linken Handgelenk war, stellte sich erst später heraus.",
+      "deck": "95 Kilometer vor Schluss der Tour Down Under 2026 lieh sich Jay Vine Ivo Oliveiras Rad. Sein eigenes hatte er bald wieder. Was mit seinem linken Handgelenk war, stellte sich erst später heraus.",
+      "blocks": [
+        {
+          "heading": false,
+          "text": "62 Sekunden lagen am Sonntag, dem 25. Januar, zwischen zwei Meldungen im Liveticker von Cyclingnews aus Stirling."
+        },
+        {
+          "heading": false,
+          "text": "In der ersten hieß es, Jay Vine habe Probleme mit seinem Rad und sei auf das seines Teamkollegen Ivo Oliveira umgestiegen. Bei der nächsten Meldung saß er schon wieder auf seinem eigenen."
+        },
+        {
+          "heading": false,
+          "text": "Mit der Uhr auf dem Rechner eines Reporters lässt sich ein Radwechsel nur schwer stoppen. Lange musste der Portugiese jedenfalls nicht auf sein Rad verzichten."
+        },
+        {
+          "heading": false,
+          "text": "Adam Yates ließ sich zu den beiden zurückfallen. Rund fünf Minuten nach der ersten Sturzmeldung berichtete Cyclingnews, Vine sei wieder im Feld. Mehrere Fahrer erkundigten sich bei ihm, wie es ihm ging."
+        },
+        {
+          "heading": false,
+          "text": "Es waren noch gut 90 Kilometer zu fahren."
+        },
+        {
+          "heading": true,
+          "text": "Zwei Helfer für einen Mann"
+        },
+        {
+          "heading": false,
+          "text": "Um den Mann im ockerfarbenen Führungstrikot kümmerten sich nun Oliveira und Yates. Drei Tage zuvor hatte das UAE Team Emirates-XRG noch etwas mehr Auswahl gehabt."
+        },
+        {
+          "heading": false,
+          "text": "Am Donnerstag ging es zweimal die Corkscrew Road hinauf. Beim ersten Anstieg half die Mannschaft dem Ecuadorianer Jhonatan Narváez nach einem Defekt zurück ins Feld. Beim zweiten hätten eher die anderen Mannschaften Hilfe gebrauchen können."
+        },
+        {
+          "heading": false,
+          "text": "Yates erhöhte an der Spitze das Tempo. Als Vine antrat, ging Narváez mit. In dieser Reihenfolge belegten die beiden Teamkollegen in Uraidla die ersten beiden Plätze."
+        },
+        {
+          "heading": false,
+          "text": "Vine hatte die Tour Down Under 2023 gewonnen. Nun war ihm bei dieser Rundfahrt auch der erste Etappensieg gelungen. In der Gesamtwertung lag er sechs Sekunden vor Vorjahressieger Narváez. Der Schweizer Mauro Schmid war als bester Fahrer eines anderen Teams eine Minute und fünf Sekunden hinter Vine."
+        },
+        {
+          "heading": true,
+          "text": "Nach Willunga, aber nicht auf den Berg"
+        },
+        {
+          "heading": false,
+          "text": "Am Samstag hatten die Veranstalter den Start in Brighton um eine Stunde vorverlegt. Die Wettervorhersage kündigte bis zu 43 Grad an. Für die Mount Lofty Ranges galt die Feuergefahrenstufe „extrem“."
+        },
+        {
+          "heading": false,
+          "text": "Wer den Zieleinlauf sehen wollte, konnte weiterhin nach Willunga fahren. Den Fußweg auf den Willunga Hill konnte man sich allerdings sparen. Sämtliche Anstiege auf den Berg waren gestrichen worden. Das Ziel lag nun unten im Ort auf der High Street. Dort hatte im selben Monat schon die erste Etappe der Frauen geendet."
+        },
+        {
+          "heading": false,
+          "text": "Als der Brite Ethan Vernon den Sprint in Willunga gewann, waren Narváez und der Norweger Vegard Stake Laengen bereits ausgeschieden. Narváez war auf den ersten 20 Kilometern gestürzt."
+        },
+        {
+          "heading": false,
+          "text": "Am Sonntag gingen in Stirling fünf Fahrer der Mannschaft an den Start. Dann sprangen zwei Kängurus auf die Straße."
+        },
+        {
+          "heading": false,
+          "text": "Mit Vine stürzte unter anderem der Däne Mikkel Bjerg. Er musste aufgeben. Später schied auch Juan Sebastián Molano aus."
+        },
+        {
+          "heading": false,
+          "text": "Übrig blieben Vine und die beiden, die mit ihm den Anschluss ans Feld wiederhergestellt hatten."
+        },
+        {
+          "heading": true,
+          "text": "Das linke Handgelenk"
+        },
+        {
+          "heading": false,
+          "text": "Matthew Brennan gewann die Schlussetappe. Vine kam im Feld ins Ziel und gewann die Rundfahrt mit einer Minute und drei Sekunden Vorsprung vor Schmid. Der Australier Harry Sweeny wurde Dritter."
+        },
+        {
+          "heading": false,
+          "text": "Im Ziel erzählte Vine, die Europäer im Feld fragten ihn oft, welches Tier in Australien am gefährlichsten sei. Seine übliche Antwort sei das Känguru."
+        },
+        {
+          "heading": false,
+          "text": "Er selbst glaubte, unverletzt davongekommen zu sein."
+        },
+        {
+          "heading": false,
+          "text": "Nach dem Rennen klagte er über Schmerzen im linken Handgelenk. Die Untersuchung ergab, dass das Kahnbein gebrochen war. Am Dienstagmorgen wurde er operiert."
+        },
+        {
+          "heading": false,
+          "text": "Mit diesem Bruch war er gut 90 Kilometer auf seinem eigenen Rad gefahren und ein ganz kurzes Stück auf dem von Oliveira."
+        }
+      ]
+    },
+    "image": photo36_0,
+    "hero": {
+      "image": photo36_0,
+      "choice": "hero",
+      "after": -1,
+      "source": "https://commons.wikimedia.org/wiki/File:Jay_Vine_during_time_trial_of_Itzulia_Basque_Country_race_-_stage_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creditDa": "Hugo LUC / Wikimedia Commons",
+      "captionDa": "Jay Vine på enkeltstarten, der indledte Baskerlandet Rundt i 2024. To år senere vandt han Tour Down Under for anden gang.",
+      "altDa": "Jay Vine i hvid hjelm og hvid trøje ligger lavt over enkeltstartsstyret på en sort cykel.",
+      "creditEn": "Hugo LUC / Wikimedia Commons",
+      "captionEn": "Jay Vine in the opening time trial of the 2024 Tour of the Basque Country. Two years later he won the Tour Down Under for the second time.",
+      "altEn": "Wearing a white helmet and white jersey, Jay Vine crouches low over the aero bars of a black time trial bike.",
+      "creditDe": "Hugo LUC / Wikimedia Commons",
+      "captionDe": "Jay Vine beim Auftaktzeitfahren der Baskenland-Rundfahrt 2024. Zwei Jahre später gewann er zum zweiten Mal die Tour Down Under.",
+      "altDe": "Jay Vine mit weißem Helm und weißem Trikot tief über den Zeitfahrlenker seines schwarzen Rades gebeugt."
     }
   }
 };

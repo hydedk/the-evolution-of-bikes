@@ -2,9 +2,9 @@ name: Deploy to GitHub Pages
 run-name: "Pages · ${{ inputs.automatic && 'supabase-cron' || github.event_name }} · ${{ github.sha }}"
 
 on:
-  # 09:00 CET, 6-11 January 2027. Supabase remains the recovery clock.
+  # 09:00 CET, 6-17 January 2027. Supabase remains the recovery clock.
   schedule:
-    - cron: '0 8 6-11 1 *'
+    - cron: '0 8 6-17 1 *'
   push:
     branches: [main]
   workflow_dispatch:

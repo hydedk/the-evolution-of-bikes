@@ -56,9 +56,9 @@ await inspectDeployment(stamp, plan, { now, fetcher: fetcher({}, seen) });
 assert(!seen.some(path => /tomorrow|unapproved/.test(path)), 'Never probe unreleased articles');
 
 const workflow = await readFile(new URL('../.github/workflows/deploy.yml', import.meta.url), 'utf8');
-// Supabase remains the daily scheduler. The only extra start is 09:00 CET, 6–11 January 2027.
+// Supabase remains the daily scheduler. The only extra start is 09:00 CET, 6–17 January 2027.
 assert.deepEqual(workflow.match(/^  schedule:.*$/gm), ['  schedule:']);
-assert.deepEqual(workflow.match(/^\s*-\s*cron:.*$/gm)?.map(line=>line.trim()), ["- cron: '0 8 6-11 1 *'"]);
+assert.deepEqual(workflow.match(/^\s*-\s*cron:.*$/gm)?.map(line=>line.trim()), ["- cron: '0 8 6-17 1 *'"]);
 assert.match(workflow,/if \[ "\$PROMOTION_EVENT" = schedule \] && \[ "\$\(date -u \+%Y\)" != 2027 \]; then\s+echo "required=false" >> "\$GITHUB_OUTPUT"\s+exit 0\s+fi\s+node scripts\/promotion-deployment\.mjs check/);
 assert(workflow.includes("github.event_name != 'schedule' &&"));
 assert(workflow.includes("PROMOTION_EVENT: $"+"{{ github.event_name }}"));

@@ -826,6 +826,136 @@
         "en",
         "de"
       ]
+    },
+    {
+      "id": "hist-002416",
+      "slug": "cochise-paa-vej-ned-til-pregonero",
+      "date": "2027-01-08",
+      "slot": "extra",
+      "approved": true,
+      "publishAt": "2027-01-08T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-002655",
+      "slug": "piet-tog-hjem-gennem-klitterne",
+      "date": "2027-01-09",
+      "slot": "extra",
+      "approved": true,
+      "publishAt": "2027-01-09T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000471",
+      "slug": "rene-herse-krankleje-1938",
+      "date": "2027-01-12",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-12T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000603",
+      "slug": "john-olsen-adelaide-grand-prix",
+      "date": "2027-01-13",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-13T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000604",
+      "slug": "mike-turtur-adelaide-1999",
+      "date": "2027-01-14",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-14T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000605",
+      "slug": "stuart-ogrady-roger-legeay-adelaide",
+      "date": "2027-01-15",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-15T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000695",
+      "slug": "omloop-muren-vollering-van-der-poel",
+      "date": "2027-01-15",
+      "slot": "extra",
+      "approved": true,
+      "publishAt": "2027-01-15T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000606",
+      "slug": "erik-zabel-varmen-adelaide",
+      "date": "2027-01-16",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-16T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000607",
+      "slug": "tour-down-under-protour-greipel-davis",
+      "date": "2027-01-17",
+      "slot": "neutral",
+      "approved": true,
+      "publishAt": "2027-01-17T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
+    },
+    {
+      "id": "hist-000818",
+      "slug": "jay-vine-tour-down-under-2026",
+      "date": "2027-01-17",
+      "slot": "extra",
+      "approved": true,
+      "publishAt": "2027-01-17T09:00:00+01:00",
+      "languages": [
+        "da",
+        "en",
+        "de"
+      ]
     }
   ]
 }

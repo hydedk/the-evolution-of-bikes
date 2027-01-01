@@ -12,7 +12,7 @@ import photo19_3 from '../assets/stories/to-gange-par-nummer-7/michael-moerkoev-
 import photo19_4 from '../assets/stories/to-gange-par-nummer-7/lasse-norman-2020.jpg';
 import photo19_5 from '../assets/stories/to-gange-par-nummer-7/dideriksen-2022.jpg';
 import photo19_6 from '../assets/stories/to-gange-par-nummer-7/fialla-2026.jpg';
-import photo0_0 from '../assets/stories/milano-torino-1876/image-0.png';
+import photo0_0 from '../assets/stories/milano-torino-1876/milano-torino-1876-teob.png';
 import photo1_0 from '../assets/stories/conconi-testen-moser/image-0.jpg';
 import photo1_1 from '../assets/stories/conconi-testen-moser/image-1.jpg';
 import photo2_0 from '../assets/stories/zilioli-merckx-angers-1970/image-0.jpg';
@@ -314,14 +314,14 @@ export const approvedStories20261230 = {
       "license": "",
       "licenseUrl": "",
       "creditDa": "TEOB",
-      "captionDa": "Illustration. Præmierne til de fire første i Milano–Torino i 1876, i italienske lire.",
-      "altDa": "Illustration. Præmierne til de fire første i Milano–Torino i 1876, i italienske lire.",
+      "captionDa": "Otte ryttere stillede til start i det første Milano–Torino den 25. maj 1876. AI-genereret illustration.",
+      "altDa": "Tre ryttere på cykler med høje forhjul kører ad en støvet landevej mellem træer og marker.",
       "creditEn": "TEOB",
-      "captionEn": "Illustration. Prize money for the first four in the 1876 Milano–Torino, in Italian lire.",
-      "altEn": "Illustration. Prize money for the first four in the 1876 Milano–Torino, in Italian lire.",
+      "captionEn": "Eight riders started the first Milano–Torino on 25 May 1876. AI-generated illustration.",
+      "altEn": "Three riders on penny-farthings race along a dusty country road lined with trees and fields.",
       "creditDe": "TEOB",
-      "captionDe": "Schaubild. Die Preisgelder für die ersten vier Plätze bei Mailand–Turin 1876 in italienischen Lire.",
-      "altDe": "Schaubild. Die Preisgelder für die ersten vier Plätze bei Mailand–Turin 1876 in italienischen Lire."
+      "captionDe": "Am 25. Mai 1876 gingen acht Fahrer beim ersten Rennen von Mailand nach Turin an den Start. KI-generierte Illustration.",
+      "altDe": "Drei Fahrer auf Hochrädern fahren über eine staubige Landstraße zwischen Bäumen und Feldern."
     }
   },
   "conconi-testen-moser": {

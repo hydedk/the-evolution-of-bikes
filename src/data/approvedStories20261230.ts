@@ -3652,8 +3652,8 @@ export const approvedStories20261230 = {
     "da": {
       "title": "Stålrøret, der blev tyndere indvendig",
       "year": "1930’erne",
-      "description": "Rammemageren kunne måle på overrøret fra den ene ende til den anden uden at finde forskellen. Alligevel var der sparet stål på det lange stykke mellem mufferne.",
-      "deck": "Rammemageren kunne måle på overrøret fra den ene ende til den anden uden at finde forskellen. Alligevel var der sparet stål på det lange stykke mellem mufferne.",
+      "description": "Rammebyggeren kunne måle på overrøret fra den ene ende til den anden uden at finde forskellen. Alligevel var der sparet stål på det lange stykke mellem mufferne.",
+      "deck": "Rammebyggeren kunne måle på overrøret fra den ene ende til den anden uden at finde forskellen. Alligevel var der sparet stål på det lange stykke mellem mufferne.",
       "blocks": [
         {
           "heading": false,
@@ -3673,7 +3673,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "I den anden ende møder røret en tilsvarende muffe ved kronrøret. Og imellem de to er der et langt, frit stykke stålrør, som rammemageren meget gerne vil have gjort lidt lettere."
+          "text": "I den anden ende møder røret en tilsvarende muffe ved kronrøret. Og imellem de to er der et langt, frit stykke stålrør, som rammebyggeren meget gerne vil have gjort lidt lettere."
         },
         {
           "heading": true,
@@ -3697,7 +3697,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "På to rør af samme stål kan der godt stå 531, selv om rammemageren med det ene i hver hånd kan mærke forskel på vægten."
+          "text": "På to rør af samme stål kan der godt stå 531, selv om rammebyggeren med det ene i hver hånd kan mærke forskel på vægten."
         },
         {
           "heading": true,
@@ -3737,7 +3737,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "Så kan rammemageren få sit lette overrør. Og fabrikken kan få sin dorn igen."
+          "text": "Så kan rammebyggeren få sit lette overrør. Og fabrikken kan få sin dorn igen."
         }
       ]
     },
@@ -5170,8 +5170,8 @@ export const approvedStories20261230 = {
     "da": {
       "title": "Da den nyloddede ramme skulle rettes op",
       "year": "1940–1949",
-      "description": "En snor fra den ene baggaffelende til den anden kunne fortælle rammemageren, om baghjulet ville komme til at sidde midt i cyklen. Det krævede en ganske lang snor.",
-      "deck": "En snor fra den ene baggaffelende til den anden kunne fortælle rammemageren, om baghjulet ville komme til at sidde midt i cyklen. Det krævede en ganske lang snor.",
+      "description": "En snor fra den ene baggaffelende til den anden kunne fortælle rammebyggeren, om baghjulet ville komme til at sidde midt i cyklen. Det krævede en ganske lang snor.",
+      "deck": "En snor fra den ene baggaffelende til den anden kunne fortælle rammebyggeren, om baghjulet ville komme til at sidde midt i cyklen. Det krævede en ganske lang snor.",
       "blocks": [
         {
           "heading": false,
@@ -5179,7 +5179,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "Det er her, omtrent midt på cyklen, rammemageren kan se, om der er noget i vejen helt ude bagtil."
+          "text": "Det er her, omtrent midt på cyklen, rammebyggeren kan se, om der er noget i vejen helt ude bagtil."
         },
         {
           "heading": false,
@@ -5203,7 +5203,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "Inden da havde rammemageren haft et større arbejde med at få rørenderne til at passe mod hinanden. Ved krankhuset mødtes sadelrøret, skrårøret og de to kædestag. Fire rør, der kom ind fra hver sin retning, og inden i huset skulle der siden være plads til krankakslen og lejerne."
+          "text": "Inden da havde rammebyggeren haft et større arbejde med at få rørenderne til at passe mod hinanden. Ved krankhuset mødtes sadelrøret, skrårøret og de to kædestag. Fire rør, der kom ind fra hver sin retning, og inden i huset skulle der siden være plads til krankakslen og lejerne."
         },
         {
           "heading": false,
@@ -5235,7 +5235,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "Er der mere luft i den ene side, må man lede videre. Sidder snoren ens i begge ender? Er det selve hovedtrekanten, der er skæv? På et rettebord kan rammemageren tage udgangspunkt i en fast flade og undersøge rørene hver for sig. Snoren alene fortæller ham ikke, hvor han skal tage fat."
+          "text": "Er der mere luft i den ene side, må man lede videre. Sidder snoren ens i begge ender? Er det selve hovedtrekanten, der er skæv? På et rettebord kan rammebyggeren tage udgangspunkt i en fast flade og undersøge rørene hver for sig. Snoren alene fortæller ham ikke, hvor han skal tage fat."
         },
         {
           "heading": false,
@@ -5247,7 +5247,7 @@ export const approvedStories20261230 = {
         },
         {
           "heading": false,
-          "text": "Metoden med snoren er beskrevet i rammemagerhåndbøger fra en senere tid. Hvor udbredt den var i værkstederne før 1950, er sværere at sige. Den har i hvert fald én fordel, der også gælder en gammel ramme i dag. Man kan undersøge den, mens hjulene står op ad væggen."
+          "text": "Metoden med snoren er beskrevet i håndbøger for rammebyggere fra en senere tid. Hvor udbredt den var i værkstederne før 1950, er sværere at sige. Den har i hvert fald én fordel, der også gælder en gammel ramme i dag. Man kan undersøge den, mens hjulene står op ad væggen."
         },
         {
           "heading": false,
